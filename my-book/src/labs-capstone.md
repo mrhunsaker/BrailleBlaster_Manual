@@ -2,6 +2,9 @@
 
 The source curriculum includes nine integrated labs and a capstone. Each lab should be run using the same dual-path protocol: pointer/toolbar route, then screen-reader/keyboard route, followed by an independent verification pass.
 
+> [!IMPORTANT]
+> Keep a clean copy of each source file before beginning a lab. Save the working result under a new name so that comparisons and recovery remain possible.
+
 ## Lab 1 — Rescue a poorly formatted Word document
 Open the working copy with `Ctrl+O`; inspect Print and Style Views; repair structure with the appropriate style loadout; compare all content with the source; save under a new name.
 
@@ -30,4 +33,7 @@ Open Find and Replace (`Ctrl+F`), test a single replacement, verify formatting a
 Apply the relevant styles for containers, plays, poems, nested lists, tables, and other special structures. Verify Style View, Braille View and page layout.
 
 ## Capstone — Transcribe a textbook chapter
-Complete intake, source assessment, import, structural repair, math/graphics handling, page setup, volume planning, TOC/T-pages where required, proofreading, BRF/PEF export, and production handoff. Treat every generated artifact as requiring human QA.
+Complete intake, source assessment, import, structural repair, math/graphics handling, page setup, volume planning, TOC/T-pages where required, proofreading, BRF/PEF export, and production handoff.
+
+> [!WARNING]
+> Treat every generated artifact as requiring human QA. A successful export or emboss operation does not establish that the braille, page layout, math, images, or reading order are correct.

@@ -1,5 +1,6 @@
 # Unit 1 — Universal lessons
 
+> [!NOTE]
 > The lesson sequence below follows the source curriculum. For each task, perform both paths and verify the result before moving on.
 
 ## 01 — Navigating the interface
@@ -14,7 +15,8 @@ Show/hide/rearrange views: **View > Toggle Views**; enable a view with its check
 
 Use `Alt` and the announced menu mnemonic for View or File; use arrows and Enter if no mnemonic is announced. `Alt+Home` opens Braille Preview; `Ctrl+G` opens Go To Page; `Ctrl+Up` / `Ctrl+Down` moves by element. Confirm view changes by listening for view labels and checking the Braille Preview status line.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 02 — Opening and converting Word documents
 
@@ -28,7 +30,8 @@ Use `Alt` and the announced menu mnemonic for View or File; use arrows and Enter
 
 `Ctrl+O`; navigate the file chooser with Tab, arrows, and Enter. After import, use `Ctrl+Up` / `Ctrl+Down` to inspect elements and listen to Style View. No direct import mnemonic is assumed; use Alt-menu navigation and the announced File mnemonic.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 03 — Typeface emphasis
 
@@ -42,7 +45,8 @@ Select the exact text in Print View. Use the corresponding toolbar emphasis butt
 
 Direct shortcuts: `Ctrl+B`, `Ctrl+I`, `Ctrl+U`; Script `Alt+Shift+S`; typeforms 1–5 `Shift+Alt+1` through `Shift+Alt+5`; remove section emphasis `Ctrl+Shift+R`. Confirm selection boundaries before applying.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 04 — Applying layout styles
 
@@ -56,7 +60,8 @@ Place the cursor in the target block or select the intended text. Choose the cor
 
 Loadout: `Ctrl+Shift` plus the documented letter; style level: `Alt+1` through `Alt+8`. `Ctrl+R` repeats the last style. Breadcrumb visibility: **View > Toggle Views > Breadcrumbs**. Verify style announcements and resulting hierarchy.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 05 — Applying heading levels
 
@@ -70,7 +75,8 @@ Place cursor in heading paragraph; select the appropriate heading style/level fr
 
 Select Heading loadout with `Ctrl+Shift+H`, then the appropriate `Alt+1`–`Alt+8` level. If uncertain which level maps to the required print heading, inspect Style View before proceeding.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 06 — Applying list formatting
 
@@ -84,7 +90,8 @@ Place cursor in each list paragraph; apply the correct list level using the List
 
 Select Lists loadout with `Ctrl+Shift+L`; apply level using `Alt+1`–`Alt+8`. Navigate element-by-element with `Ctrl+Down` to verify each item.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 07 — Math translation toggle
 
@@ -98,7 +105,8 @@ Enable Math toolbar using **View > Toolbar > Math**. Select or position within t
 
 `Ctrl+M` toggles Math Translation. For menu operations, use Alt-menu navigation to Math, then arrows and Enter. Confirm the selected region and code before translating.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 08 — Complex equations and ASCII Math Hub
 
@@ -112,7 +120,8 @@ Open **Math > ASCII Math Hub**. Enter the expression using the Hub's documented 
 
 Alt-menu navigation to Math, arrows to ASCII Math Hub, Enter. Use Tab to move among fields and buttons; screen-reader users should verify each field label and parsed result. No unverified letter mnemonic is supplied.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 09 — Spatial Math Editor
 
@@ -126,7 +135,8 @@ Open **Math > Spatial Math Editor**. Follow the editor's labelled controls to bu
 
 Alt-menu navigation to Math > Spatial Math Editor; use Tab/Shift+Tab and arrow keys within labelled controls. Exact toolbar buttons and editor-specific accelerators require verification in the installed build.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 10 — Spatial number lines
 
@@ -140,7 +150,8 @@ Use the number-line workflow in the Spatial Math Editor. Enter start/end values,
 
 Open the Spatial Math Editor via Math menu. Navigate labelled fields with Tab and set values with keyboard input. Verify every endpoint and interval in the dialog before applying.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 11 — Contraction Relaxer
 
@@ -154,7 +165,8 @@ Set **Settings > Translation Settings > Braille Standard** to an uncontracted st
 
 `Ctrl+Shift+T` applies Change Translation: Uncontracted to selected text; `Ctrl+D` applies Direct. The Relaxer itself has no shortcut. Use Alt-menu navigation to Settings, then arrows through Translation Settings.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 12 — Global Find and Replace with formatting
 
@@ -168,7 +180,8 @@ Open **Edit > Find and Replace** (`Ctrl+F`). Enter the search text, specify repl
 
 `Ctrl+F`; `F3` next match; `Shift+F3` previous match. Use Tab to move through labelled search/replacement controls; read options before activating Replace All.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 13 — Paper size and connecting an embosser
 
@@ -182,4 +195,5 @@ Set **Settings > Page Properties**; configure **Settings > Embosser Settings** f
 
 Alt-menu navigation to Settings and File > Export. `Ctrl+E` Emboss; `Ctrl+P` Print View to printer. Export dialog keyboard route: Tab through format, destination, and action; confirm format and path before activation.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.

@@ -38,4 +38,5 @@ For each task, record:
 
 ## Publishing gate
 
-Do not label a procedure “screen-reader tested” until a tester has completed it on the named configuration. Where a toolbar button is not exposed to assistive technology, provide an accessible menu/keyboard route and log the defect rather than describing a visual-only button as accessible.
+> [!WARNING]
+> Do not label a procedure “screen-reader tested” until a tester has completed it on the named configuration. Where a toolbar button is not exposed to assistive technology, provide an accessible menu/keyboard route and log the defect rather than describing a visual-only button as accessible.

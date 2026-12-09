@@ -2,6 +2,9 @@
 
 These lessons are just-in-time references rather than prerequisites. Many describe source preparation or production decisions outside BrailleBlaster; do not force a toolbar procedure onto a concept that is not an application command.
 
+> [!NOTE]
+> Treat each supplemental lesson as a decision aid. When it describes work outside BrailleBlaster, use the external application's own documented controls and accessibility guidance.
+
 ## 33 — What makes a good source
 
 **Concepts covered:** Source quality, semantic structure, import risk and source triage.
@@ -10,7 +13,8 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
 
-**Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
+> [!IMPORTANT]
+> **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
 
 ## 34 — Markdown syntax guide
 
@@ -20,7 +24,8 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
 
-**Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
+> [!IMPORTANT]
+> **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
 
 ## 35 — Word: building structure with styles
 
@@ -30,7 +35,8 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
 
-**Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
+> [!IMPORTANT]
+> **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
 
 ## 36 — LibreOffice, OpenOffice and Google Docs
 
@@ -40,7 +46,8 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
 
-**Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
+> [!IMPORTANT]
+> **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
 
 ## 37 — Reading and working with XML
 
@@ -50,7 +57,8 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
 
-**Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
+> [!IMPORTANT]
+> **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
 
 ## 38 — DTBook, NIMAS and MathML
 
@@ -60,7 +68,8 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
 
-**Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
+> [!IMPORTANT]
+> **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
 
 ## 39 — Inside the packages
 
@@ -70,7 +79,8 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
 
-**Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
+> [!IMPORTANT]
+> **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
 
 ## 40 — LaTeX for transcribers
 
@@ -80,7 +90,8 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
 
-**Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
+> [!IMPORTANT]
+> **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
 
 ## 41 — Text encoding and braille characters
 
@@ -90,7 +101,8 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
 
-**Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
+> [!IMPORTANT]
+> **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
 
 ## 42 — PDFs, scans and OCR
 
@@ -100,7 +112,8 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
 
-**Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
+> [!IMPORTANT]
+> **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
 
 ## 43 — Braille formats crosswalk
 
@@ -110,7 +123,8 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
 
-**Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
+> [!IMPORTANT]
+> **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
 
 ## 44 — Quick-reference cards
 
@@ -120,7 +134,8 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
 
-**Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
+> [!IMPORTANT]
+> **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
 
 ## 45 — Page geometry and sizing volumes
 
@@ -130,7 +145,8 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
 
-**Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
+> [!IMPORTANT]
+> **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
 
 ## 46 — Image description and tactile graphics resources
 
@@ -140,7 +156,8 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
 
-**Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
+> [!IMPORTANT]
+> **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
 
 ## 47 — Subject-area decision guide
 
@@ -150,7 +167,8 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
 
-**Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
+> [!IMPORTANT]
+> **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
 
 ## 48 — Job intake and the agency style sheet
 
@@ -160,7 +178,8 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
 
-**Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
+> [!IMPORTANT]
+> **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
 
 ## 49 — File management and student privacy
 
@@ -170,7 +189,8 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
 
-**Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
+> [!IMPORTANT]
+> **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
 
 ## 50 — Embosser operation and maintenance
 
@@ -180,7 +200,8 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
 
-**Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
+> [!IMPORTANT]
+> **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
 
 ## 51 — An accessible workflow
 
@@ -190,7 +211,8 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
 
-**Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
+> [!IMPORTANT]
+> **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
 
 ## 52 — Decision trees
 
@@ -200,7 +222,8 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
 
-**Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
+> [!IMPORTANT]
+> **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
 
 ## 53 — Error gallery
 
@@ -210,7 +233,8 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
 
-**Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
+> [!IMPORTANT]
+> **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
 
 ## 54 — A model job: capstone walkthrough
 
@@ -220,4 +244,5 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
 
-**Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
+> [!IMPORTANT]
+> **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.

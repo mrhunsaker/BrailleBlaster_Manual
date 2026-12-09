@@ -1,5 +1,6 @@
 # Unit 4 — Specialized content
 
+> [!NOTE]
 > The lesson sequence below follows the source curriculum. For each task, perform both paths and verify the result before moving on.
 
 ## 25 — Tables
@@ -14,7 +15,8 @@ Create or select the table and open Table Editor. Navigate cells and edit conten
 
 `Alt+X` toggles Six Key Mode in Print View and Table Editor. Use Tab/arrow keys to move between cells; verify cell coordinates and headers.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 26 — Controlling the page
 
@@ -28,7 +30,8 @@ Place the cursor at the intended break point. Insert the appropriate page or lin
 
 `Ctrl+Enter` page break; `Shift+Enter` line break. Use `Alt+Home` to inspect page layout.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 27 — Images and tactile graphics
 
@@ -42,7 +45,8 @@ Inspect the source image and its surrounding text. Use the image/description wor
 
 Use `Ctrl+O` for source import and keyboard navigation through labelled image/description controls. Exact toolbar button names are build-dependent and must be confirmed; do not rely on an unlabeled icon.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 28 — Editing the translation
 
@@ -56,7 +60,8 @@ Select the affected text in the editing context and invoke **Correct Braille Tra
 
 `Ctrl+T` opens Correct Braille Translation. Follow labelled controls with Tab and verify the corrected cells before accepting.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 29 — UEB technical material and other codes
 
@@ -70,7 +75,8 @@ Open **Settings > Translation Settings > Braille Standard** and confirm the code
 
 Use Alt-menu navigation to Settings > Translation Settings. No universal direct shortcut for changing the Braille Standard is asserted; verify the selected value via screen-reader announcement.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 30 — Line numbers
 
@@ -84,7 +90,8 @@ Select/position at the target prose and use Wrap Prose before inserting line num
 
 `Ctrl+F2` Wrap Prose; `F2` insert line number; `Ctrl+Shift+F2` edit line number. Confirm the target line before applying.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 31 — Glossaries and indexes
 
@@ -98,7 +105,8 @@ Use the Glossary or Index style loadout for the relevant entries. Apply consiste
 
 Glossary `Ctrl+Shift+G`; Index `Ctrl+Shift+I`; apply level with `Alt+1`–`Alt+8`. Use `Ctrl+G` to verify referenced pages.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 32 — Proofreading and quality assurance
 
@@ -112,4 +120,5 @@ Save a working copy. Run **Tools > Spell Check**. Complete separate passes: accu
 
 `F7` spell check; `Alt+Home` Braille Preview; `Ctrl+G` Go To Page; `Ctrl+Up` / `Ctrl+Down` element navigation. `Ctrl+S` save; export via File > Export. BRF is read-only in BrailleBlaster.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
