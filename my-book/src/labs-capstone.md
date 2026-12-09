@@ -1,6 +1,10 @@
 # Labs and capstone workflows
 
-The source curriculum includes nine integrated labs and a capstone. Each lab should be run using the same dual-path protocol: pointer/toolbar route, then screen-reader/keyboard route, followed by an independent verification pass.
+The source curriculum includes nine integrated labs and a capstone. Use this sequence for each lab:
+
+1. Complete the pointer/toolbar route, using the named controls.
+2. Repeat the task with the Windows 11 + NVDA keyboard route.
+3. Verify the result independently in the appropriate view or output file.
 
 ## Lab 1 — Rescue a poorly formatted Word document
 
@@ -55,4 +59,13 @@ The source curriculum includes nine integrated labs and a capstone. Each lab sho
 2. Verify Style View, Braille View and page layout
 
 ## Capstone — Transcribe a textbook chapter
-Complete intake, source assessment, import, structural repair, math/graphics handling, page setup, volume planning, TOC/T-pages where required, proofreading, BRF/PEF export, and production handoff. Treat every generated artifact as requiring human QA.
+
+1. Complete the job intake and confirm the delivery requirements.
+2. Assess the source and choose an appropriate import workflow.
+3. Import the source, then repair and verify its semantic structure.
+4. Handle mathematics, images, and tactile graphics as required.
+5. Configure page properties, volume planning, and any required TOC or T-pages.
+6. Proofread the editable document against the source, then proofread the braille output.
+7. Export the required BRF/PEF deliverables and complete the production handoff.
+
+**Quality gate:** A generated artifact is not approved for delivery until a person has completed the required quality-assurance checks.
