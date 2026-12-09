@@ -1,0 +1,75 @@
+name: Build and Deploy Book
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Install document-generation dependencies
+        run: python3 -m pip install --break-system-packages python-docx openpyxl
+
+      - name: Generate downloadable forms and workbook indexes
+        run: python3 scripts/build_downloadable_forms.py --render
+
+      - name: Install mdBook
+        run: |
+          curl -sSL https://github.com/rust-lang/mdBook/releases/download/v0.5.2/mdbook-v0.5.2-x86_64-unknown-linux-gnu.tar.gz | tar -xz
+          sudo mv mdbook /usr/local/bin/
+
+      # mdbook build triggers all backends defined in book.toml:
+      #   output.html     → docs/html/
+      #   output.markdown → docs/markdown/
+      - name: Build book (HTML + Markdown)
+        run: |
+          cd my-book
+          mdbook build
+
+      - name: Restore original form source Markdown
+        run: python3 scripts/build_downloadable_forms.py --restore
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: my-book/docs/html
+
+      - name: Upload Markdown output
+        uses: actions/upload-artifact@v7
+        with:
+          name: markdown-output
+          path: my-book/docs/markdown/
+          if-no-files-found: warn
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
