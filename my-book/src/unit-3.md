@@ -22,7 +22,7 @@
 
 **Completion check**
 
-- Compare the imported document with its source. Check headings, lists, tables, images/captions, equations, footnotes, metadata, reading order, and special characters; record every lost or altered structure.
+- Import a representative NIMAS package and verify package metadata, manifest/resource references, reading order, headings, images, and MathML; compare the resulting document with the source package and log unsupported elements.
 
 ## 21 — Running heads and page numbering
 
@@ -43,7 +43,7 @@
 
 **Completion check**
 
-- Check running heads and print/braille page-number sequence across page boundaries; confirm TOC references remain accurate after pagination.
+- Check running heads and print/braille page-number sequences across several page boundaries; verify placement, continuation, blank-page behavior, and consistency with the job's pagination specification.
 
 ## 22 — Transcriber's notes in the text
 
@@ -62,7 +62,7 @@
 
 **Completion check**
 
-- Verify the named result in the appropriate Print, Braille, Style, or Preview view; compare changed content with the source where applicable; save the editable document; and record unresolved discrepancies.
+- Insert a transcriber's note around a controlled passage; verify opening/closing boundaries, scope, placement, and braille rendering, then confirm the note does not alter adjacent text or source meaning.
 
 ## 23 — TOC tool and distributing a TOC among volumes
 
@@ -83,7 +83,7 @@
 
 **Completion check**
 
-- Reconcile generated TOC entries and page references against final pagination; verify volume breaks and sequence in Braille Preview.
+- Generate a table of contents, distribute it across volumes where required, and compare every entry and page reference with final pagination; verify volume sequence and navigation in Braille Preview.
 
 ## 24 — T-Page Generator
 
@@ -104,4 +104,4 @@
 
 **Completion check**
 
-- Verify generated front matter, placement, page numbering, and sequence in Braille Preview against job specifications; proofread generated pages.
+- Generate a T-page from a controlled job specification; verify every required field, front-matter placement, page numbering, sequence, and braille output against the specification before accepting the generated pages.
