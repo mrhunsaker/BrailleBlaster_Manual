@@ -32,7 +32,9 @@ if sorted(all_ids) != list(range(1, 55)) or len(all_ids) != 54:
     errors.append("Expected each lesson ID 01–54 exactly once.")
 
 # Units 1–4 are the operational curriculum. Every lesson needs both routes
-# and exactly one completion-check section.
+# and exactly one completion-check section, with a distinct, task-specific
+# acceptance criterion rather than a repeated generic instruction.
+completion_checks = []
 for unit in range(1, 5):
     name = f"unit-{unit}.md"
     for section in sections(read(name)):
@@ -45,6 +47,27 @@ for unit in range(1, 5):
             errors.append(f"{name} lesson {lesson}: completion-check heading must appear once.")
         if re.search(r"(?m)^> \*\*Completion check:", section):
             errors.append(f"{name} lesson {lesson}: legacy duplicate completion callout.")
+        check = re.search(r"\*\*Completion check\*\*\s*\n\s*-\s*(.+)", section)
+        if check:
+            text = re.sub(r"\s+", " ", check.group(1)).strip().lower()
+            completion_checks.append((name, lesson, text))
+            generic_starts = (
+                "verify the named result in the appropriate",
+                "inspect style view and breadcrumbs for the intended style",
+                "verify symbols, grouping, spacing, row/column relationships",
+                "compare the imported document with its source.",
+            )
+            if text.startswith(generic_starts):
+                errors.append(f"{name} lesson {lesson}: generic completion check; specify task acceptance criteria.")
+
+if len(completion_checks) != 32:
+    errors.append(f"Expected 32 completion checks in Units 1–4; found {len(completion_checks)}.")
+seen_checks = {}
+for name, lesson, check in completion_checks:
+    if check in seen_checks:
+        errors.append(f"{name} lesson {lesson}: completion check duplicates {seen_checks[check]}.")
+    else:
+        seen_checks[check] = f"{name} lesson {lesson}"
 
 # Unit 5 is explicitly a reference handbook, not an untested procedure set.
 unit5 = read("unit-5.md")
