@@ -23,7 +23,7 @@
 
 **Completion check**
 
-- Verify row/column count, header relationships, cell order, reading order, and braille translation. Navigate cells with the keyboard and compare with the source.
+- Verify table row and column counts, header relationships, cell order, continuation, and reading order against the source; navigate cells by keyboard and inspect the translated output for omissions or reordered content.
 
 ## 26 — Controlling the page
 
@@ -44,7 +44,7 @@
 
 **Completion check**
 
-- Verify the named result in the appropriate Print, Braille, Style, or Preview view; compare changed content with the source where applicable; save the editable document; and record unresolved discrepancies.
+- Apply the required page break, page-number, and page-property controls to a test document; verify resulting page boundaries, numbering sequence, blank-page handling, and geometry against the job specification.
 
 ## 27 — Images and tactile graphics
 
@@ -66,7 +66,7 @@
 
 **Completion check**
 
-- Verify image/graphic reference, description, caption, placement, and reading order against the source; record assets requiring specialist production.
+- Confirm each image or tactile-graphic reference has a usable source asset, accurate description and caption, correct placement and reading order, and documented rights; identify graphics that require specialist production rather than treating a placeholder as finished artwork.
 
 ## 28 — Editing the translation
 
@@ -85,7 +85,7 @@
 
 **Completion check**
 
-- Verify the named result in the appropriate Print, Braille, Style, or Preview view; compare changed content with the source where applicable; save the editable document; and record unresolved discrepancies.
+- Correct a controlled translation error using the appropriate correction workflow; verify the corrected braille cells, surrounding translation, persistence after save/reopen, and absence of unintended changes elsewhere.
 
 ## 29 — UEB technical material and other codes
 
@@ -105,7 +105,7 @@
 
 **Completion check**
 
-- Verify the named result in the appropriate Print, Braille, Style, or Preview view; compare changed content with the source where applicable; save the editable document; and record unresolved discrepancies.
+- Verify the selected UEB technical or other code is appropriate for the material; test representative symbols, indicators, mode changes, and code boundaries against the applicable authority and source, and document unresolved specialist questions.
 
 ## 30 — Line numbers
 
@@ -126,7 +126,7 @@
 
 **Completion check**
 
-- Check line-number sequence, alignment, wrap behavior, and correspondence to source lines; confirm edits did not alter prose.
+- Check line-number sequence, alignment, wrapping, and correspondence to source lines across page boundaries; edit a line number on a test copy and confirm prose and pagination are not unintentionally changed.
 
 ## 31 — Glossaries and indexes
 
@@ -148,7 +148,7 @@
 
 **Completion check**
 
-- Verify entry hierarchy, alphabetical order, marker placement, and page references after pagination; compare representative entries with the source.
+- Verify glossary and index entry hierarchy, alphabetization, subentries, markers, and final page references; compare representative entries with the source and recheck references after final pagination.
 
 ## 32 — Proofreading and quality assurance
 
@@ -180,4 +180,4 @@
 
 **Completion check**
 
-- Complete separate source-accuracy, structure, emphasis/notes, math, pagination/volume, and final-braille passes. Reopen and proofread the exported deliverable; log defects.
+- Complete separate source-accuracy, semantic-structure, emphasis/transcriber's-note, math, pagination/volume, and final-braille passes; reopen and proofread the exported deliverable, then record each defect and its disposition.
