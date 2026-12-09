@@ -43,6 +43,29 @@ For each task, record:
 - Observed result:
 - Pass/fail and defect notes:
 
+## Application verification status
+
+**Status: source-reviewed; live application verification is pending.** No procedure in this manual should be described as live-tested solely because its shortcut or menu path appears in the source curriculum. A tester must complete the task in the target BrailleBlaster build with NVDA and record the result below.
+
+### Priority pilot matrix
+
+| Priority | Lessons / workflow | Required live checks |
+|---|---|---|
+| Critical | 11 — Contraction Relaxer | Confirm 3.3 settings location, prerequisite braille standard, dialog labels, exception behavior, and saved translation result. |
+| Critical | 19 — eBraille format | Confirm export availability, dialog controls, package output, and validation in an eBraille reader/validator. |
+| Critical | 23 — TOC Builder and Volume Manager | Confirm Debug-menu exposure, keyboard navigation, dialog labels, volume-break behavior, and final page references. |
+| Critical | 24 — T-Page Generator | Confirm Debug-menu exposure, field order, generated page placement, numbering, and NVDA interaction. |
+| High | 25–32 — Specialized content | Pilot tables, page control, images, translation correction, technical material, line numbers, glossary/index, and QA on a representative sample. |
+| High | Labs 1–9 | Execute each lab with the actual source-curriculum input asset; retain before/after files and complete its QA checklist. |
+| High | Capstone | Complete one end-to-end chapter with documented intake, source comparison, accessibility route, final format validation, and human approval. |
+| Medium | Unit 5 reference topics | Verify external-application claims separately; do not present them as BrailleBlaster-tested workflows. |
+
+### Required pilot record
+
+For each matrix item, record the BrailleBlaster version/build, Windows build, NVDA version, braille display (if any), exact source asset, pointer control names, keyboard sequence, NVDA announcements, expected result, observed result, pass/fail, defect reference, tester, and date. Attach a minimal reproducible source and output sample when licensing and privacy permit.
+
+**Release gate:** Do not mark a task “screen-reader tested” until the named configuration has been exercised end-to-end. A source-reviewed shortcut list is not a substitute for a live pilot. Do not use student-identifying content in test evidence.
+
 ## Publishing gate
 
 > [!WARNING]

@@ -20,8 +20,9 @@
 2. `Alt+End` opens Book Tree
 3. Use arrow keys to move through the tree and Enter to open/select the announced node
 
-> [!IMPORTANT]
-> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+**Completion check**
+
+- Compare the imported document with its source. Check headings, lists, tables, images/captions, equations, footnotes, metadata, reading order, and special characters; record every lost or altered structure.
 
 ## 21 — Running heads and page numbering
 
@@ -42,8 +43,7 @@
 
 **Completion check**
 
-> [!IMPORTANT]
-> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+- Check running heads and print/braille page-number sequence across page boundaries; confirm TOC references remain accurate after pagination.
 
 ## 22 — Transcriber's notes in the text
 
@@ -62,8 +62,7 @@
 
 **Completion check**
 
-> [!IMPORTANT]
-> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+- Verify the named result in the appropriate Print, Braille, Style, or Preview view; compare changed content with the source where applicable; save the editable document; and record unresolved discrepancies.
 
 ## 23 — TOC tool and distributing a TOC among volumes
 
@@ -82,8 +81,9 @@
 2. Then use Alt-menu navigation and arrows to TOC Builder or Volume Manager
 3. Verify exact menu exposure in target build
 
-> [!IMPORTANT]
-> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+**Completion check**
+
+- Reconcile generated TOC entries and page references against final pagination; verify volume breaks and sequence in Braille Preview.
 
 ## 24 — T-Page Generator
 
@@ -104,5 +104,4 @@
 
 **Completion check**
 
-> [!IMPORTANT]
-> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+- Verify generated front matter, placement, page numbering, and sequence in Braille Preview against job specifications; proofread generated pages.

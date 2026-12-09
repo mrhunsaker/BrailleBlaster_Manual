@@ -19,8 +19,9 @@
 2. use file chooser keyboard navigation
 3. Inspect imported elements with `Ctrl+Up` / `Ctrl+Down`
 
-> [!IMPORTANT]
-> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+**Completion check**
+
+- Compare the imported document with its source. Check headings, lists, tables, images/captions, equations, footnotes, metadata, reading order, and special characters; record every lost or altered structure.
 
 ## 15 — Importing LaTeX, XML, NIMAS and EPUB
 
@@ -43,8 +44,7 @@
 
 **Completion check**
 
-> [!IMPORTANT]
-> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+- Compare the imported document with its source. Check headings, lists, tables, images/captions, equations, footnotes, metadata, reading order, and special characters; record every lost or altered structure.
 
 ## 16 — Choosing an import workflow
 
@@ -66,8 +66,7 @@
 
 **Completion check**
 
-> [!IMPORTANT]
-> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+- Compare the imported document with its source. Check headings, lists, tables, images/captions, equations, footnotes, metadata, reading order, and special characters; record every lost or altered structure.
 
 ## 17 — What Pandoc does for BrailleBlaster
 
@@ -85,8 +84,9 @@
 1. Keyboard route follows the relevant File > Open workflow (`Ctrl+O`)
 2. Pandoc itself is not a toolbar action in this lesson
 
-> [!IMPORTANT]
-> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+**Completion check**
+
+- Verify the named result in the appropriate Print, Braille, Style, or Preview view; compare changed content with the source where applicable; save the editable document; and record unresolved discrepancies.
 
 ## 18 — Advanced formatting: boxes, plays, poems and deep lists
 
@@ -108,8 +108,7 @@
 
 **Completion check**
 
-> [!IMPORTANT]
-> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+- Inspect Style View and breadcrumbs for the intended style, hierarchy, nesting, continuation, and block boundaries. Compare with the source and ensure layout is not simulated with spaces.
 
 ## 19 — The eBraille format
 
@@ -129,5 +128,4 @@
 
 **Completion check**
 
-> [!IMPORTANT]
-> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+- Validate the eBraille package in an appropriate reader or validator. Check semantic structure, navigation, metadata, and reading order; BRF validation is not equivalent.
