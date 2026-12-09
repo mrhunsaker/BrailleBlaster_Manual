@@ -6,6 +6,7 @@ set -Eeuo pipefail
 
 ROOT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 BOOK_DIR="$ROOT_DIR/my-book"
+FORMS_SCRIPT="$ROOT_DIR/scripts/build_downloadable_forms.py"
 CLEANUP_SCRIPT="$BOOK_DIR/scripts/cleanup_admonition.sh"
 TEX_FILE="$BOOK_DIR/docs/pandoc/tex/BrailleBlaster_Training.tex"
 
