@@ -6,6 +6,9 @@ The source curriculum includes nine integrated labs and a capstone. Use this seq
 2. Repeat the task with the Windows 11 + NVDA keyboard route.
 3. Verify the result independently in the appropriate view or output file.
 
+> [!IMPORTANT]
+> Keep a clean copy of each source file before beginning a lab. Save the working result under a new name so that comparisons and recovery remain possible.
+
 ## Lab 1 — Rescue a poorly formatted Word document
 
 1. Open the working copy with `Ctrl+O`
@@ -69,3 +72,7 @@ The source curriculum includes nine integrated labs and a capstone. Use this seq
 7. Export the required BRF/PEF deliverables and complete the production handoff.
 
 **Quality gate:** A generated artifact is not approved for delivery until a person has completed the required quality-assurance checks.
+Complete intake, source assessment, import, structural repair, math/graphics handling, page setup, volume planning, TOC/T-pages where required, proofreading, BRF/PEF export, and production handoff.
+
+> [!WARNING]
+> Treat every generated artifact as requiring human QA. A successful export or emboss operation does not establish that the braille, page layout, math, images, or reading order are correct.

@@ -22,15 +22,12 @@ and as much useful detail as the installed version allows.
    numbers, symbols, and emphasis. Confirm that NVDA announces the details
    needed to proofread the passage.
 
-**Braille-production rule:** Before proofreading a braille-ready document,
-confirm that punctuation is spoken at the **All** level and that speech
-verbosity/detail is as high as is practical. This is a recommended working
-configuration, not a substitute for checking the actual braille output,
-translation code, and document settings.
-
-**Why this matters:** Punctuation, symbols, and formatting cues can change
-meaning. A terse speech configuration can hide distinctions that matter
-during transcription and proofreading.
+> [!IMPORTANT]
+> **Braille-production rule:** Before proofreading a braille-ready document,
+> confirm that punctuation is being spoken at the **All** level and that speech
+> verbosity is set as high as is practical. This is a recommended working
+> configuration, not a substitute for checking the actual braille output and
+> the document's transcription settings.
 
 ### Scope of screen-reader support
 
@@ -63,6 +60,9 @@ Every task should be taught using both routes below. If the application exposes 
 6. Verify the result in the corresponding view. A dialog closing is not proof that the intended setting changed.
 
 **Mnemonic convention:** In this guide, `Alt`, then a letter, then arrows means: open the menu bar, use the *announced mnemonic* if available, then navigate the menu. A literal letter is supplied only when verified for the target build. Never infer a mnemonic from the first letter of a menu label.
+
+> [!TIP]
+> When a dialog opens, pause and listen to its title and the first control announcement before navigating. This helps establish the dialog's focus context and reduces the risk of changing the wrong setting.
 
 ## Document views
 

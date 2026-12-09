@@ -1,5 +1,6 @@
 # Unit 2 — Advanced lessons
 
+> [!NOTE]
 > The lesson sequence below follows the source curriculum. For each task, perform both paths and verify the result before moving on.
 
 ## 14 — Importing Markdown and OpenDocument
@@ -18,9 +19,8 @@
 2. use file chooser keyboard navigation
 3. Inspect imported elements with `Ctrl+Up` / `Ctrl+Down`
 
-**Completion check**
-
-- Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 15 — Importing LaTeX, XML, NIMAS and EPUB
 
@@ -43,7 +43,8 @@
 
 **Completion check**
 
-- Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 16 — Choosing an import workflow
 
@@ -65,7 +66,8 @@
 
 **Completion check**
 
-- Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 17 — What Pandoc does for BrailleBlaster
 
@@ -83,9 +85,8 @@
 1. Keyboard route follows the relevant File > Open workflow (`Ctrl+O`)
 2. Pandoc itself is not a toolbar action in this lesson
 
-**Completion check**
-
-- Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 18 — Advanced formatting: boxes, plays, poems and deep lists
 
@@ -107,7 +108,8 @@
 
 **Completion check**
 
-- Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 19 — The eBraille format
 
@@ -127,4 +129,5 @@
 
 **Completion check**
 
-- Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.

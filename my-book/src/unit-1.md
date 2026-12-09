@@ -1,5 +1,6 @@
 # Unit 1 — Universal lessons
 
+> [!NOTE]
 > The lesson sequence below follows the source curriculum. For each task, perform both paths and verify the result before moving on.
 
 ## 01 — Navigating the interface
@@ -25,9 +26,8 @@
 5. `Ctrl+Up` / `Ctrl+Down` moves by element
 6. Confirm view changes by listening for view labels and checking the Braille Preview status line
 
-**Completion check**
-
-- Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 02 — Opening and converting Word documents
 
@@ -53,7 +53,8 @@
 
 **Completion check**
 
-- Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 03 — Typeface emphasis
 
@@ -74,9 +75,8 @@
 4. remove section emphasis `Ctrl+Shift+R`
 5. Confirm selection boundaries before applying
 
-**Completion check**
-
-- Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 04 — Applying layout styles
 
@@ -102,7 +102,8 @@
 
 **Completion check**
 
-- Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 05 — Applying heading levels
 
@@ -120,9 +121,8 @@
 2. If uncertain which level maps to the required print heading
 3. inspect Style View before proceeding
 
-**Completion check**
-
-- Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 06 — Applying list formatting
 
@@ -143,7 +143,8 @@
 
 **Completion check**
 
-- Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 07 — Math translation toggle
 
@@ -165,7 +166,8 @@
 
 **Completion check**
 
-- Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 08 — Complex equations and ASCII Math Hub
 
@@ -189,9 +191,8 @@
 4. screen-reader users should verify each field label and parsed result
 5. No unverified letter mnemonic is supplied
 
-**Completion check**
-
-- Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 09 — Spatial Math Editor
 
@@ -212,7 +213,8 @@
 
 **Completion check**
 
-- Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 10 — Spatial number lines
 
@@ -233,7 +235,8 @@
 
 **Completion check**
 
-- Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 11 — Contraction Relaxer
 
@@ -254,9 +257,8 @@
 3. The Relaxer itself has no shortcut
 4. Use Alt-menu navigation to Settings, then arrows through Translation Settings
 
-**Completion check**
-
-- Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 12 — Global Find and Replace with formatting
 
@@ -280,7 +282,8 @@
 
 **Completion check**
 
-- Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 13 — Paper size and connecting an embosser
 
@@ -303,4 +306,5 @@
 
 **Completion check**
 
-- Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.

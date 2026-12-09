@@ -1,5 +1,6 @@
 # Unit 3 — Transcriber-focused lessons
 
+> [!NOTE]
 > The lesson sequence below follows the source curriculum. For each task, perform both paths and verify the result before moving on.
 
 ## 20 — Importing and working with NIMAS files
@@ -19,9 +20,8 @@
 2. `Alt+End` opens Book Tree
 3. Use arrow keys to move through the tree and Enter to open/select the announced node
 
-**Completion check**
-
-- Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 21 — Running heads and page numbering
 
@@ -42,7 +42,8 @@
 
 **Completion check**
 
-- Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 22 — Transcriber's notes in the text
 
@@ -61,7 +62,8 @@
 
 **Completion check**
 
-- Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 23 — TOC tool and distributing a TOC among volumes
 
@@ -80,9 +82,8 @@
 2. Then use Alt-menu navigation and arrows to TOC Builder or Volume Manager
 3. Verify exact menu exposure in target build
 
-**Completion check**
-
-- Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 24 — T-Page Generator
 
@@ -103,4 +104,5 @@
 
 **Completion check**
 
-- Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
