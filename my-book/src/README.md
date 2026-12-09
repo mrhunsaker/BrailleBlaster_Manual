@@ -17,6 +17,9 @@ The source curriculum follows APH BrailleBlaster 3.x and is updated for 3.3. Men
 
 A menu path is not proof of a toolbar button, and a keyboard shortcut is not proof of an Alt-menu mnemonic. This draft includes only shortcuts documented by the source curriculum. Where an exact toolbar control or mnemonic was not established in the source material, the procedure is explicitly marked for live verification rather than guessing.
 
+> [!WARNING]
+> Do not treat an unverified toolbar label, menu mnemonic, or screen-reader announcement as established behavior. Confirm it in the installed BrailleBlaster build before using it in instruction.
+
 ## Build
 
 Install mdBook, then run:
