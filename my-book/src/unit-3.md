@@ -22,7 +22,7 @@
 
 **Completion check**
 
-- Compare the imported document with its source. Check headings, lists, tables, images and captions, equations, footnotes, metadata, reading order, and special characters; record every lost or altered structure before saving.
+- Compare the imported document with its source. Check headings, lists, tables, images/captions, equations, footnotes, metadata, reading order, and special characters; record every lost or altered structure.
 
 ## 21 — Running heads and page numbering
 
@@ -43,7 +43,7 @@
 
 **Completion check**
 
-- Check the running head and print/braille page-number sequence across page boundaries, including the first and last affected pages. Confirm TOC references remain accurate after pagination.
+- Check running heads and print/braille page-number sequence across page boundaries; confirm TOC references remain accurate after pagination.
 
 ## 22 — Transcriber's notes in the text
 
@@ -62,7 +62,7 @@
 
 **Completion check**
 
-- Verify note style, start/end boundaries, placement, and distinction from source text in Style and Braille Views; confirm the note does not absorb adjacent paragraphs.
+- Verify the named result in the appropriate Print, Braille, Style, or Preview view; compare changed content with the source where applicable; save the editable document; and record unresolved discrepancies.
 
 ## 23 — TOC tool and distributing a TOC among volumes
 
@@ -83,7 +83,7 @@
 
 **Completion check**
 
-- Reconcile every generated TOC entry and page reference against the final paginated document; verify volume breaks and sequence in Braille Preview and record the BrailleBlaster build used.
+- Reconcile generated TOC entries and page references against final pagination; verify volume breaks and sequence in Braille Preview.
 
 ## 24 — T-Page Generator
 
@@ -104,4 +104,4 @@
 
 **Completion check**
 
-- Verify generated front matter, content, placement, page numbering, and sequence in Braille Preview against the job specifications; proofread the generated pages before delivery.
+- Verify generated front matter, placement, page numbering, and sequence in Braille Preview against job specifications; proofread generated pages.
