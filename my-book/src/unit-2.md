@@ -1,5 +1,6 @@
 # Unit 2 — Advanced lessons
 
+> [!NOTE]
 > The lesson sequence below follows the source curriculum. For each task, perform both paths and verify the result before moving on.
 
 ## 14 — Importing Markdown and OpenDocument
@@ -14,7 +15,8 @@ Use **File > Open** and select `.md` or `.odt`. Inspect Print and Style Views, h
 
 `Ctrl+O`; use file chooser keyboard navigation. Inspect imported elements with `Ctrl+Up` / `Ctrl+Down`.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 15 — Importing LaTeX, XML, NIMAS and EPUB
 
@@ -28,7 +30,8 @@ Use **File > Open** for supported source types. For NIMAS packages, inspect the 
 
 `Ctrl+O`; for NIMAS, `Alt+End` opens Book Tree. Use arrows to traverse sections and Enter to select. Import-specific dialog controls need live label verification.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 16 — Choosing an import workflow
 
@@ -42,7 +45,8 @@ Inspect the source before opening. Choose direct **File > Open** when structure 
 
 `Ctrl+O`; navigate source files in the chooser. Use element navigation and Style View for structural audit.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 17 — What Pandoc does for BrailleBlaster
 
@@ -56,7 +60,8 @@ Use BrailleBlaster's normal supported import workflow; Pandoc generally operates
 
 Keyboard route follows the relevant File > Open workflow (`Ctrl+O`). Pandoc itself is not a toolbar action in this lesson.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 18 — Advanced formatting: boxes, plays, poems and deep lists
 
@@ -70,7 +75,8 @@ Apply the matching loadout and style level to each structural block. For contain
 
 Use relevant loadouts: Poetry `Ctrl+Shift+P`, Plays `Ctrl+Shift+A`, Lists `Ctrl+Shift+L`; levels `Alt+1`–`Alt+8`. Use `Ctrl+R` to repeat a style where appropriate.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 19 — The eBraille format
 
@@ -84,4 +90,5 @@ Prepare and proofread the structured source first. Use the eBraille workflow doc
 
 Menu and toolbar names for eBraille export must be checked against the target release; do not substitute BRF export. Use Tab/arrow navigation in any export dialog and verify selected format.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
