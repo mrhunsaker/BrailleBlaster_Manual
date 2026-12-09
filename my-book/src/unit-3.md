@@ -1,5 +1,6 @@
 # Unit 3 — Transcriber-focused lessons
 
+> [!NOTE]
 > The lesson sequence below follows the source curriculum. For each task, perform both paths and verify the result before moving on.
 
 ## 20 — Importing and working with NIMAS files
@@ -14,7 +15,8 @@ Open the NIMAS XML or ZIP using **File > Open**. Open the Book Tree, inspect sec
 
 `Ctrl+O`; `Alt+End` opens Book Tree. Use arrow keys to move through the tree and Enter to open/select the announced node.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 21 — Running heads and page numbering
 
@@ -28,7 +30,8 @@ Set **Settings > Page Numbers**. Insert a running head using **Insert > Running 
 
 `Ctrl+5` converts selected text to a print page number. Use Alt-menu navigation for Insert, Settings, and Edit. Braille Preview: `Alt+Home`.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 22 — Transcriber's notes in the text
 
@@ -42,7 +45,8 @@ Select or place the cursor at the note paragraph and apply the Notes loadout/sty
 
 Notes loadout `Ctrl+Shift+N`, then appropriate `Alt+1`–`Alt+8` style level. Confirm note boundaries by element navigation.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 23 — TOC tool and distributing a TOC among volumes
 
@@ -56,7 +60,8 @@ Use the TOC Builder and Volume Manager tools (the curriculum locates these in th
 
 Enable Debug menu if hidden using the documented toggle `Ctrl+Shift+` (backtick). Then use Alt-menu navigation and arrows to TOC Builder or Volume Manager. Verify exact menu exposure in target build.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
 
 ## 24 — T-Page Generator
 
@@ -70,4 +75,5 @@ Open T-Page Generator from the Debug menu. Enter the required front-matter/page 
 
 Toggle Debug menu with `Ctrl+Shift+` (backtick), then navigate by announced menu items. Dialog-specific field order must be verified.
 
-**Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+> [!IMPORTANT]
+> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
