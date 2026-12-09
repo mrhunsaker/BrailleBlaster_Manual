@@ -8,7 +8,7 @@ ROOT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 BOOK_DIR="$ROOT_DIR/my-book"
 FORMS_SCRIPT="$ROOT_DIR/scripts/build_downloadable_forms.py"
 CLEANUP_SCRIPT="$BOOK_DIR/scripts/cleanup_admonition.sh"
-TEX_FILE="$BOOK_DIR/docs/pandoc/tex/BrailleBlaster_Training.tex"
+TEX_FILE="$BOOK_DIR/docs/pandoc/tex/BrailleBlaster_Manual.tex"
 
 log() { printf '\n==> %s\n' "$*"; }
 die() { printf 'Error: %s\n' "$*" >&2; exit 1; }
@@ -28,7 +28,7 @@ done
 
 log "Building mdBook and Pandoc LaTeX output"
 mdbook build "$BOOK_DIR"
-python3 "$ROOT_DIR/tools/build_downloadable_forms.py" --restore
+python3 "$FORMS_SCRIPT" --restore
 
 [[ -f "$TEX_FILE" ]] || die "Pandoc LaTeX output not found. Expected: $TEX_FILE"
 
