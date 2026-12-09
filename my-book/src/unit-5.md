@@ -137,7 +137,7 @@ These 22 lessons are **reference topics, not executable BrailleBlaster procedure
 
 **Reference review**
 
-- Check that each sample or template has a clear purpose, known provenance, required application/version, and expected result.
+- Assess subject-specific codes, notation, terminology, and source requirements; identify specialist expertise needed and document the chosen workflow and review authority.
 - Record the source/application version and any unresolved compatibility or accessibility issue.
 
 ## 48 — Job intake and the agency style sheet
@@ -146,7 +146,7 @@ These 22 lessons are **reference topics, not executable BrailleBlaster procedure
 
 **Reference review**
 
-- Confirm that the workflow includes source assessment, semantic repair, math/graphics handling, pagination, proofreading, and delivery QA.
+- Build an intake record containing client/job requirements, style-sheet decisions, file inventory, code, deliverables, deadlines, and approval responsibilities.
 - Record the source/application version and any unresolved compatibility or accessibility issue.
 
 ## 49 — File management and student privacy
@@ -155,7 +155,7 @@ These 22 lessons are **reference topics, not executable BrailleBlaster procedure
 
 **Reference review**
 
-- Check that the terminology is consistent with the source curriculum and the installed BrailleBlaster version.
+- Use a documented folder and naming convention, preserve immutable source copies, restrict access to authorized staff, and apply retention/deletion rules that protect student information.
 - Record the source/application version and any unresolved compatibility or accessibility issue.
 
 ## 50 — Embosser operation and maintenance
@@ -164,7 +164,7 @@ These 22 lessons are **reference topics, not executable BrailleBlaster procedure
 
 **Reference review**
 
-- Confirm the appropriate tool or external application, its accessible workflow, and the verification method before proceeding.
+- Follow the device manufacturer's operating and maintenance instructions; verify paper, connection, safe handling, routine cleaning, and controlled test output before production.
 - Record the source/application version and any unresolved compatibility or accessibility issue.
 
 ## 51 — An accessible workflow
@@ -173,7 +173,7 @@ These 22 lessons are **reference topics, not executable BrailleBlaster procedure
 
 **Reference review**
 
-- Review the reference material for version-specific assumptions, accessibility limitations, and links to authoritative documentation.
+- Evaluate focus order, accessible names/roles/states, keyboard-only completion, NVDA announcements, speech/braille output, and recovery from errors; document any inaccessible step and tested workaround.
 - Record the source/application version and any unresolved compatibility or accessibility issue.
 
 ## 52 — Decision trees
@@ -182,7 +182,7 @@ These 22 lessons are **reference topics, not executable BrailleBlaster procedure
 
 **Reference review**
 
-- Check that the proposed production decision is traceable to source requirements and has a documented quality-control step.
+- Trace each decision-tree branch to an explicit source condition, required input, selected workflow, expected output, and human QA gate; test both normal and exception branches.
 - Record the source/application version and any unresolved compatibility or accessibility issue.
 
 ## 53 — Error gallery
@@ -191,7 +191,7 @@ These 22 lessons are **reference topics, not executable BrailleBlaster procedure
 
 **Reference review**
 
-- Review the topic as a cross-reference: identify prerequisite concepts, related lessons, and any application task that requires a separate tested procedure.
+- For each error example, record the symptom, reproducible conditions, likely cause, safe source-level correction, expected result, and regression check.
 - Record the source/application version and any unresolved compatibility or accessibility issue.
 
 ## 54 — A model job: capstone walkthrough
@@ -200,7 +200,7 @@ These 22 lessons are **reference topics, not executable BrailleBlaster procedure
 
 **Reference review**
 
-- Confirm that the supplemental topic is understood and that any operational action is covered by a separately verified procedure.
+- Audit the integrated workflow from intake through delivery; confirm required inputs, decisions, validation evidence, human QA, handoff records, and unresolved-risk sign-off.
 - Record the source/application version and any unresolved compatibility or accessibility issue.
 
 ## How to turn a reference topic into a procedure
