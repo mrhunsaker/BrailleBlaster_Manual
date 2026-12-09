@@ -47,8 +47,11 @@ jobs:
 
       - name: Install mdBook and Pandoc backend
         run: |
-          cargo install mdbook --locked
+          cargo install mdbook --locked --version 0.4.52
           cargo install mdbook-pandoc --locked
+
+      - name: Check companion manual structure
+        run: python3 scripts/check_companion_manual.py
 
       - name: Remove stale dated PDFs
         run: rm -f BrailleBlaster_Training_????????.pdf
