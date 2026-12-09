@@ -30,10 +30,10 @@ an assumed dialog tab order.
 
 > [!IMPORTANT]
 > **Braille-production rule:** Before proofreading a braille-ready document,
-confirm that punctuation is being spoken at the **All** level and that speech
-verbosity is set as high as is practical. This is a recommended working
-configuration, not a substitute for checking the actual braille output and
-the document's transcription settings.
+> confirm that punctuation is being spoken at the **All** level and that speech
+> verbosity is set as high as is practical. This is a recommended working
+> configuration, not a substitute for checking the actual braille output and
+> the document's transcription settings.
 
 ### Scope of screen-reader support
 
