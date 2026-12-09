@@ -4,10 +4,12 @@ A separate, task-oriented companion to the [BrailleBlaster v3 Training curriculu
 
 ## Scope
 
-This guide follows all 54 numbered curriculum lessons, the nine integrated labs, and the capstone. Its purpose is to turn each concept into an executable procedure with two access paths:
+This guide follows all 54 numbered curriculum lessons, the nine integrated labs, and the capstone. Units 1–4 (Lessons 1–32) provide application procedures with two access paths. Unit 5 (Lessons 33–54) is a supplemental reference handbook, not 22 additional executable BrailleBlaster procedures. The purpose is to document tested application tasks without inventing controls or shortcuts:
 
-1. **Toolbar / pointer path** — the visible control, toolbar group, menu, dialog, field, and confirmation action.
+1. **Toolbar / pointer path** — identify the visible control, toolbar group, menu, dialog, field, and confirmation action where a task has an application control.
 2. **Keyboard / NVDA screen-reader path** — documented direct shortcuts first; otherwise menu-bar access, menu navigation, dialog navigation, and a verification cue.
+
+Supplemental Unit 5 topics use reference-review checks and do not pretend to document controls in external applications.
 
 ## Application baseline
 
