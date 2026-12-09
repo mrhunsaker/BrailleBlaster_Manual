@@ -28,7 +28,7 @@
 
 **Completion check**
 
-- Confirm each required view is visible and correctly arranged; verify page and element navigation, Braille Preview status, and toolbar visibility; save the document and record any navigation or announcement defect.
+- Verify the named result in the appropriate Print, Braille, Style, or Preview view; compare changed content with the source where applicable; save the editable document; and record unresolved discrepancies.
 
 ## 02 — Opening and converting Word documents
 
@@ -54,7 +54,7 @@
 
 **Completion check**
 
-- Compare the imported document with its source. Check headings, lists, tables, images and captions, equations, footnotes, metadata, reading order, and special characters; record every lost or altered structure before saving.
+- Compare the imported document with its source. Check headings, lists, tables, images/captions, equations, footnotes, metadata, reading order, and special characters; record every lost or altered structure.
 
 ## 03 — Typeface emphasis
 
@@ -77,7 +77,7 @@
 
 **Completion check**
 
-- Verify the exact selected text carries the intended typeform in Braille View, that adjacent text is unchanged, and that the saved document retains the correct emphasis boundaries.
+- Verify the exact selection carries the intended typeform in Braille View, adjacent text is unchanged, and emphasis boundaries persist after saving.
 
 ## 04 — Applying layout styles
 
@@ -103,7 +103,7 @@
 
 **Completion check**
 
-- Inspect Style View and breadcrumbs to confirm the intended style, hierarchy, nesting, continuation, and block boundaries. Compare the structure with the source and correct any layout simulated with spaces.
+- Inspect Style View and breadcrumbs for the intended style, hierarchy, nesting, continuation, and block boundaries. Compare with the source and ensure layout is not simulated with spaces.
 
 ## 05 — Applying heading levels
 
@@ -123,7 +123,7 @@
 
 **Completion check**
 
-- Inspect Style View and breadcrumbs to confirm the intended style, hierarchy, nesting, continuation, and block boundaries. Compare the structure with the source and correct any layout simulated with spaces.
+- Inspect Style View and breadcrumbs for the intended style, hierarchy, nesting, continuation, and block boundaries. Compare with the source and ensure layout is not simulated with spaces.
 
 ## 06 — Applying list formatting
 
@@ -144,7 +144,7 @@
 
 **Completion check**
 
-- Inspect Style View and breadcrumbs to confirm the intended style, hierarchy, nesting, continuation, and block boundaries. Compare the structure with the source and correct any layout simulated with spaces.
+- Inspect Style View and breadcrumbs for the intended style, hierarchy, nesting, continuation, and block boundaries. Compare with the source and ensure layout is not simulated with spaces.
 
 ## 07 — Math translation toggle
 
@@ -166,7 +166,7 @@
 
 **Completion check**
 
-- Verify the expression's symbols, grouping, spacing, row/column relationships, and translation in context. Compare the braille result with the source expression and record the math code and any unresolved ambiguity.
+- Verify symbols, grouping, spacing, row/column relationships, and translation in context. Compare the braille result with the source expression and record unresolved ambiguity.
 
 ## 08 — Complex equations and ASCII Math Hub
 
@@ -192,7 +192,7 @@
 
 **Completion check**
 
-- Verify the expression's symbols, grouping, spacing, row/column relationships, and translation in context. Compare the braille result with the source expression and record the math code and any unresolved ambiguity.
+- Verify symbols, grouping, spacing, row/column relationships, and translation in context. Compare the braille result with the source expression and record unresolved ambiguity.
 
 ## 09 — Spatial Math Editor
 
@@ -213,7 +213,7 @@
 
 **Completion check**
 
-- Verify the expression's symbols, grouping, spacing, row/column relationships, and translation in context. Compare the braille result with the source expression and record the math code and any unresolved ambiguity.
+- Verify symbols, grouping, spacing, row/column relationships, and translation in context. Compare the braille result with the source expression and record unresolved ambiguity.
 
 ## 10 — Spatial number lines
 
@@ -234,7 +234,7 @@
 
 **Completion check**
 
-- Verify the expression's symbols, grouping, spacing, row/column relationships, and translation in context. Compare the braille result with the source expression and record the math code and any unresolved ambiguity.
+- Verify symbols, grouping, spacing, row/column relationships, and translation in context. Compare the braille result with the source expression and record unresolved ambiguity.
 
 ## 11 — Contraction Relaxer
 
@@ -257,7 +257,7 @@
 
 **Completion check**
 
-- Verify the selected translation standard and scope, inspect the corrected or translated cells in Braille View, and confirm the exception or correction persists after saving and reopening the working copy.
+- Verify the named result in the appropriate Print, Braille, Style, or Preview view; compare changed content with the source where applicable; save the editable document; and record unresolved discrepancies.
 
 ## 12 — Global Find and Replace with formatting
 
@@ -281,7 +281,7 @@
 
 **Completion check**
 
-- Inspect Style View and breadcrumbs to confirm the intended style, hierarchy, nesting, continuation, and block boundaries. Compare the structure with the source and correct any layout simulated with spaces.
+- Inspect Style View and breadcrumbs for the intended style, hierarchy, nesting, continuation, and block boundaries. Compare with the source and ensure layout is not simulated with spaces.
 
 ## 13 — Paper size and connecting an embosser
 
@@ -304,4 +304,4 @@
 
 **Completion check**
 
-- Verify page dimensions, margins, embosser configuration, export format, and destination. Inspect the exported file and compare a controlled test output with the configured geometry before production.
+- Verify page dimensions, margins, embosser configuration, export format, and destination. Inspect the exported file and compare controlled test output with the specified geometry.
