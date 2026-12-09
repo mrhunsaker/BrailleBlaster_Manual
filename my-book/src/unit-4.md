@@ -9,11 +9,17 @@
 
 **Toolbar / pointer procedure**
 
-Create or select the table and open Table Editor. Navigate cells and edit content; verify row/column headers and reading order. Use Translation > Six Key Mode when direct braille entry is required. Check the table in Braille View and Preview.
+1. Create or select the table and open Table Editor
+2. Navigate cells and edit content
+3. verify row/column headers and reading order
+4. Use Translation > Six Key Mode when direct braille entry is required
+5. Check the table in Braille View and Preview
 
 **Screen-reader / keyboard procedure**
 
-`Alt+X` toggles Six Key Mode in Print View and Table Editor. Use Tab/arrow keys to move between cells; verify cell coordinates and headers.
+1. `Alt+X` toggles Six Key Mode in Print View and Table Editor
+2. Use Tab/arrow keys to move between cells
+3. verify cell coordinates and headers
 
 > [!IMPORTANT]
 > **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
@@ -24,11 +30,18 @@ Create or select the table and open Table Editor. Navigate cells and edit conten
 
 **Toolbar / pointer procedure**
 
-Place the cursor at the intended break point. Insert the appropriate page or line break; inspect Braille Preview to ensure content starts and ends on the intended page. Avoid repeated blank paragraphs as a layout technique.
+1. Place the cursor at the intended break point
+2. Insert the appropriate page or line break
+3. inspect Braille Preview to ensure content starts and ends on the intended page
+4. Avoid repeated blank paragraphs as a layout technique
 
 **Screen-reader / keyboard procedure**
 
-`Ctrl+Enter` page break; `Shift+Enter` line break. Use `Alt+Home` to inspect page layout.
+1. `Ctrl+Enter` page break
+2. `Shift+Enter` line break
+3. Use `Alt+Home` to inspect page layout
+
+**Completion check**
 
 > [!IMPORTANT]
 > **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
@@ -39,11 +52,17 @@ Place the cursor at the intended break point. Insert the appropriate page or lin
 
 **Toolbar / pointer procedure**
 
-Inspect the source image and its surrounding text. Use the image/description workflow available in the imported document; enter a concise, useful description, retain the caption, and coordinate tactile graphic production where needed. Verify image presence and reading order after import.
+1. Inspect the source image and its surrounding text
+2. Use the image/description workflow available in the imported document
+3. enter a concise, useful description
+4. retain the caption, and coordinate tactile graphic production where needed
+5. Verify image presence and reading order after import
 
 **Screen-reader / keyboard procedure**
 
-Use `Ctrl+O` for source import and keyboard navigation through labelled image/description controls. Exact toolbar button names are build-dependent and must be confirmed; do not rely on an unlabeled icon.
+1. Use `Ctrl+O` for source import and keyboard navigation through labelled image/description controls
+2. Exact toolbar button names are build-dependent and must be confirmed
+3. do not rely on an unlabeled icon
 
 > [!IMPORTANT]
 > **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
@@ -54,11 +73,16 @@ Use `Ctrl+O` for source import and keyboard navigation through labelled image/de
 
 **Toolbar / pointer procedure**
 
-Select the affected text in the editing context and invoke **Correct Braille Translation**. Enter the correction using the documented correction interface, apply it, then recheck Braille View and saved output.
+1. Select the affected text in the editing context and invoke **Correct Braille Translation**
+2. Enter the correction using the documented correction interface
+3. apply it, then recheck Braille View and saved output
 
 **Screen-reader / keyboard procedure**
 
-`Ctrl+T` opens Correct Braille Translation. Follow labelled controls with Tab and verify the corrected cells before accepting.
+1. `Ctrl+T` opens Correct Braille Translation
+2. Follow labelled controls with Tab and verify the corrected cells before accepting
+
+**Completion check**
 
 > [!IMPORTANT]
 > **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
@@ -69,11 +93,15 @@ Select the affected text in the editing context and invoke **Correct Braille Tra
 
 **Toolbar / pointer procedure**
 
-Open **Settings > Translation Settings > Braille Standard** and confirm the code required by the job. Apply appropriate styles/translation handling to technical passages, then proofread the resulting braille in context.
+1. Open **Settings > Translation Settings > Braille Standard** and confirm the code required by the job
+2. Apply appropriate styles/translation handling to technical passages
+3. then proofread the resulting braille in context
 
 **Screen-reader / keyboard procedure**
 
-Use Alt-menu navigation to Settings > Translation Settings. No universal direct shortcut for changing the Braille Standard is asserted; verify the selected value via screen-reader announcement.
+1. Use Alt-menu navigation to Settings > Translation Settings
+2. No universal direct shortcut for changing the Braille Standard is asserted
+3. verify the selected value via screen-reader announcement
 
 > [!IMPORTANT]
 > **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
@@ -84,11 +112,18 @@ Use Alt-menu navigation to Settings > Translation Settings. No universal direct 
 
 **Toolbar / pointer procedure**
 
-Select/position at the target prose and use Wrap Prose before inserting line numbers where appropriate. Insert and edit numbers, then inspect line alignment and sequence.
+1. Select/position at the target prose and use Wrap Prose before inserting line numbers where appropriate
+2. Insert and edit numbers
+3. then inspect line alignment and sequence
 
 **Screen-reader / keyboard procedure**
 
-`Ctrl+F2` Wrap Prose; `F2` insert line number; `Ctrl+Shift+F2` edit line number. Confirm the target line before applying.
+1. `Ctrl+F2` Wrap Prose
+2. `F2` insert line number
+3. `Ctrl+Shift+F2` edit line number
+4. Confirm the target line before applying
+
+**Completion check**
 
 > [!IMPORTANT]
 > **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
@@ -99,11 +134,17 @@ Select/position at the target prose and use Wrap Prose before inserting line num
 
 **Toolbar / pointer procedure**
 
-Use the Glossary or Index style loadout for the relevant entries. Apply consistent entry and subentry levels; check alphabetical order and page references after pagination. Follow the companion indexing workflow reference for marker handling.
+1. Use the Glossary or Index style loadout for the relevant entries
+2. Apply consistent entry and subentry levels
+3. check alphabetical order and page references after pagination
+4. Follow the companion indexing workflow reference for marker handling
 
 **Screen-reader / keyboard procedure**
 
-Glossary `Ctrl+Shift+G`; Index `Ctrl+Shift+I`; apply level with `Alt+1`–`Alt+8`. Use `Ctrl+G` to verify referenced pages.
+1. Glossary `Ctrl+Shift+G`
+2. Index `Ctrl+Shift+I`
+3. apply level with `Alt+1`–`Alt+8`
+4. Use `Ctrl+G` to verify referenced pages
 
 > [!IMPORTANT]
 > **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
@@ -114,11 +155,29 @@ Glossary `Ctrl+Shift+G`; Index `Ctrl+Shift+I`; apply level with `Alt+1`–`Alt+8
 
 **Toolbar / pointer procedure**
 
-Save a working copy. Run **Tools > Spell Check**. Complete separate passes: accuracy against print; structure in Style View/Breadcrumbs; emphasis and notes; math; page/volume/TOC; final braille. Fix errors in the editable source, export BRF/PEF, reopen BRF in Braille Preview and proofread the final output.
+1. Save a working copy
+2. Run **Tools > Spell Check**
+3. Complete separate passes: accuracy against print
+4. structure in Style View/Breadcrumbs
+5. emphasis and notes
+6. math
+7. page/volume/TOC
+8. final braille
+9. Fix errors in the editable source
+10. export BRF/PEF
+11. reopen BRF in Braille Preview and proofread the final output
 
 **Screen-reader / keyboard procedure**
 
-`F7` spell check; `Alt+Home` Braille Preview; `Ctrl+G` Go To Page; `Ctrl+Up` / `Ctrl+Down` element navigation. `Ctrl+S` save; export via File > Export. BRF is read-only in BrailleBlaster.
+1. `F7` spell check
+2. `Alt+Home` Braille Preview
+3. `Ctrl+G` Go To Page
+4. `Ctrl+Up` / `Ctrl+Down` element navigation
+5. `Ctrl+S` save
+6. export via File > Export
+7. BRF is read-only in BrailleBlaster
+
+**Completion check**
 
 > [!IMPORTANT]
 > **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.

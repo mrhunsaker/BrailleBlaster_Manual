@@ -9,11 +9,16 @@
 
 **Toolbar / pointer procedure**
 
-Open the NIMAS XML or ZIP using **File > Open**. Open the Book Tree, inspect sections/headings, navigate to content, and verify images, math, tables and metadata against the source package.
+1. Open the NIMAS XML or ZIP using **File > Open**
+2. Open the Book Tree
+3. inspect sections/headings
+4. navigate to content, and verify images, math, tables and metadata against the source package
 
 **Screen-reader / keyboard procedure**
 
-`Ctrl+O`; `Alt+End` opens Book Tree. Use arrow keys to move through the tree and Enter to open/select the announced node.
+1. `Ctrl+O`
+2. `Alt+End` opens Book Tree
+3. Use arrow keys to move through the tree and Enter to open/select the announced node
 
 > [!IMPORTANT]
 > **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
@@ -24,11 +29,18 @@ Open the NIMAS XML or ZIP using **File > Open**. Open the Book Tree, inspect sec
 
 **Toolbar / pointer procedure**
 
-Set **Settings > Page Numbers**. Insert a running head using **Insert > Running Head**. To correct an existing number use **Edit > Edit Page Number**. Verify page sequence and running head in Braille Preview.
+1. Set **Settings > Page Numbers**
+2. Insert a running head using **Insert > Running Head**
+3. To correct an existing number use **Edit > Edit Page Number**
+4. Verify page sequence and running head in Braille Preview
 
 **Screen-reader / keyboard procedure**
 
-`Ctrl+5` converts selected text to a print page number. Use Alt-menu navigation for Insert, Settings, and Edit. Braille Preview: `Alt+Home`.
+1. `Ctrl+5` converts selected text to a print page number
+2. Use Alt-menu navigation for Insert, Settings, and Edit
+3. Braille Preview: `Alt+Home`
+
+**Completion check**
 
 > [!IMPORTANT]
 > **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
@@ -39,11 +51,16 @@ Set **Settings > Page Numbers**. Insert a running head using **Insert > Running 
 
 **Toolbar / pointer procedure**
 
-Select or place the cursor at the note paragraph and apply the Notes loadout/style. Ensure the note is clearly distinguished from the source and uses the appropriate note convention. Inspect Style and Braille Views.
+1. Select or place the cursor at the note paragraph and apply the Notes loadout/style
+2. Ensure the note is clearly distinguished from the source and uses the appropriate note convention
+3. Inspect Style and Braille Views
 
 **Screen-reader / keyboard procedure**
 
-Notes loadout `Ctrl+Shift+N`, then appropriate `Alt+1`–`Alt+8` style level. Confirm note boundaries by element navigation.
+1. Notes loadout `Ctrl+Shift+N`, then appropriate `Alt+1`–`Alt+8` style level
+2. Confirm note boundaries by element navigation
+
+**Completion check**
 
 > [!IMPORTANT]
 > **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
@@ -54,11 +71,16 @@ Notes loadout `Ctrl+Shift+N`, then appropriate `Alt+1`–`Alt+8` style level. Co
 
 **Toolbar / pointer procedure**
 
-Use the TOC Builder and Volume Manager tools (the curriculum locates these in the Debug menu in 3.x). Generate/update the TOC only after headings and pagination are stable. Insert volume breaks as required, then compare TOC entries and page references with Braille Preview.
+1. Use the TOC Builder and Volume Manager tools (the curriculum locates these in the Debug menu in 3.x)
+2. Generate/update the TOC only after headings and pagination are stable
+3. Insert volume breaks as required
+4. then compare TOC entries and page references with Braille Preview
 
 **Screen-reader / keyboard procedure**
 
-Enable Debug menu if hidden using the documented toggle `Ctrl+Shift+` (backtick). Then use Alt-menu navigation and arrows to TOC Builder or Volume Manager. Verify exact menu exposure in target build.
+1. Enable Debug menu if hidden using the documented toggle `Ctrl+Shift+` (backtick)
+2. Then use Alt-menu navigation and arrows to TOC Builder or Volume Manager
+3. Verify exact menu exposure in target build
 
 > [!IMPORTANT]
 > **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
@@ -69,11 +91,18 @@ Enable Debug menu if hidden using the documented toggle `Ctrl+Shift+` (backtick)
 
 **Toolbar / pointer procedure**
 
-Open T-Page Generator from the Debug menu. Enter the required front-matter/page details, generate, then inspect placement, sequence, and page numbering in Braille Preview. Treat generated pages as drafts requiring proofreading.
+1. Open T-Page Generator from the Debug menu
+2. Enter the required front-matter/page details, generate
+3. then inspect placement, sequence, and page numbering in Braille Preview
+4. Treat generated pages as drafts requiring proofreading
 
 **Screen-reader / keyboard procedure**
 
-Toggle Debug menu with `Ctrl+Shift+` (backtick), then navigate by announced menu items. Dialog-specific field order must be verified.
+1. Toggle Debug menu with `Ctrl+Shift+` (backtick)
+2. then navigate by announced menu items
+3. Dialog-specific field order must be verified
+
+**Completion check**
 
 > [!IMPORTANT]
 > **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.

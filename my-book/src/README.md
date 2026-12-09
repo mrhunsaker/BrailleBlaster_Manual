@@ -34,7 +34,8 @@ See `verification.md` before publishing this guide as a tested accessibility res
 
 ## Primary accessibility environment
 
-The primary screen-reader target is **Windows 11 + NVDA**. For brailling and
-proofreading, configure punctuation/symbol level to **All** and speech
-verbosity to the highest practical level. See [Accessibility and keyboard
-conventions](accessibility.md) for the setup guidance and caveats.
+The primary screen-reader target is **Windows 11 + NVDA** (not Windows Narrator).
+Before braille proofreading, set NVDA's punctuation/symbol level to **All** and
+use the highest practical speech-detail/verbosity settings available. See
+[Accessibility and keyboard conventions](accessibility.md) for the step-by-step
+setup and keyboard navigation rules.

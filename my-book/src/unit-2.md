@@ -9,11 +9,15 @@
 
 **Toolbar / pointer procedure**
 
-Use **File > Open** and select `.md` or `.odt`. Inspect Print and Style Views, headings, lists, emphasis, tables, and special characters; correct structural mismatches before output.
+1. Use **File > Open** and select `.md` or `.odt`
+2. Inspect Print and Style Views, headings, lists, emphasis, tables, and special characters
+3. correct structural mismatches before output
 
 **Screen-reader / keyboard procedure**
 
-`Ctrl+O`; use file chooser keyboard navigation. Inspect imported elements with `Ctrl+Up` / `Ctrl+Down`.
+1. `Ctrl+O`
+2. use file chooser keyboard navigation
+3. Inspect imported elements with `Ctrl+Up` / `Ctrl+Down`
 
 > [!IMPORTANT]
 > **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
@@ -24,11 +28,20 @@ Use **File > Open** and select `.md` or `.odt`. Inspect Print and Style Views, h
 
 **Toolbar / pointer procedure**
 
-Use **File > Open** for supported source types. For NIMAS packages, inspect the Book Tree and source hierarchy. Compare imported content with the original source; verify math, images, metadata, navigation and reading order.
+1. Use **File > Open** for supported source types
+2. For NIMAS packages
+3. inspect the Book Tree and source hierarchy
+4. Compare imported content with the original source
+5. verify math, images, metadata, navigation and reading order
 
 **Screen-reader / keyboard procedure**
 
-`Ctrl+O`; for NIMAS, `Alt+End` opens Book Tree. Use arrows to traverse sections and Enter to select. Import-specific dialog controls need live label verification.
+1. `Ctrl+O`
+2. for NIMAS, `Alt+End` opens Book Tree
+3. Use arrows to traverse sections and Enter to select
+4. Import-specific dialog controls need live label verification
+
+**Completion check**
 
 > [!IMPORTANT]
 > **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
@@ -39,11 +52,19 @@ Use **File > Open** for supported source types. For NIMAS packages, inspect the 
 
 **Toolbar / pointer procedure**
 
-Inspect the source before opening. Choose direct **File > Open** when structure is usable; preprocess only when the source requires it. After import, compare structure and content against the source and record any conversion losses.
+1. Inspect the source before opening
+2. Choose direct **File > Open** when structure is usable
+3. preprocess only when the source requires it
+4. After import
+5. compare structure and content against the source and record any conversion losses
 
 **Screen-reader / keyboard procedure**
 
-`Ctrl+O`; navigate source files in the chooser. Use element navigation and Style View for structural audit.
+1. `Ctrl+O`
+2. navigate source files in the chooser
+3. Use element navigation and Style View for structural audit
+
+**Completion check**
 
 > [!IMPORTANT]
 > **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
@@ -54,11 +75,15 @@ Inspect the source before opening. Choose direct **File > Open** when structure 
 
 **Toolbar / pointer procedure**
 
-Use BrailleBlaster's normal supported import workflow; Pandoc generally operates behind the scenes. Inspect the converted result and diagnose missing/flattened structures at the source. Do not assume installing Pandoc is required for ordinary course use.
+1. Use BrailleBlaster's normal supported import workflow
+2. Pandoc generally operates behind the scenes
+3. Inspect the converted result and diagnose missing/flattened structures at the source
+4. Do not assume installing Pandoc is required for ordinary course use
 
 **Screen-reader / keyboard procedure**
 
-Keyboard route follows the relevant File > Open workflow (`Ctrl+O`). Pandoc itself is not a toolbar action in this lesson.
+1. Keyboard route follows the relevant File > Open workflow (`Ctrl+O`)
+2. Pandoc itself is not a toolbar action in this lesson
 
 > [!IMPORTANT]
 > **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
@@ -69,11 +94,19 @@ Keyboard route follows the relevant File > Open workflow (`Ctrl+O`). Pandoc itse
 
 **Toolbar / pointer procedure**
 
-Apply the matching loadout and style level to each structural block. For containers, inspect Breadcrumbs and Style View; verify indentation, continuation lines, and boundaries. Do not simulate layout with typed spaces.
+1. Apply the matching loadout and style level to each structural block
+2. For containers
+3. inspect Breadcrumbs and Style View
+4. verify indentation, continuation lines, and boundaries
+5. Do not simulate layout with typed spaces
 
 **Screen-reader / keyboard procedure**
 
-Use relevant loadouts: Poetry `Ctrl+Shift+P`, Plays `Ctrl+Shift+A`, Lists `Ctrl+Shift+L`; levels `Alt+1`–`Alt+8`. Use `Ctrl+R` to repeat a style where appropriate.
+1. Use relevant loadouts: Poetry `Ctrl+Shift+P`, Plays `Ctrl+Shift+A`, Lists `Ctrl+Shift+L`
+2. levels `Alt+1`–`Alt+8`
+3. Use `Ctrl+R` to repeat a style where appropriate
+
+**Completion check**
 
 > [!IMPORTANT]
 > **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
@@ -84,11 +117,17 @@ Use relevant loadouts: Poetry `Ctrl+Shift+P`, Plays `Ctrl+Shift+A`, Lists `Ctrl+
 
 **Toolbar / pointer procedure**
 
-Prepare and proofread the structured source first. Use the eBraille workflow documented for the installed BrailleBlaster build; inspect navigation and semantic structure in the output reader/validator before distribution.
+1. Prepare and proofread the structured source first
+2. Use the eBraille workflow documented for the installed BrailleBlaster build
+3. inspect navigation and semantic structure in the output reader/validator before distribution
 
 **Screen-reader / keyboard procedure**
 
-Menu and toolbar names for eBraille export must be checked against the target release; do not substitute BRF export. Use Tab/arrow navigation in any export dialog and verify selected format.
+1. Menu and toolbar names for eBraille export must be checked against the target release
+2. do not substitute BRF export
+3. Use Tab/arrow navigation in any export dialog and verify selected format
+
+**Completion check**
 
 > [!IMPORTANT]
 > **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.

@@ -9,10 +9,24 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Concepts covered:** Source quality, semantic structure, import risk and source triage.
 
-**Toolbar / pointer path:** Where the concept is an in-application task, begin in the relevant view and use the named command in the corresponding core lesson. For source-authoring tasks, use the source application's own labelled styles, export controls, and accessibility labels; this companion does not invent BrailleBlaster toolbar buttons for external applications.
+**Toolbar / pointer path**
 
-**Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
+1. Decide whether the task takes place in BrailleBlaster or in a separate source-authoring application.
+2. If it takes place in BrailleBlaster, follow the relevant core lesson for the named command and view.
+3. If it takes place in another application, use that application's labelled styles, menus, and export controls. Do not look for a BrailleBlaster toolbar button for an external-app task.
 
+**Screen-reader / keyboard path**
+
+1. In a source application, use its accessible menu bar and labelled controls.
+2. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when one applies.
+3. If no documented shortcut applies, press `Alt` and wait for NVDA to announce the active menu. Use only a mnemonic that NVDA actually announces.
+4. If no mnemonic is announced, use `Left Arrow` / `Right Arrow` to choose a menu, `Down Arrow` to open it, and `Up Arrow` / `Down Arrow` to move through items. Press `Enter` to activate.
+5. In a dialog, use `Tab` / `Shift+Tab` to move between controls. Listen for each control's label and value before confirming.
+
+**Completion check**
+
+- Confirm that the source content, structure, encoding, and production requirements are preserved.
+- Record the application and version, plus any control path that remains unverified.
 > [!IMPORTANT]
 > **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
 
@@ -20,9 +34,19 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Concepts covered:** Headings, lists, emphasis, links, tables, code and source markup.
 
-**Toolbar / pointer path:** Where the concept is an in-application task, begin in the relevant view and use the named command in the corresponding core lesson. For source-authoring tasks, use the source application's own labelled styles, export controls, and accessibility labels; this companion does not invent BrailleBlaster toolbar buttons for external applications.
+**Toolbar / pointer path**
 
-**Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
+1. Decide whether the task takes place in BrailleBlaster or in a separate source-authoring application.
+2. If it takes place in BrailleBlaster, follow the relevant core lesson for the named command and view.
+3. If it takes place in another application, use that application's labelled styles, menus, and export controls. Do not look for a BrailleBlaster toolbar button for an external-app task.
+
+**Screen-reader / keyboard path**
+
+1. In a source application, use its accessible menu bar and labelled controls.
+2. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when one applies.
+3. If no documented shortcut applies, press `Alt` and wait for NVDA to announce the active menu. Use only a mnemonic that NVDA actually announces.
+4. If no mnemonic is announced, use `Left Arrow` / `Right Arrow` to choose a menu, `Down Arrow` to open it, and `Up Arrow` / `Down Arrow` to move through items. Press `Enter` to activate.
+5. In a dialog, use `Tab` / `Shift+Tab` to move between controls. Listen for each control's label and value before confirming.
 
 > [!IMPORTANT]
 > **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
@@ -31,9 +55,21 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Concepts covered:** Word paragraph/character styles, heading hierarchy, lists and semantic source preparation.
 
-**Toolbar / pointer path:** Where the concept is an in-application task, begin in the relevant view and use the named command in the corresponding core lesson. For source-authoring tasks, use the source application's own labelled styles, export controls, and accessibility labels; this companion does not invent BrailleBlaster toolbar buttons for external applications.
+**Toolbar / pointer path**
 
-**Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
+1. Decide whether the task takes place in BrailleBlaster or in a separate source-authoring application.
+2. If it takes place in BrailleBlaster, follow the relevant core lesson for the named command and view.
+3. If it takes place in another application, use that application's labelled styles, menus, and export controls. Do not look for a BrailleBlaster toolbar button for an external-app task.
+
+**Screen-reader / keyboard path**
+
+1. In a source application, use its accessible menu bar and labelled controls.
+2. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when one applies.
+3. If no documented shortcut applies, press `Alt` and wait for NVDA to announce the active menu. Use only a mnemonic that NVDA actually announces.
+4. If no mnemonic is announced, use `Left Arrow` / `Right Arrow` to choose a menu, `Down Arrow` to open it, and `Up Arrow` / `Down Arrow` to move through items. Press `Enter` to activate.
+5. In a dialog, use `Tab` / `Shift+Tab` to move between controls. Listen for each control's label and value before confirming.
+
+**Completion check**
 
 > [!IMPORTANT]
 > **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
@@ -42,9 +78,11 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Concepts covered:** Cross-application source authoring, export and structure preservation.
 
-**Toolbar / pointer path:** Where the concept is an in-application task, begin in the relevant view and use the named command in the corresponding core lesson. For source-authoring tasks, use the source application's own labelled styles, export controls, and accessibility labels; this companion does not invent BrailleBlaster toolbar buttons for external applications.
+**Toolbar / pointer path**
 
-**Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
+1. Decide whether the task takes place in BrailleBlaster or in a separate source-authoring application.
+2. If it takes place in BrailleBlaster, follow the relevant core lesson for the named command and view.
+3. If it takes place in another application, use that application's labelled styles, menus, and export controls. Do not look for a BrailleBlaster toolbar button for an external-app task.
 
 > [!IMPORTANT]
 > **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
@@ -53,9 +91,13 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Concepts covered:** Elements, attributes, hierarchy, namespaces and source inspection.
 
-**Toolbar / pointer path:** Where the concept is an in-application task, begin in the relevant view and use the named command in the corresponding core lesson. For source-authoring tasks, use the source application's own labelled styles, export controls, and accessibility labels; this companion does not invent BrailleBlaster toolbar buttons for external applications.
+**Toolbar / pointer path**
 
-**Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
+1. Decide whether the task takes place in BrailleBlaster or in a separate source-authoring application.
+2. If it takes place in BrailleBlaster, follow the relevant core lesson for the named command and view.
+3. If it takes place in another application, use that application's labelled styles, menus, and export controls. Do not look for a BrailleBlaster toolbar button for an external-app task.
+
+**Screen-reader / keyboard path**
 
 > [!IMPORTANT]
 > **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
@@ -64,9 +106,19 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Concepts covered:** Accessible textbook structure, package components and mathematical markup.
 
-**Toolbar / pointer path:** Where the concept is an in-application task, begin in the relevant view and use the named command in the corresponding core lesson. For source-authoring tasks, use the source application's own labelled styles, export controls, and accessibility labels; this companion does not invent BrailleBlaster toolbar buttons for external applications.
+**Toolbar / pointer path**
 
-**Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
+1. Decide whether the task takes place in BrailleBlaster or in a separate source-authoring application.
+2. If it takes place in BrailleBlaster, follow the relevant core lesson for the named command and view.
+3. If it takes place in another application, use that application's labelled styles, menus, and export controls. Do not look for a BrailleBlaster toolbar button for an external-app task.
+
+**Screen-reader / keyboard path**
+
+1. In a source application, use its accessible menu bar and labelled controls.
+2. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when one applies.
+3. If no documented shortcut applies, press `Alt` and wait for NVDA to announce the active menu. Use only a mnemonic that NVDA actually announces.
+4. If no mnemonic is announced, use `Left Arrow` / `Right Arrow` to choose a menu, `Down Arrow` to open it, and `Up Arrow` / `Down Arrow` to move through items. Press `Enter` to activate.
+5. In a dialog, use `Tab` / `Shift+Tab` to move between controls. Listen for each control's label and value before confirming.
 
 > [!IMPORTANT]
 > **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
@@ -75,9 +127,21 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Concepts covered:** ZIP/package contents, manifests, resources and file relationships.
 
-**Toolbar / pointer path:** Where the concept is an in-application task, begin in the relevant view and use the named command in the corresponding core lesson. For source-authoring tasks, use the source application's own labelled styles, export controls, and accessibility labels; this companion does not invent BrailleBlaster toolbar buttons for external applications.
+**Toolbar / pointer path**
 
-**Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
+1. Decide whether the task takes place in BrailleBlaster or in a separate source-authoring application.
+2. If it takes place in BrailleBlaster, follow the relevant core lesson for the named command and view.
+3. If it takes place in another application, use that application's labelled styles, menus, and export controls. Do not look for a BrailleBlaster toolbar button for an external-app task.
+
+**Screen-reader / keyboard path**
+
+1. In a source application, use its accessible menu bar and labelled controls.
+2. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when one applies.
+3. If no documented shortcut applies, press `Alt` and wait for NVDA to announce the active menu. Use only a mnemonic that NVDA actually announces.
+4. If no mnemonic is announced, use `Left Arrow` / `Right Arrow` to choose a menu, `Down Arrow` to open it, and `Up Arrow` / `Down Arrow` to move through items. Press `Enter` to activate.
+5. In a dialog, use `Tab` / `Shift+Tab` to move between controls. Listen for each control's label and value before confirming.
+
+**Completion check**
 
 > [!IMPORTANT]
 > **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
@@ -86,9 +150,11 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Concepts covered:** Document structure, equations, commands, packages and conversion readiness.
 
-**Toolbar / pointer path:** Where the concept is an in-application task, begin in the relevant view and use the named command in the corresponding core lesson. For source-authoring tasks, use the source application's own labelled styles, export controls, and accessibility labels; this companion does not invent BrailleBlaster toolbar buttons for external applications.
+**Toolbar / pointer path**
 
-**Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
+1. Decide whether the task takes place in BrailleBlaster or in a separate source-authoring application.
+2. If it takes place in BrailleBlaster, follow the relevant core lesson for the named command and view.
+3. If it takes place in another application, use that application's labelled styles, menus, and export controls. Do not look for a BrailleBlaster toolbar button for an external-app task.
 
 > [!IMPORTANT]
 > **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
@@ -97,9 +163,13 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Concepts covered:** Unicode, encodings, braille patterns, normalization and character integrity.
 
-**Toolbar / pointer path:** Where the concept is an in-application task, begin in the relevant view and use the named command in the corresponding core lesson. For source-authoring tasks, use the source application's own labelled styles, export controls, and accessibility labels; this companion does not invent BrailleBlaster toolbar buttons for external applications.
+**Toolbar / pointer path**
 
-**Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
+1. Decide whether the task takes place in BrailleBlaster or in a separate source-authoring application.
+2. If it takes place in BrailleBlaster, follow the relevant core lesson for the named command and view.
+3. If it takes place in another application, use that application's labelled styles, menus, and export controls. Do not look for a BrailleBlaster toolbar button for an external-app task.
+
+**Screen-reader / keyboard path**
 
 > [!IMPORTANT]
 > **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
@@ -108,9 +178,19 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Concepts covered:** Born-digital versus scanned PDFs, OCR workflow, correction and source comparison.
 
-**Toolbar / pointer path:** Where the concept is an in-application task, begin in the relevant view and use the named command in the corresponding core lesson. For source-authoring tasks, use the source application's own labelled styles, export controls, and accessibility labels; this companion does not invent BrailleBlaster toolbar buttons for external applications.
+**Toolbar / pointer path**
 
-**Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
+1. Decide whether the task takes place in BrailleBlaster or in a separate source-authoring application.
+2. If it takes place in BrailleBlaster, follow the relevant core lesson for the named command and view.
+3. If it takes place in another application, use that application's labelled styles, menus, and export controls. Do not look for a BrailleBlaster toolbar button for an external-app task.
+
+**Screen-reader / keyboard path**
+
+1. In a source application, use its accessible menu bar and labelled controls.
+2. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when one applies.
+3. If no documented shortcut applies, press `Alt` and wait for NVDA to announce the active menu. Use only a mnemonic that NVDA actually announces.
+4. If no mnemonic is announced, use `Left Arrow` / `Right Arrow` to choose a menu, `Down Arrow` to open it, and `Up Arrow` / `Down Arrow` to move through items. Press `Enter` to activate.
+5. In a dialog, use `Tab` / `Shift+Tab` to move between controls. Listen for each control's label and value before confirming.
 
 > [!IMPORTANT]
 > **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
@@ -119,9 +199,21 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Concepts covered:** Format distinctions, use cases and conversion implications.
 
-**Toolbar / pointer path:** Where the concept is an in-application task, begin in the relevant view and use the named command in the corresponding core lesson. For source-authoring tasks, use the source application's own labelled styles, export controls, and accessibility labels; this companion does not invent BrailleBlaster toolbar buttons for external applications.
+**Toolbar / pointer path**
 
-**Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
+1. Decide whether the task takes place in BrailleBlaster or in a separate source-authoring application.
+2. If it takes place in BrailleBlaster, follow the relevant core lesson for the named command and view.
+3. If it takes place in another application, use that application's labelled styles, menus, and export controls. Do not look for a BrailleBlaster toolbar button for an external-app task.
+
+**Screen-reader / keyboard path**
+
+1. In a source application, use its accessible menu bar and labelled controls.
+2. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when one applies.
+3. If no documented shortcut applies, press `Alt` and wait for NVDA to announce the active menu. Use only a mnemonic that NVDA actually announces.
+4. If no mnemonic is announced, use `Left Arrow` / `Right Arrow` to choose a menu, `Down Arrow` to open it, and `Up Arrow` / `Down Arrow` to move through items. Press `Enter` to activate.
+5. In a dialog, use `Tab` / `Shift+Tab` to move between controls. Listen for each control's label and value before confirming.
+
+**Completion check**
 
 > [!IMPORTANT]
 > **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
@@ -130,9 +222,11 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Concepts covered:** Using reference aids and validating shortcut/version applicability.
 
-**Toolbar / pointer path:** Where the concept is an in-application task, begin in the relevant view and use the named command in the corresponding core lesson. For source-authoring tasks, use the source application's own labelled styles, export controls, and accessibility labels; this companion does not invent BrailleBlaster toolbar buttons for external applications.
+**Toolbar / pointer path**
 
-**Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
+1. Decide whether the task takes place in BrailleBlaster or in a separate source-authoring application.
+2. If it takes place in BrailleBlaster, follow the relevant core lesson for the named command and view.
+3. If it takes place in another application, use that application's labelled styles, menus, and export controls. Do not look for a BrailleBlaster toolbar button for an external-app task.
 
 > [!IMPORTANT]
 > **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
@@ -141,9 +235,19 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Concepts covered:** Page dimensions, margins, capacity estimates and volume planning.
 
-**Toolbar / pointer path:** Where the concept is an in-application task, begin in the relevant view and use the named command in the corresponding core lesson. For source-authoring tasks, use the source application's own labelled styles, export controls, and accessibility labels; this companion does not invent BrailleBlaster toolbar buttons for external applications.
+**Toolbar / pointer path**
 
-**Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
+1. Decide whether the task takes place in BrailleBlaster or in a separate source-authoring application.
+2. If it takes place in BrailleBlaster, follow the relevant core lesson for the named command and view.
+3. If it takes place in another application, use that application's labelled styles, menus, and export controls. Do not look for a BrailleBlaster toolbar button for an external-app task.
+
+**Screen-reader / keyboard path**
+
+1. In a source application, use its accessible menu bar and labelled controls.
+2. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when one applies.
+3. If no documented shortcut applies, press `Alt` and wait for NVDA to announce the active menu. Use only a mnemonic that NVDA actually announces.
+4. If no mnemonic is announced, use `Left Arrow` / `Right Arrow` to choose a menu, `Down Arrow` to open it, and `Up Arrow` / `Down Arrow` to move through items. Press `Enter` to activate.
+5. In a dialog, use `Tab` / `Shift+Tab` to move between controls. Listen for each control's label and value before confirming.
 
 > [!IMPORTANT]
 > **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
@@ -152,9 +256,21 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Concepts covered:** Description principles, tactile suitability and resource selection.
 
-**Toolbar / pointer path:** Where the concept is an in-application task, begin in the relevant view and use the named command in the corresponding core lesson. For source-authoring tasks, use the source application's own labelled styles, export controls, and accessibility labels; this companion does not invent BrailleBlaster toolbar buttons for external applications.
+**Toolbar / pointer path**
 
-**Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
+1. Decide whether the task takes place in BrailleBlaster or in a separate source-authoring application.
+2. If it takes place in BrailleBlaster, follow the relevant core lesson for the named command and view.
+3. If it takes place in another application, use that application's labelled styles, menus, and export controls. Do not look for a BrailleBlaster toolbar button for an external-app task.
+
+**Screen-reader / keyboard path**
+
+1. In a source application, use its accessible menu bar and labelled controls.
+2. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when one applies.
+3. If no documented shortcut applies, press `Alt` and wait for NVDA to announce the active menu. Use only a mnemonic that NVDA actually announces.
+4. If no mnemonic is announced, use `Left Arrow` / `Right Arrow` to choose a menu, `Down Arrow` to open it, and `Up Arrow` / `Down Arrow` to move through items. Press `Enter` to activate.
+5. In a dialog, use `Tab` / `Shift+Tab` to move between controls. Listen for each control's label and value before confirming.
+
+**Completion check**
 
 > [!IMPORTANT]
 > **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
@@ -163,9 +279,11 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Concepts covered:** Subject-specific complexity, codes, notation and workflow choices.
 
-**Toolbar / pointer path:** Where the concept is an in-application task, begin in the relevant view and use the named command in the corresponding core lesson. For source-authoring tasks, use the source application's own labelled styles, export controls, and accessibility labels; this companion does not invent BrailleBlaster toolbar buttons for external applications.
+**Toolbar / pointer path**
 
-**Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
+1. Decide whether the task takes place in BrailleBlaster or in a separate source-authoring application.
+2. If it takes place in BrailleBlaster, follow the relevant core lesson for the named command and view.
+3. If it takes place in another application, use that application's labelled styles, menus, and export controls. Do not look for a BrailleBlaster toolbar button for an external-app task.
 
 > [!IMPORTANT]
 > **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
@@ -174,9 +292,13 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Concepts covered:** Intake data, requirements, style decisions and production documentation.
 
-**Toolbar / pointer path:** Where the concept is an in-application task, begin in the relevant view and use the named command in the corresponding core lesson. For source-authoring tasks, use the source application's own labelled styles, export controls, and accessibility labels; this companion does not invent BrailleBlaster toolbar buttons for external applications.
+**Toolbar / pointer path**
 
-**Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
+1. Decide whether the task takes place in BrailleBlaster or in a separate source-authoring application.
+2. If it takes place in BrailleBlaster, follow the relevant core lesson for the named command and view.
+3. If it takes place in another application, use that application's labelled styles, menus, and export controls. Do not look for a BrailleBlaster toolbar button for an external-app task.
+
+**Screen-reader / keyboard path**
 
 > [!IMPORTANT]
 > **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
@@ -185,9 +307,19 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Concepts covered:** Folder structure, source preservation, access control and privacy.
 
-**Toolbar / pointer path:** Where the concept is an in-application task, begin in the relevant view and use the named command in the corresponding core lesson. For source-authoring tasks, use the source application's own labelled styles, export controls, and accessibility labels; this companion does not invent BrailleBlaster toolbar buttons for external applications.
+**Toolbar / pointer path**
 
-**Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
+1. Decide whether the task takes place in BrailleBlaster or in a separate source-authoring application.
+2. If it takes place in BrailleBlaster, follow the relevant core lesson for the named command and view.
+3. If it takes place in another application, use that application's labelled styles, menus, and export controls. Do not look for a BrailleBlaster toolbar button for an external-app task.
+
+**Screen-reader / keyboard path**
+
+1. In a source application, use its accessible menu bar and labelled controls.
+2. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when one applies.
+3. If no documented shortcut applies, press `Alt` and wait for NVDA to announce the active menu. Use only a mnemonic that NVDA actually announces.
+4. If no mnemonic is announced, use `Left Arrow` / `Right Arrow` to choose a menu, `Down Arrow` to open it, and `Up Arrow` / `Down Arrow` to move through items. Press `Enter` to activate.
+5. In a dialog, use `Tab` / `Shift+Tab` to move between controls. Listen for each control's label and value before confirming.
 
 > [!IMPORTANT]
 > **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
@@ -196,9 +328,21 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Concepts covered:** Device setup, paper, test embossing, maintenance and safe handling.
 
-**Toolbar / pointer path:** Where the concept is an in-application task, begin in the relevant view and use the named command in the corresponding core lesson. For source-authoring tasks, use the source application's own labelled styles, export controls, and accessibility labels; this companion does not invent BrailleBlaster toolbar buttons for external applications.
+**Toolbar / pointer path**
 
-**Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
+1. Decide whether the task takes place in BrailleBlaster or in a separate source-authoring application.
+2. If it takes place in BrailleBlaster, follow the relevant core lesson for the named command and view.
+3. If it takes place in another application, use that application's labelled styles, menus, and export controls. Do not look for a BrailleBlaster toolbar button for an external-app task.
+
+**Screen-reader / keyboard path**
+
+1. In a source application, use its accessible menu bar and labelled controls.
+2. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when one applies.
+3. If no documented shortcut applies, press `Alt` and wait for NVDA to announce the active menu. Use only a mnemonic that NVDA actually announces.
+4. If no mnemonic is announced, use `Left Arrow` / `Right Arrow` to choose a menu, `Down Arrow` to open it, and `Up Arrow` / `Down Arrow` to move through items. Press `Enter` to activate.
+5. In a dialog, use `Tab` / `Shift+Tab` to move between controls. Listen for each control's label and value before confirming.
+
+**Completion check**
 
 > [!IMPORTANT]
 > **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
@@ -207,9 +351,11 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Concepts covered:** Screen-reader workflow, view management, focus, speech/braille output and verification.
 
-**Toolbar / pointer path:** Where the concept is an in-application task, begin in the relevant view and use the named command in the corresponding core lesson. For source-authoring tasks, use the source application's own labelled styles, export controls, and accessibility labels; this companion does not invent BrailleBlaster toolbar buttons for external applications.
+**Toolbar / pointer path**
 
-**Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
+1. Decide whether the task takes place in BrailleBlaster or in a separate source-authoring application.
+2. If it takes place in BrailleBlaster, follow the relevant core lesson for the named command and view.
+3. If it takes place in another application, use that application's labelled styles, menus, and export controls. Do not look for a BrailleBlaster toolbar button for an external-app task.
 
 > [!IMPORTANT]
 > **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
@@ -218,9 +364,13 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Concepts covered:** Choosing import, translation, formatting and production paths.
 
-**Toolbar / pointer path:** Where the concept is an in-application task, begin in the relevant view and use the named command in the corresponding core lesson. For source-authoring tasks, use the source application's own labelled styles, export controls, and accessibility labels; this companion does not invent BrailleBlaster toolbar buttons for external applications.
+**Toolbar / pointer path**
 
-**Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
+1. Decide whether the task takes place in BrailleBlaster or in a separate source-authoring application.
+2. If it takes place in BrailleBlaster, follow the relevant core lesson for the named command and view.
+3. If it takes place in another application, use that application's labelled styles, menus, and export controls. Do not look for a BrailleBlaster toolbar button for an external-app task.
+
+**Screen-reader / keyboard path**
 
 > [!IMPORTANT]
 > **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
@@ -229,9 +379,19 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Concepts covered:** Recognizing common symptoms, locating causes and applying source-level fixes.
 
-**Toolbar / pointer path:** Where the concept is an in-application task, begin in the relevant view and use the named command in the corresponding core lesson. For source-authoring tasks, use the source application's own labelled styles, export controls, and accessibility labels; this companion does not invent BrailleBlaster toolbar buttons for external applications.
+**Toolbar / pointer path**
 
-**Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
+1. Decide whether the task takes place in BrailleBlaster or in a separate source-authoring application.
+2. If it takes place in BrailleBlaster, follow the relevant core lesson for the named command and view.
+3. If it takes place in another application, use that application's labelled styles, menus, and export controls. Do not look for a BrailleBlaster toolbar button for an external-app task.
+
+**Screen-reader / keyboard path**
+
+1. In a source application, use its accessible menu bar and labelled controls.
+2. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when one applies.
+3. If no documented shortcut applies, press `Alt` and wait for NVDA to announce the active menu. Use only a mnemonic that NVDA actually announces.
+4. If no mnemonic is announced, use `Left Arrow` / `Right Arrow` to choose a menu, `Down Arrow` to open it, and `Up Arrow` / `Down Arrow` to move through items. Press `Enter` to activate.
+5. In a dialog, use `Tab` / `Shift+Tab` to move between controls. Listen for each control's label and value before confirming.
 
 > [!IMPORTANT]
 > **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.
@@ -240,9 +400,21 @@ These lessons are just-in-time references rather than prerequisites. Many descri
 
 **Concepts covered:** Integrated intake-to-delivery workflow, quality gates and handoff.
 
-**Toolbar / pointer path:** Where the concept is an in-application task, begin in the relevant view and use the named command in the corresponding core lesson. For source-authoring tasks, use the source application's own labelled styles, export controls, and accessibility labels; this companion does not invent BrailleBlaster toolbar buttons for external applications.
+**Toolbar / pointer path**
 
-**Screen-reader / keyboard path:** Use the source application's accessible menu bar and labelled controls. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when applicable; otherwise press `Alt`, use the announced menu mnemonic if one exists, and navigate with arrow keys and Enter. Tab through labelled dialog controls and verify the announced state.
+1. Decide whether the task takes place in BrailleBlaster or in a separate source-authoring application.
+2. If it takes place in BrailleBlaster, follow the relevant core lesson for the named command and view.
+3. If it takes place in another application, use that application's labelled styles, menus, and export controls. Do not look for a BrailleBlaster toolbar button for an external-app task.
+
+**Screen-reader / keyboard path**
+
+1. In a source application, use its accessible menu bar and labelled controls.
+2. In BrailleBlaster, use a documented shortcut from [Accessibility and navigation conventions](accessibility.md) when one applies.
+3. If no documented shortcut applies, press `Alt` and wait for NVDA to announce the active menu. Use only a mnemonic that NVDA actually announces.
+4. If no mnemonic is announced, use `Left Arrow` / `Right Arrow` to choose a menu, `Down Arrow` to open it, and `Up Arrow` / `Down Arrow` to move through items. Press `Enter` to activate.
+5. In a dialog, use `Tab` / `Shift+Tab` to move between controls. Listen for each control's label and value before confirming.
+
+**Completion check**
 
 > [!IMPORTANT]
 > **Completion check:** Confirm that the source content, structure, encoding, and production requirements are preserved. Record the application/version and any unverified control path.

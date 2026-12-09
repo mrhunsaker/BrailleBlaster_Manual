@@ -11,10 +11,17 @@ This guide is a structured first draft based on the source curriculum's lesson m
 - TOC Builder, Volume Manager and T-Page Generator are identified by the curriculum as Debug-menu tools.
 - BRF opens in Braille Preview as read-only output.
 
+## Primary test configuration
+
+- Operating system: Windows 11.
+- Screen reader: NVDA (record the exact NVDA version in each test record).
+- Brailling setup: punctuation/symbol level **All**; speech detail/verbosity at the highest practical level available.
+- Windows Narrator is not the primary supported instructional path in this edition.
+
 ## Must be verified on the target installation
 
 1. Exact toolbar group/button labels for each operation; the source curriculum does not provide a complete toolbar inventory.
-2. Actual Alt-menu mnemonics on Windows, macOS and Linux. Mnemonics can vary by platform/build and must be read from the running application.
+2. Actual Alt-menu mnemonics on Windows 11. Mnemonics can vary by BrailleBlaster build and must be read from the running application with NVDA; do not infer them from menu labels.
 3. Accessible names, roles, states and focus order of all dialogs, toolbar buttons, tree controls and custom editors.
 4. ASCII Math Hub, Spatial Math Editor, T-Page Generator, TOC Builder, Volume Manager and eBraille export dialog field order.
 5. Whether each menu item is exposed in the target release or requires enabling the Debug menu.
@@ -25,8 +32,8 @@ This guide is a structured first draft based on the source curriculum's lesson m
 For each task, record:
 
 - BrailleBlaster version/build:
-- Operating system:
-- Screen reader and version:
+- Operating system (target: Windows 11):
+- Screen reader and version (target: NVDA):
 - Braille display (if used):
 - Toolbar group and exact accessible button name:
 - Menu mnemonic actually announced:

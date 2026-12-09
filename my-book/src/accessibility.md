@@ -3,30 +3,24 @@
 
 ## Primary environment: Windows 11 with NVDA
 
-This guide's primary screen-reader workflow is **Windows 11 + NVDA**. Instructions
-should be followed with NVDA running, and the NVDA speech output should be used
-to confirm the name, role, state, and available actions of each control.
+This guide's primary screen-reader workflow is **Windows 11 + NVDA**. Keep NVDA running while following the procedures. Use its speech output to confirm each control's name, role, state, and available actions. The NVDA key is usually `Insert`; `Caps Lock` can also be configured as the NVDA key.
 
 ### NVDA settings for brailling work
 
-For proofreading and preparing braille, use a deliberately detailed speech
-configuration:
+For braille production and proofreading, configure NVDA to speak punctuation
+and as much useful detail as the installed version allows.
 
-- Set **Punctuation/symbol level** to **All**. This makes punctuation and
-  symbols more likely to be announced instead of being skipped or spoken only
-  selectively.
-- Set ** verbosity** to the highest practical level available in the NVDA
-  configuration and the current application/control. Prefer detailed
-  announcements over terse speech while learning, editing, and proofreading.
-- If a control or document area has its own speech or verbosity behavior,
-  verify the actual output in that context; a global setting does not guarantee
-  identical announcements in every application.
-
-In NVDA, open the NVDA menu with **NVDA+N**, choose **Preferences**, then
-**Settings**. Locate the speech/punctuation options in the Speech category.
-NVDA versions may label or organize individual options differently, so use
-the setting names announced by the installed version rather than relying on
-an assumed dialog tab order.
+1. Press `NVDA+N` to open the NVDA menu.
+2. Choose **Preferences > Settings**.
+3. Open the **Speech** category.
+4. Set **Punctuation/symbol level** to **All**.
+5. Set speech detail/verbosity to the highest practical level available in
+   your NVDA version and in the current application. NVDA may expose detailed
+   reporting through several settings rather than one universal verbosity
+   control; enable the useful reporting options available to you.
+6. Return to BrailleBlaster and test a passage containing punctuation,
+   numbers, symbols, and emphasis. Confirm that NVDA announces the details
+   needed to proofread the passage.
 
 > [!IMPORTANT]
 > **Braille-production rule:** Before proofreading a braille-ready document,
@@ -56,13 +50,13 @@ Every task should be taught using both routes below. If the application exposes 
 4. Confirm the result in the appropriate view: Print, Braille, Style, or Braille Preview.
 5. Save the editable source document before exporting final output.
 
-### Screen-reader / keyboard route
+### Windows 11 + NVDA keyboard route
 
-1. Use a documented direct shortcut when one exists.
-2. Otherwise press `Alt` to move focus to the menu bar. Use the screen reader's menu announcement to identify the active menu.
-3. If the menu exposes an announced mnemonic, press that letter. Do not assume that a letter mnemonic is identical on Windows, macOS, Linux, or across releases.
-4. If no mnemonic is announced, use `Left Arrow` / `Right Arrow` to select the menu, `Down Arrow` to open it, and `Up Arrow` / `Down Arrow` to move through items. Press `Enter` to activate.
-5. In dialogs, use `Tab` / `Shift+Tab` to move between controls, arrow keys for radio buttons and lists, `Space` to toggle checkboxes, and `Enter` to activate the default button. Confirm the screen reader announces the control label and selected value.
+1. Use a documented BrailleBlaster shortcut when one is listed for the task.
+2. If no direct shortcut applies, press `Alt` to move focus to the menu bar and listen for NVDA to announce the active menu.
+3. Press a menu mnemonic only when NVDA announces it for that menu in the installed build. Do not infer a mnemonic from the menu name.
+4. If no mnemonic is announced, use `Left Arrow` / `Right Arrow` to select a menu, `Down Arrow` to open it, and `Up Arrow` / `Down Arrow` to move through items. Press `Enter` to activate.
+5. In dialogs, use `Tab` / `Shift+Tab` to move between controls, arrow keys for radio buttons and lists, `Space` to toggle checkboxes, and `Enter` to activate the default button. Listen for the control label and selected value before confirming.
 6. Verify the result in the corresponding view. A dialog closing is not proof that the intended setting changed.
 
 **Mnemonic convention:** In this guide, `Alt`, then a letter, then arrows means: open the menu bar, use the *announced mnemonic* if available, then navigate the menu. A literal letter is supplied only when verified for the target build. Never infer a mnemonic from the first letter of a menu label.
