@@ -1,0 +1,9 @@
+[book]
+title = "BrailleBlaster Click-by-Click Training Guide"
+authors = ["Companion to BrailleBlaster v3 Training"]
+language = "en"
+src = "src"
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
