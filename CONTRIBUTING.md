@@ -1,50 +1,62 @@
 # Contributing
 
-Thank you for helping improve this curriculum. Errors in a training course cost real time, so corrections are especially welcome.
+Corrections are welcome. Menu paths, shortcuts, and screen-reader behavior can
+vary by BrailleBlaster release, so reports and changes must distinguish
+source-reviewed information from behavior verified in a running application.
 
 ## Report a problem
 
-Open an issue. The most useful reports say:
+Open an issue and include:
 
-- which lesson or lab, and which step;
-- your BrailleBlaster **version** and operating system;
-- what the book says, what you saw, and what you expected.
+- the lesson or lab and the specific step;
+- BrailleBlaster version/build and operating system;
+- what the manual says, what you observed, and what you expected;
+- screen reader and version, if assistive-technology behavior is involved.
 
-Menu paths and shortcuts change between releases, so the version matters.
+Do not include student-identifying information in examples or test evidence.
 
 ## Change the book
 
-1. Edit files in `my-book/src`. Never edit `my-book/docs`.
-2. Follow the lesson pattern in the README.
-3. Run the checks before you open a pull request:
+1. Edit manuscript files in `my-book/src/`. Do not edit generated output in
+   `my-book/docs/`.
+2. Keep the distinction between operational Units 1–4 and reference-only Unit 5.
+3. Preserve both pointer/toolbar and keyboard/NVDA routes where a lesson
+   describes an application task.
+4. If you change a menu path, shortcut, control name, or screen-reader claim,
+   state the exact BrailleBlaster build and test configuration used. If it was
+   not tested live, label it as source-reviewed or pending verification.
+5. Run the structural check and HTML build before opening a pull request:
 
    ```bash
-   python3 scripts/check_book.py
-   mdbook build my-book
+   python3 scripts/check_companion_manual.py
+   cd my-book
+   mdbook build
    ```
 
-4. If you change a menu path or shortcut, say **which BrailleBlaster version you verified it with** in the pull request.
-5. If you change the sample files, edit `scripts/build_samples.py` and re-run it. Do not edit the generated files by hand.
+6. The PDF workflow also runs `scripts/check_pdf_output.py` against the
+   generated PDF. A successful text/integrity check does not establish visual
+   layout, reading order, tagged-PDF accessibility, braille correctness, or
+   NVDA usability.
 
 ## Repository layout
 
-| Path | What it holds |
+| Path | Purpose |
 | --- | --- |
-| `my-book/` | The mdBook project: `book.toml`, `src/` (all book content), `theme/`, `custom.css`, and `scripts/` (the preprocessors and LaTeX cleanup that `book.toml` and the PDF build call). |
-| `build_mdbook.sh` | The one build script: forms, mdBook, LaTeX cleanup, and the dated PDF. Run it from the repository root. |
-| `scripts/` | Everything else that generates or checks content: `build_downloadable_forms.py`, `build_samples.py`, `check_book.py`, `update_audit_prompt.json` (an LLM prompt specification for auditing the book against a new BrailleBlaster release; see its `$comment` for how to render it), `instructor_expansion.py`, and the Canvas exporter (see `scripts/CANVAS_EXPORT_README.md`). |
-| `project-docs/` | Project records: the curriculum review, the verification log, findings for the BrailleBlaster project, and the professionalization roadmap. |
-| `.github/` | Workflows and templates. |
+| `my-book/src/` | Markdown manuscript, navigation, accessibility guidance, labs, and verification register. |
+| `my-book/book.toml` | mdBook configuration and PDF/Pandoc output settings. |
+| `my-book/custom.css` and `my-book/scripts/` | HTML styling and mdBook/Pandoc preprocessors. |
+| `scripts/` | Downloadable-form generation and structural/PDF validation checks. |
+| `.github/workflows/` | HTML/Pages and PDF build workflows. |
 
-## Standards for content
+## Content standards
 
-- Cite *Braille Formats 2016* sections where a rule is stated.
-- Use plain language, and write for learners who may be using a screen reader or a braille display. Do not rely on color or position to carry meaning.
-- Give every image a text alternative.
-- Write original sample text, or record its source and license.
-- Do not copy passages from copyrighted works. Link and summarize instead.
-- Describe behaviors you have not verified as expectations, and say so.
-
-## Conduct
-
-Be kind, assume good faith, and remember that the people who read this book include learners who are new to braille.
+- Cite *Braille Formats 2016* sections when stating a formatting rule.
+- Use plain language for learners who may use a screen reader or braille
+  display. Do not rely on color, spatial position, or icon appearance alone.
+- Provide text alternatives for meaningful images.
+- Use original sample text or record its source and license.
+- Do not reproduce copyrighted passages; link to and summarize sources.
+- Describe unverified behavior as expected or pending, not as confirmed.
+- Do not mark a procedure screen-reader tested until it has been completed
+  end-to-end on the named configuration and recorded in the verification
+  register.
