@@ -21,7 +21,7 @@
 
 **Completion check**
 
-- Compare the imported document with its source. Check headings, lists, tables, images and captions, equations, footnotes, metadata, reading order, and special characters; record every lost or altered structure before saving.
+- Compare the imported document with its source. Check headings, lists, tables, images/captions, equations, footnotes, metadata, reading order, and special characters; record every lost or altered structure.
 
 ## 15 — Importing LaTeX, XML, NIMAS and EPUB
 
@@ -44,7 +44,7 @@
 
 **Completion check**
 
-- Compare the imported document with its source. Check headings, lists, tables, images and captions, equations, footnotes, metadata, reading order, and special characters; record every lost or altered structure before saving.
+- Compare the imported document with its source. Check headings, lists, tables, images/captions, equations, footnotes, metadata, reading order, and special characters; record every lost or altered structure.
 
 ## 16 — Choosing an import workflow
 
@@ -66,7 +66,7 @@
 
 **Completion check**
 
-- Compare the imported document with its source. Check headings, lists, tables, images and captions, equations, footnotes, metadata, reading order, and special characters; record every lost or altered structure before saving.
+- Compare the imported document with its source. Check headings, lists, tables, images/captions, equations, footnotes, metadata, reading order, and special characters; record every lost or altered structure.
 
 ## 17 — What Pandoc does for BrailleBlaster
 
@@ -86,7 +86,7 @@
 
 **Completion check**
 
-- Verify the selected translation standard and scope, inspect the corrected or translated cells in Braille View, and confirm the exception or correction persists after saving and reopening the working copy.
+- Verify the named result in the appropriate Print, Braille, Style, or Preview view; compare changed content with the source where applicable; save the editable document; and record unresolved discrepancies.
 
 ## 18 — Advanced formatting: boxes, plays, poems and deep lists
 
@@ -108,7 +108,7 @@
 
 **Completion check**
 
-- Inspect Style View and breadcrumbs to confirm the intended style, hierarchy, nesting, continuation, and block boundaries. Compare the structure with the source and correct any layout simulated with spaces.
+- Inspect Style View and breadcrumbs for the intended style, hierarchy, nesting, continuation, and block boundaries. Compare with the source and ensure layout is not simulated with spaces.
 
 ## 19 — The eBraille format
 
@@ -128,4 +128,4 @@
 
 **Completion check**
 
-- Verify the selected translation standard and scope, inspect the corrected or translated cells in Braille View, and confirm the exception or correction persists after saving and reopening the working copy.
+- Validate the eBraille package in an appropriate reader or validator. Check semantic structure, navigation, metadata, and reading order; BRF validation is not equivalent.
