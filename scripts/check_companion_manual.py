@@ -32,7 +32,9 @@ if sorted(all_ids) != list(range(1, 55)) or len(all_ids) != 54:
     errors.append("Expected each lesson ID 01–54 exactly once.")
 
 # Units 1–4 are the operational curriculum. Every lesson needs both routes
-# and exactly one completion-check section.
+# and exactly one completion-check section, with a distinct, task-specific
+# acceptance criterion rather than a repeated generic instruction.
+completion_checks = []
 for unit in range(1, 5):
     name = f"unit-{unit}.md"
     for section in sections(read(name)):
