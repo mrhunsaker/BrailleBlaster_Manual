@@ -37,7 +37,8 @@ jobs:
             texlive-bibtex-extra \
             biber \
             texlive-binaries \
-            fonts-dejavu
+            fonts-dejavu \
+            poppler-utils
 
       - name: Install document-generation dependencies
         run: python3 -m pip install --break-system-packages python-docx openpyxl
@@ -70,6 +71,7 @@ jobs:
           fi
           test -s "${pdfs[0]}"
           file "${pdfs[0]}"
+          python3 scripts/check_pdf_output.py "${pdfs[0]}"
 
       - name: Upload generated PDF
         uses: actions/upload-artifact@v7
