@@ -33,5 +33,7 @@ Open Find and Replace (`Ctrl+F`), test a single replacement, verify formatting a
 Apply the relevant styles for containers, plays, poems, nested lists, tables, and other special structures. Verify Style View, Braille View and page layout.
 
 ## Capstone — Transcribe a textbook chapter
-Complete intake, source assessment, import, structural repair, math/graphics handling, page setup, volume planning, TOC/T-pages where required, proofreading, BRF/PEF export, and production handoff. > [!WARNING]
+Complete intake, source assessment, import, structural repair, math/graphics handling, page setup, volume planning, TOC/T-pages where required, proofreading, BRF/PEF export, and production handoff.
+
+> [!WARNING]
 > Treat every generated artifact as requiring human QA. A successful export or emboss operation does not establish that the braille, page layout, math, images, or reading order are correct.
