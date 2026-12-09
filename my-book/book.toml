@@ -10,6 +10,7 @@ create-missing = false
 use-default-preprocessors = true
 
 [output.html]
+admonitions = true
 additional-css = ["custom.css"]
 default-theme = "Rust"
 preferred-dark-theme = "Navy"
