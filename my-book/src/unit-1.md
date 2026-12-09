@@ -26,8 +26,9 @@
 5. `Ctrl+Up` / `Ctrl+Down` moves by element
 6. Confirm view changes by listening for view labels and checking the Braille Preview status line
 
-> [!IMPORTANT]
-> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+**Completion check**
+
+- Confirm each required view is visible and correctly arranged; verify page and element navigation, Braille Preview status, and toolbar visibility; save the document and record any navigation or announcement defect.
 
 ## 02 — Opening and converting Word documents
 
@@ -53,8 +54,7 @@
 
 **Completion check**
 
-> [!IMPORTANT]
-> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+- Compare the imported document with its source. Check headings, lists, tables, images and captions, equations, footnotes, metadata, reading order, and special characters; record every lost or altered structure before saving.
 
 ## 03 — Typeface emphasis
 
@@ -75,8 +75,9 @@
 4. remove section emphasis `Ctrl+Shift+R`
 5. Confirm selection boundaries before applying
 
-> [!IMPORTANT]
-> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+**Completion check**
+
+- Verify the exact selected text carries the intended typeform in Braille View, that adjacent text is unchanged, and that the saved document retains the correct emphasis boundaries.
 
 ## 04 — Applying layout styles
 
@@ -102,8 +103,7 @@
 
 **Completion check**
 
-> [!IMPORTANT]
-> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+- Inspect Style View and breadcrumbs to confirm the intended style, hierarchy, nesting, continuation, and block boundaries. Compare the structure with the source and correct any layout simulated with spaces.
 
 ## 05 — Applying heading levels
 
@@ -121,8 +121,9 @@
 2. If uncertain which level maps to the required print heading
 3. inspect Style View before proceeding
 
-> [!IMPORTANT]
-> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+**Completion check**
+
+- Inspect Style View and breadcrumbs to confirm the intended style, hierarchy, nesting, continuation, and block boundaries. Compare the structure with the source and correct any layout simulated with spaces.
 
 ## 06 — Applying list formatting
 
@@ -143,8 +144,7 @@
 
 **Completion check**
 
-> [!IMPORTANT]
-> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+- Inspect Style View and breadcrumbs to confirm the intended style, hierarchy, nesting, continuation, and block boundaries. Compare the structure with the source and correct any layout simulated with spaces.
 
 ## 07 — Math translation toggle
 
@@ -166,8 +166,7 @@
 
 **Completion check**
 
-> [!IMPORTANT]
-> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+- Verify the expression's symbols, grouping, spacing, row/column relationships, and translation in context. Compare the braille result with the source expression and record the math code and any unresolved ambiguity.
 
 ## 08 — Complex equations and ASCII Math Hub
 
@@ -191,8 +190,9 @@
 4. screen-reader users should verify each field label and parsed result
 5. No unverified letter mnemonic is supplied
 
-> [!IMPORTANT]
-> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+**Completion check**
+
+- Verify the expression's symbols, grouping, spacing, row/column relationships, and translation in context. Compare the braille result with the source expression and record the math code and any unresolved ambiguity.
 
 ## 09 — Spatial Math Editor
 
@@ -213,8 +213,7 @@
 
 **Completion check**
 
-> [!IMPORTANT]
-> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+- Verify the expression's symbols, grouping, spacing, row/column relationships, and translation in context. Compare the braille result with the source expression and record the math code and any unresolved ambiguity.
 
 ## 10 — Spatial number lines
 
@@ -235,8 +234,7 @@
 
 **Completion check**
 
-> [!IMPORTANT]
-> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+- Verify the expression's symbols, grouping, spacing, row/column relationships, and translation in context. Compare the braille result with the source expression and record the math code and any unresolved ambiguity.
 
 ## 11 — Contraction Relaxer
 
@@ -257,8 +255,9 @@
 3. The Relaxer itself has no shortcut
 4. Use Alt-menu navigation to Settings, then arrows through Translation Settings
 
-> [!IMPORTANT]
-> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+**Completion check**
+
+- Verify the selected translation standard and scope, inspect the corrected or translated cells in Braille View, and confirm the exception or correction persists after saving and reopening the working copy.
 
 ## 12 — Global Find and Replace with formatting
 
@@ -282,8 +281,7 @@
 
 **Completion check**
 
-> [!IMPORTANT]
-> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+- Inspect Style View and breadcrumbs to confirm the intended style, hierarchy, nesting, continuation, and block boundaries. Compare the structure with the source and correct any layout simulated with spaces.
 
 ## 13 — Paper size and connecting an embosser
 
@@ -306,5 +304,4 @@
 
 **Completion check**
 
-> [!IMPORTANT]
-> **Completion check:** Confirm the result in the view named by the task, save the editable document, and compare against the source where applicable.
+- Verify page dimensions, margins, embosser configuration, export format, and destination. Inspect the exported file and compare a controlled test output with the configured geometry before production.
