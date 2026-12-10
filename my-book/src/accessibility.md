@@ -1,132 +1,84 @@
-# Accessibility and navigation conventions
+# Accessibility and keyboard use
 
+Every task in this manual can be done from the keyboard. This page explains how, and how to set up a screen reader for braille work. The primary tested target is **Windows 11 with NVDA**. Windows Narrator is not covered. Other screen readers are expected to work the same way, but nothing here has been confirmed for them.
 
-## Primary environment: Windows 11 with NVDA
+## Reach any menu item by keyboard
 
-This guide's primary screen-reader workflow is **Windows 11 + NVDA**. Keep NVDA running while following the procedures. Use its speech output to confirm each control's name, role, state, and available actions. The NVDA key is usually `Insert`; `Caps Lock` can also be configured as the NVDA key.
+When a task says **Styles > Options > Keep With Next**, do this:
 
-### NVDA settings for brailling work
+1. Press `Alt` plus the menu's letter from the table below. NVDA should announce the menu.
+2. Use `Down Arrow` and `Up Arrow` to move through the items. Use `Right Arrow` to open a submenu and `Left Arrow` to close it.
+3. Press `Enter` to choose the item.
 
-For braille production and proofreading, configure NVDA to speak punctuation
-and as much useful detail as the installed version allows.
+If a task lists a shortcut, use the shortcut. It is faster and needs no menu.
 
-1. Press `NVDA+N` to open the NVDA menu.
-2. Choose **Preferences > Settings**.
-3. Open the **Speech** category.
-4. Set **Punctuation/symbol level** to **All**.
-5. Set speech detail/verbosity to the highest practical level available in
-   your NVDA version and in the current application. NVDA may expose detailed
-   reporting through several settings rather than one universal verbosity
-   control; enable the useful reporting options available to you.
-6. Return to BrailleBlaster and test a passage containing punctuation,
-   numbers, symbols, and emphasis. Confirm that NVDA announces the details
-   needed to proofread the passage.
+| Menu | Key | Menu | Key |
+| --- | --- | --- | --- |
+| File | `Alt+F` | Settings | `Alt+S` |
+| Edit | `Alt+E` | Emphasis | `Alt+A` |
+| Navigate | `Alt+N` | Styles | `Alt+L` |
+| Tools | `Alt+T` | Insert | `Alt+I` |
+| View | `Alt+V` | Math | `Alt+M` |
+| Help | `Alt+H` | | |
+
+> [!NOTE]
+> These letters come from the program's source, through the Training course. They have not been confirmed on every build. If NVDA announces a different letter for a menu, use the one it announces. If a menu has no announced letter, press `Alt`, then `Left Arrow` or `Right Arrow` to reach it.
+
+Three shortcuts also work as direct entry points: `Alt+Home` opens the Braille Preview, `Alt+P` toggles the Print View, and `F1` opens the BrailleBlaster User Guide. `Shift+F10` opens the context menu, the same as a right click.
+
+## Work in a dialog
+
+1. When a dialog opens, stop and listen to its title and the first control before you move.
+2. `Tab` and `Shift+Tab` move between controls. Arrow keys change radio buttons and lists. `Space` toggles a checkbox. `Enter` presses the default button.
+3. Listen to the control's name and its value before you press **OK**.
+4. After the dialog closes, check the result in the right view. A dialog closing does not prove the setting changed.
+
+## Set up NVDA for braille proofreading
+
+Do this once, and again after a reinstall.
+
+1. Press `NVDA+N` to open the NVDA menu. The NVDA key is usually `Insert`. `Caps Lock` can also be set as the NVDA key.
+2. Choose **Preferences > Settings**, then the **Speech** category.
+3. Set **Punctuation/symbol level** to **All**.
+4. Set speech detail to the highest level that is practical. NVDA spreads detailed reporting over several settings, so turn on the useful ones.
+5. Back in BrailleBlaster, test a passage that has punctuation, numbers, symbols and emphasis. Confirm NVDA announces what you need to proofread it.
 
 > [!IMPORTANT]
-> **Braille-production rule:** Before proofreading a braille-ready document,
-> confirm that punctuation is being spoken at the **All** level and that speech
-> verbosity is set as high as is practical. This is a recommended working
-> configuration, not a substitute for checking the actual braille output and
-> the document's transcription settings.
+> Check that punctuation is spoken at **All** before every proofreading session. This setting helps you hear the text. It does not replace checking the real braille in the Braille Preview or a saved BRF.
 
-### Scope of screen-reader support
+## Know where you are
 
-NVDA is the primary screen reader covered by this guide. Windows Narrator is
-not used as the default instructional path. Its interaction model and
-announcements can differ, so Narrator-specific behavior should not be inferred
-from the NVDA steps. If a later edition adds Narrator coverage, it should be a
-separately tested alternative rather than a replacement for the NVDA workflow.
+- **Braille Preview status line.** In the Braille Preview (`Alt+Home`) the status line shows the page, line and cell of the cursor. The guide says screen readers can read it.
+- **Style View and element keys.** `Ctrl+Down` and `Ctrl+Up` move to the next and previous element. The Style View shows each element's style. This is the most reliable way to read styles by ear.
+- **Go To Page.** `Ctrl+G` jumps to a print, braille or ordinal page.
+- **Book Tree.** `Alt+End` opens the Book Tree for a NIMAS file.
+- **Bookmarks.** The **Navigate** menu has bookmarks from version 3.2.
 
+## Breadcrumbs can be noisy
 
-## Two equivalent routes
+When a screen reader is in use and Breadcrumbs are on, every change to the Breadcrumbs is announced. If this gets in the way:
 
-Every task should be taught using both routes below. If the application exposes a named toolbar button, identify it by its accessible name and toolbar group. Do not identify a button by color, position alone, or an unverified icon.
+1. Go to **View > Toggle Views** and clear **Breadcrumbs**.
+2. Read styles from the Style View and with `Ctrl+Down` and `Ctrl+Up` instead.
+3. Turn Breadcrumbs back on when you need the **CONTAINER** button, for example to [remove a container style](emphasis-and-styles.md#remove-a-container-style).
 
-### Pointer / toolbar route
+## When a visual cue is the only cue
 
-1. Start in the named BrailleBlaster view (usually **Print View** for document editing).
-2. Locate the named toolbar group and button. If the button is not visible, use **View > Toolbar** to show the group.
-3. Activate the button and complete the dialog in the order described in the relevant task.
-4. Confirm the result in the appropriate view: Print, Braille, Style, or Braille Preview.
-5. Save the editable source document before exporting final output.
+Several tasks mention colours. Use the matching check below if you cannot see them.
 
-### Windows 11 + NVDA keyboard route
+| The manual says | If you cannot use it |
+| --- | --- |
+| "Look at the Breadcrumbs" | Use the Style View and `Ctrl+Down` / `Ctrl+Up`. |
+| "Math turns pink" | Check the Braille View for the math indicators. In the ASCII Math Hub, use **Previous Math** and **Next Math** to step through every math element. |
+| "Uncontracted text is green, Direct text is purple" | Check the Braille View, or open **Tools > Correct Braille Translation** and use **View Corrections**. |
+| "Check the Braille View" | Read it on your braille display, or save a BRF and read that. See [Proofreading](proofreading.md#proofread-the-saved-brf). |
 
-1. Use a documented BrailleBlaster shortcut when one is listed for the task.
-2. If no direct shortcut applies, press `Alt` to move focus to the menu bar and listen for NVDA to announce the active menu.
-3. Press a menu mnemonic only when NVDA announces it for that menu in the installed build. Do not infer a mnemonic from the menu name.
-4. If no mnemonic is announced, use `Left Arrow` / `Right Arrow` to select a menu, `Down Arrow` to open it, and `Up Arrow` / `Down Arrow` to move through items. Press `Enter` to activate.
-5. In dialogs, use `Tab` / `Shift+Tab` to move between controls, arrow keys for radio buttons and lists, `Space` to toggle checkboxes, and `Enter` to activate the default button. Listen for the control label and selected value before confirming.
-6. Verify the result in the corresponding view. A dialog closing is not proof that the intended setting changed.
+## Rules for reliable screen-reader work
 
-**Mnemonic convention:** In this guide, `Alt`, then a letter, then arrows means: open the menu bar, use the *announced mnemonic* if available, then navigate the menu. A literal letter is supplied only when verified for the target build. Never infer a mnemonic from the first letter of a menu label.
+- Keep focus in BrailleBlaster while a dialog is open. Do not switch to a browser.
+- After you choose a menu item, listen for the new dialog's title.
+- Six Key Mode is one setting shared by the main window and the Table Editor. Press `Alt+X` once and listen, or check the Print View, before typing ordinary text.
+- If a toolbar button has no accessible name, use its menu item instead and report the missing name. See [Verification status](verification.md#report-an-accessibility-problem).
+- If a task cannot be finished without a mouse, record exactly what you did, what you expected, and what happened.
 
-> [!TIP]
-> When a dialog opens, pause and listen to its title and the first control announcement before navigating. This helps establish the dialog's focus context and reduces the risk of changing the wrong setting.
-
-## Document views
-
-- **Print View** is the editing surface for document text.
-- **Braille View** displays the translation.
-- **Style View** exposes structural styles.
-- **Braille Preview** shows page-formatted output and is read-only for BRF files.
-
-The views are representations of one document, not separate documents. Check more than one view after structural or translation changes.
-
-## Confirmed shortcuts from the source curriculum
-
-| Shortcut | Action |
-|---|---|
-| `Ctrl+N` / `Ctrl+O` | New / Open |
-| `Ctrl+S` / `Ctrl+Shift+S` | Save / Save As |
-| `Ctrl+Z` / `Ctrl+Y` | Undo / Redo |
-| `Ctrl+X` / `Ctrl+C` / `Ctrl+V` | Cut / Copy / Paste |
-| `Ctrl+F` | Find and Replace |
-| `F3` / `Shift+F3` | Next / previous search result |
-| `F7` | Spell check |
-| `Ctrl+Home` / `Ctrl+End` | Start / end of document |
-| `Ctrl+Up` / `Ctrl+Down` | Previous / next element |
-| `Ctrl+G` | Go To Page |
-| `Alt+Home` | Braille Preview |
-| `Alt+P` | Toggle Print View |
-| `Ctrl+B` / `Ctrl+I` / `Ctrl+U` | Bold / Italic / Underline |
-| `Ctrl+M` | Toggle Math Translation |
-| `Ctrl+Shift+T` | Change Translation: Uncontracted |
-| `Ctrl+D` | Change Translation: Direct |
-| `Ctrl+T` | Correct Braille Translation |
-| `Alt+X` | Six Key Mode (Print View and Table Editor) |
-| `Ctrl+Enter` / `Shift+Enter` | Page break / line break |
-| `Ctrl+5` | Convert selected text to print page number |
-| `Ctrl+Space` | Non-breaking space |
-| `Ctrl+R` | Repeat last style |
-| `F2` / `Ctrl+F2` / `Ctrl+Shift+F2` | Insert line number / Wrap Prose / Edit line number |
-| `Ctrl+W` / `Alt+F4` | Close document / quit |
-| `Ctrl+E` / `Ctrl+P` | Emboss / Print View to printer |
-
-## Style loadouts
-
-Choose a loadout with `Ctrl+Shift` plus its letter, then apply a level with `Alt+1` through `Alt+8`.
-
-| Loadout | Shortcut |
-|---|---|
-| Basic | `Ctrl+Shift+B` |
-| Heading | `Ctrl+Shift+H` |
-| Lists | `Ctrl+Shift+L` |
-| Poetry | `Ctrl+Shift+P` |
-| Plays | `Ctrl+Shift+A` |
-| Glossary | `Ctrl+Shift+G` |
-| Index | `Ctrl+Shift+I` |
-| Exercise Material | `Ctrl+Shift+E` |
-| Caption | `Ctrl+Shift+C` |
-| Notes | `Ctrl+Shift+N` |
-| Numeric | `Ctrl+Shift+U` |
-| Miscellaneous | `Ctrl+Shift+0` |
-
-## Screen-reader operating rules
-
-- Keep focus in the application; avoid switching to a browser or help page while a modal dialog is open.
-- Read the dialog title and each control label before changing values.
-- After activating a menu item, listen for the new window or dialog title.
-- When a toolbar button has no accessible name, record it as an accessibility defect; do not teach it as a reliable control.
-- Use the Braille Preview status line (page, line, cell) to confirm reading position.
-- If an action cannot be completed without a mouse, document the limitation and provide an alternate route or report it for remediation.
+Further reading: [Training Lesson 51](https://github.com/mrhunsaker/BrailleBlaster_Training/blob/main/my-book/src/lessons/51-accessible-workflow.md) has a 15-task test protocol for checking your own setup.

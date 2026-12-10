@@ -19,9 +19,12 @@ Do not include student-identifying information in examples or test evidence.
 
 1. Edit manuscript files in `my-book/src/`. Do not edit generated output in
    `my-book/docs/`.
-2. Keep the distinction between operational Units 1–4 and reference-only Unit 5.
-3. Preserve both pointer/toolbar and keyboard/NVDA routes where a lesson
-   describes an application task.
+2. Keep the manual a **lookup guide**. Write tasks, not lessons: no learning
+   objectives, practice sets or answer keys. Each task page section has a short
+   title, numbered steps, a **Check** line where useful, and **Watch out** notes.
+3. Every `Menu > Item` path must be reachable by keyboard. Give the shortcut
+   in brackets where one exists, and keep the menu-key table on the
+   accessibility page accurate.
 4. If you change a menu path, shortcut, control name, or screen-reader claim,
    state the exact BrailleBlaster build and test configuration used. If it was
    not tested live, label it as source-reviewed or pending verification.
@@ -42,7 +45,7 @@ Do not include student-identifying information in examples or test evidence.
 
 | Path | Purpose |
 | --- | --- |
-| `my-book/src/` | Markdown manuscript, navigation, accessibility guidance, labs, and verification register. |
+| `my-book/src/` | Markdown manuscript: task chapters, quick-help pages, reference pages, accessibility guidance, and the verification page. |
 | `my-book/book.toml` | mdBook configuration and PDF/Pandoc output settings. |
 | `my-book/custom.css` and `my-book/scripts/` | HTML styling and mdBook/Pandoc preprocessors. |
 | `scripts/` | Downloadable-form generation and structural/PDF validation checks. |

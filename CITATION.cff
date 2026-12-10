@@ -9,7 +9,7 @@ version: 2.3.0
 license: Apache-2.0
 repository-code: "https://github.com/mrhunsaker/BrailleBlaster_Training"
 url: "https://mrhunsaker.github.io/BrailleBlaster_Training"
-abstract: "A hands-on curriculum for learning BrailleBlaster braille transcription software, with labs, sample files, an instructor guide, and a capstone project."
+abstract: "A step-by-step lookup guide for operating the BrailleBlaster braille transcription software, organized by task, with decision guides, troubleshooting, and reference tables."
 keywords:
   - braille
   - BrailleBlaster

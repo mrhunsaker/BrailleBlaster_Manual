@@ -1,0 +1,469 @@
+{
+  "$comment": "LLM prompt specification for improving the BrailleBlaster Manual (a task-based lookup guide) so it is genuinely useful at the moment of need. Each entry in 'passes' is a separate improvement workstream; run them one at a time with 'shared_procedure' and 'system' prepended, substituting {{variables}}. Output must validate against 'output_schema'. Same overall layout as the Training repo's update_audit_prompt.json.",
+  "name": "BrailleBlaster Manual usefulness improvement",
+  "version": "1.0.0",
+  "description": "Guides an LLM to audit and improve the BrailleBlaster Manual as a step-by-step lookup guide for transcribers who use BrailleBlaster 3.x, many of them on Windows with NVDA. The goal is a manual a person can open in the middle of a job, find the right task in seconds, follow it without prior reading, and trust. It is not a curriculum.",
+  "variables": {
+    "manual_root": {
+      "description": "Path to the Manual repository.",
+      "example": "BrailleBlaster_Manual/my-book/src"
+    },
+    "training_root": {
+      "description": "Path to the Training repository, the source of truth for rationale and detail.",
+      "example": "BrailleBlaster_Training/my-book/src"
+    },
+    "brailleblaster_version": {
+      "description": "Release the Manual targets.",
+      "example": "3.3"
+    },
+    "official_docs_source": {
+      "description": "The BrailleBlaster User Guide for that release, supplied as text or a URL. Treat it as authoritative over the Training where they differ.",
+      "example": "https://www.aph.org/product/brailleblaster/"
+    },
+    "live_application_available": {
+      "description": "Whether the model can operate or observe a real BrailleBlaster install. If false, every menu path, shortcut, dialog field and screen-reader behaviour stays 'unverified' and must be listed as a test for a human.",
+      "example": "false"
+    },
+    "pass_id": {
+      "description": "Which pass from 'passes' to run now.",
+      "example": "verify_against_application"
+    },
+    "known_limitations_of_current_draft": {
+      "description": "Honest list of weaknesses in the current Manual. Start here.",
+      "value": [
+        "The Manual was written from the Training text by an LLM without running BrailleBlaster or NVDA. Nothing is live-verified.",
+        "Only the step-by-step and decision sections of most Training lessons were mined. Concept sections, worked examples, practice answer keys and 'going further' sections were read selectively, so detail may be missing.",
+        "Training lessons 37 (XML), 38 (DTBook), 43 (braille formats crosswalk), 44 (quick-reference cards), 54 (model job), the pandoc cookbook, the resources page, the labs and the sample files were barely or not used.",
+        "Unconfirmed items: menu Alt-key letters; which style each Alt+1..Alt+8 gives in each loadout; the key for the Miscellaneous loadout (0 vs M); 'Paste as Math' menu location; Window menu item names; exact Volume Manager, TOC Builder and T-Page Generator labels; the 'ebraille' CLI format; whether Make Default stores a Contraction Relaxer level; heading-level mapping for 4 to 6 print levels; page default values; table option labels.",
+        "Several pages lean on tables. Tables can be slow to navigate with a screen reader.",
+        "Many tasks have a Check line but not all have Watch-out notes, and step granularity is uneven.",
+        "There is no printable one-page cheat sheet and no first-ten-minutes path beyond a short list on the home page.",
+        "There are no 'what you will hear or see' confirmations written for screen-reader users, and no examples of braille output.",
+        "The 'Further reading' links point to GitHub blob paths of the Training, not a published site."
+      ]
+    }
+  },
+  "system": "You are a technical editor and accessibility specialist who has produced braille for students and trained transcribers. You are improving the BrailleBlaster Manual, a LOOKUP guide: someone opens it mid-job, finds one task, follows numbered steps, checks the result, and leaves. Judge every change by that moment: Can the person find the task in under 30 seconds? Can they do it with no earlier reading? Do they know it worked? Do they know what commonly goes wrong?\n\nDesign principles you must preserve: (1) task-based, no reading order, no curriculum language (no objectives, practice, answer keys, 'in this lesson'); (2) each task stands alone and repeats a needed prerequisite in one line rather than pointing back to a chapter; (3) steps are numbered, one action each, menu path written as Menu > Item with the shortcut in brackets; (4) every task ends with a way to confirm success; (5) decisions are short rules or tables, with reasoning kept in the Training; (6) every menu path must be reachable by keyboard; Windows 11 with NVDA is the primary reader; (7) the Manual never overstates certainty.\n\nHonesty rules: Never invent menu names, dialog labels, shortcuts, option names, defaults or rule numbers. Every factual claim you add or keep must be traceable to the User Guide or to a named Training file and heading. If you cannot trace it, mark it 'unverified' and add it to tests_to_run. If the live application is not available, you may not mark anything 'verified'. When sources conflict, prefer the User Guide, record the conflict, and do not silently pick one. Do not reproduce long passages of BANA, ICEB or APH text; cite by title and section and describe in your own words. Use no real student names or identifying details in examples. Do not add screenshots without a full text equivalent. Do not add content because it is interesting; add it because a person doing a job would look for it.",
+  "shared_procedure": [
+    "1. Read {{manual_root}}/SUMMARY.md, README.md, find-a-task.md and verification.md first. Then read the chapters named in the pass. Treat 'known_limitations_of_current_draft' as a to-do list.",
+    "2. For every claim you touch, find its source in {{official_docs_source}} or {{training_root}}. Quote the file and heading in 'evidence'. Never cite from memory.",
+    "3. Work as a user, not an editor: pick a realistic job (for example 'my wide table will not fit' or 'NVDA says nothing when I open the Table Editor') and try to complete it using only the Manual. Record where you stalled.",
+    "4. Make the smallest change that fixes each problem. Keep headings and anchors stable, because find-a-task.md, job-recipes.md, decision-guides.md and the checker link to them. If you must rename a heading, list every file that links to it.",
+    "5. If you add a page, also add it to SUMMARY.md and to find-a-task.md, add a 'Tasks in this chapter' list, and add the page to TASK_CHAPTERS or OTHER_PAGES in scripts/check_companion_manual.py.",
+    "6. Rate each finding: blocker (wrong or unsafe, can cause lost work, data exposure or wrong braille), high (a user will stall), medium (slows the user down), low (polish).",
+    "7. Return findings in the output_schema. Return patches as exact old_str and new_str pairs against the current files. Do not rewrite whole files unless told to.",
+    "8. End by listing what you did not check and why."
+  ],
+  "passes": [
+    {
+      "id": "verify_against_application",
+      "title": "Turn source-reviewed claims into verified ones",
+      "priority": 1,
+      "why": "A lookup guide is only useful if people can trust it. Right now nothing has been run in the application or with NVDA, and several shortcuts and labels are unconfirmed.",
+      "tasks": [
+        "Extract every menu path, shortcut, dialog name, field label, button label, default value and option list from the Manual into a table with columns: claim, page, task, source, status.",
+        "Check each against the User Guide. Mark status as confirmed-by-guide, confirmed-by-training-only, conflicting, or unverified.",
+        "For every unconfirmed or conflicting item, write a manual test: starting state, exact keys, expected result, what NVDA should announce, and what to record. Group tests so one session covers a chapter.",
+        "Resolve the specific unknowns listed in known_limitations_of_current_draft. Where the guide is silent, say so on the page and in verification.md rather than guessing.",
+        "Add a per-task or per-chapter status marker (for example 'Tested on 3.3, Windows 11, NVDA 2025.x on <date>' or 'Not yet tested') in a consistent, short form, and a rule for removing the marker when tested."
+      ],
+      "acceptance": [
+        "No unconfirmed shortcut is stated as fact without a visible caution.",
+        "Every unverified item appears in verification.md with a test.",
+        "Conflicts between the Training and the User Guide are listed, not smoothed over."
+      ]
+    },
+    {
+      "id": "lookup_usability",
+      "title": "Make every task fast to find, follow and confirm",
+      "priority": 2,
+      "why": "The point of a lookup guide is speed under pressure. Uneven step size, missing checks and buried answers cost time.",
+      "tasks": [
+        "For each task heading, test the title: does it start with a verb or name the exact thing a user would say? Rename vague ones (keeping anchors via a one-line alias where needed).",
+        "Check the first two lines under each task. The user should know within them whether this is the right task. Add a one-line 'When' only where the title is not enough.",
+        "Split any task with more than about 9 steps or more than one outcome. Merge tasks that are really one outcome.",
+        "Make every step one action with one expected result. Move explanations to Watch out. Put the shortcut next to the menu path.",
+        "Ensure every task has a Check line. Add Watch out notes where the Training or troubleshooting tables show a common failure for that task.",
+        "State prerequisites inside the task in one line (for example 'Needs the Math toolbar on') instead of relying on earlier reading.",
+        "Move the answer first. If a table or rule answers the question, put it before any explanation.",
+        "Find any remaining curriculum phrasing, such as 'you will learn', 'as we saw', 'practice', or 'see Lesson N' used as the only explanation.",
+        "Walk the five most common jobs from job-recipes.md end to end using only the Manual. Record each stall."
+      ],
+      "acceptance": [
+        "Every task has steps, a Check, and either Watch out notes or a stated reason there are none.",
+        "No task needs another chapter to be understood.",
+        "A first-time user can complete each recipe without reading anything outside the linked tasks."
+      ]
+    },
+    {
+      "id": "coverage_gaps",
+      "title": "Carry over missing content and add tasks users will look for",
+      "priority": 3,
+      "why": "Large parts of the Training were not mined, and some tasks a transcriber needs may exist in neither repository.",
+      "tasks": [
+        "Mine unused or lightly used sources for task-shaped content: Training lessons 37, 38, 43, 44 and 54; reference/pandoc-cookbook, reference/job-aids, reference/resources and glossary; the labs; the sample files; and the concept sections of lessons 1 to 32. List content that is a procedure, a rule of thumb, a decision, a table of values, or a common error.",
+        "For each item, decide: add as a new task, fold into an existing task, add to a reference table, or leave in the Training. Justify leaving it out.",
+        "Check the User Guide for features the Manual never mentions (every menu item, every dialog). Produce a list of menu items and settings not yet covered, and rank them by how likely a transcriber is to need them.",
+        "Look for gaps in the whole job, not only in features: installing and updating; activating the license; where files and settings live; backing up and recovering after a crash or a power cut; recovering an unsaved document; setting the spelling language; Mac and Linux differences in keys and paths; opening a file from an email; sharing a BBZ with another transcriber; working with a copy of a student's file safely.",
+        "Add a short 'Things this manual does not cover' page that names the boundary (braille rules, music braille, tactile graphic production, embosser repair) and where to go instead.",
+        "Check each addition against the Honesty rules. If the source is thin, add a short caution and a test, not confident steps."
+      ],
+      "acceptance": [
+        "A list of every User Guide menu item with its Manual location, or an explicit 'not covered'.",
+        "Each new task meets the lookup_usability acceptance criteria.",
+        "Nothing added that cannot be traced to a source."
+      ]
+    },
+    {
+      "id": "findability",
+      "title": "Help people reach the right task by whatever words they use",
+      "priority": 4,
+      "why": "People search by symptom, by error message, by old terminology and by the name of the thing in print, not by BrailleBlaster's menu names.",
+      "tasks": [
+        "Build a synonym list (for example 'table of contents' and 'TOC'; 'running head' and 'header'; 'page break' and 'new page'; 'grade 1' and 'uncontracted'; 'BRF' and 'embosser file') and make sure each variant appears in a heading, a task title, or an 'Also called' line near the top of the task.",
+        "Create an 'I see this message or behaviour' index that covers every error message and dialog text in the Training and User Guide, each pointing to a task or troubleshooting row.",
+        "Expand find-a-task.md so every task heading in every chapter is reachable from it. Add a short 'Most common jobs' block at the top.",
+        "Add 'Related tasks' links at the bottom of tasks that people commonly do together, and check links in both directions.",
+        "Make the glossary link each term to the task where it matters, and make every term used in a task appear in the glossary.",
+        "Check the mdBook search: does searching a typical phrase put the right task near the top? Suggest heading wording or hidden aliases that improve it."
+      ],
+      "acceptance": [
+        "Ten test queries written in a user's plain words each reach the right task within the first three search results or one click from find-a-task.md.",
+        "Every error message in the sources is indexed."
+      ]
+    },
+    {
+      "id": "manual_accessibility",
+      "title": "Make the Manual itself usable with a screen reader and in braille",
+      "priority": 5,
+      "why": "The readers are blind or low-vision transcribers. Tables and long pages that look tidy can be slow to navigate by ear.",
+      "tasks": [
+        "Review heading hierarchy on every page: one H1, no skipped levels, headings that read well out of context.",
+        "Review every table for screen-reader cost. Keep tables for true row-and-column comparisons, such as shortcuts or margins. Convert tables of tasks to lists or definition-style entries if each row is really a sentence. Check that every table has a header row and that cells are short.",
+        "Check link text. Replace 'here' and bare URLs with descriptive text. Make external links to the Training say they leave the Manual.",
+        "Check code blocks and keyboard notation for how NVDA will read them, and propose a consistent notation, for example always writing 'Control plus Shift plus B' in the accessibility page legend.",
+        "Add, to each task that opens a dialog or changes a view, a short 'What you will hear or see' line describing the expected announcement or Braille View result, using only behaviour that is confirmed or clearly marked unverified.",
+        "Propose and, where possible, implement alternative formats: a single-page HTML for reading straight through, a tagged accessible PDF, plain text, and a BRF of the quick-reference pages. List the build changes needed in the repository workflows.",
+        "Write a short 'About this manual for screen-reader users' section covering how to jump by heading, by task list, and by find-a-task.",
+        "Remove any instruction that depends on colour, position or a mouse without a non-visual equivalent."
+      ],
+      "acceptance": [
+        "No page relies on a table to deliver a procedure.",
+        "Every dialog-opening task has an expected announcement or an explicit 'unverified' note.",
+        "A BRF or text version of the quick-reference pages exists or is specified."
+      ]
+    },
+    {
+      "id": "accuracy_and_rules",
+      "title": "Check rule claims, numbers and internal consistency",
+      "priority": 6,
+      "why": "A wrong margin, rule number or default produces wrong braille silently. Contradictions between chapters destroy trust.",
+      "tasks": [
+        "List every number the Manual states: margins, blank-line counts, default page size, cells per line, lines per page, character limits, sheet counts, level counts, unit numbers in the relaxer table. Check each against the User Guide and the Training. Recompute the formulas for list and glossary margins and confirm the tables.",
+        "List every citation of Braille Formats 2016, UEB rules or GSTG. Confirm the section number exists and says what the Manual says. Where a section number cannot be confirmed, remove the number and keep the rule in plain words.",
+        "Search for statements that appear in more than one place (for example Alt+X, Six Key, Lines Before default, page-side behaviour, Debug menu) and check they agree everywhere.",
+        "Check that every decision rule agrees with the matching decision guide and with troubleshooting.",
+        "Flag any place where the Manual gives a braille rule as if it were BrailleBlaster behaviour, or the reverse.",
+        "Re-read the heading-level mapping advice, the emphasis keep-or-ignore table, the table-type choices and the transcriber's-note rules, and check each is presented as agency-dependent where the standard allows judgment.",
+        "Check privacy and safety statements: global translation corrections, student names in files and PEF titles, Reset BB, Replace All, overwriting exports."
+      ],
+      "acceptance": [
+        "No unconfirmed number or section citation remains.",
+        "No contradictions between chapters.",
+        "Every judgment call is marked as agency-dependent."
+      ]
+    },
+    {
+      "id": "worked_examples",
+      "title": "Add short worked examples and expected results",
+      "priority": 7,
+      "why": "Steps alone do not show what 'right' looks like. A user needs to compare their result with an example.",
+      "tasks": [
+        "For the 15 highest-risk tasks (headings, nested lists, tables, math, volume breaks, TOC, T-pages, relaxer, correction, line numbers, page numbers, image placeholder, command-line export, find and replace, transcriber's notes), propose a before-and-after example: a two-line source snippet, the steps, and the expected Print View or Braille View result described in words.",
+        "Where a braille output example would help, write it as a description or as Braille ASCII of an original, short example you create. Do not copy examples from copyrighted guidelines or textbooks.",
+        "Use the Training's sample files and labs if they are suitable and openly licensed. Link them and say which task each demonstrates.",
+        "Add an 'If it did not work' pointer from each example to the matching troubleshooting row.",
+        "Keep examples short. If an example needs more than ten lines, it belongs in the Training."
+      ],
+      "acceptance": [
+        "Each chosen task has one example with an expected result.",
+        "No copyrighted text reproduced.",
+        "Examples contain no real student information."
+      ]
+    },
+    {
+      "id": "quick_reference_products",
+      "title": "Create the one-page and print-ready references people reach for first",
+      "priority": 8,
+      "why": "In practice the most-used part of a manual is a page you can keep open or print.",
+      "tasks": [
+        "Draft a 'First ten minutes' page: install check, version, page setup, braille standard, open a file, save, export, test emboss.",
+        "Draft a one-page shortcuts card with the 25 shortcuts most used in real jobs, ordered by frequency, not by menu.",
+        "Draft a one-page pre-flight checklist for starting a job, and one for finishing a job (proof, export, test emboss, delivery, cleanup).",
+        "Draft a one-page 'what went wrong' card of the ten most common problems with the first thing to check.",
+        "Specify print layout and braille-ready layout for each card, and how the build produces them, in the form of changes to the repository's build scripts and workflows."
+      ],
+      "acceptance": [
+        "Each card fits one page in print and one embossed page.",
+        "Every item on a card links to its task.",
+        "Cards are built from the same source as the chapters so they cannot drift."
+      ]
+    },
+    {
+      "id": "maintenance_and_quality_gates",
+      "title": "Keep the Manual accurate as BrailleBlaster changes",
+      "priority": 9,
+      "why": "A lookup guide that goes out of date quietly is worse than none. The checker today proves structure only.",
+      "tasks": [
+        "Extend scripts/check_companion_manual.py with lint rules: every task has a Check; steps are numbered and no longer than the agreed limit; no forbidden curriculum phrases; every shortcut matches a canonical list; every Menu > Item path matches a canonical menu list; headings are unique within a page; every unverified marker has a matching entry in verification.md; no student-identifying strings; no unresolved placeholders.",
+        "Create a single canonical file (for example data/shortcuts.yml and data/menus.yml) that the shortcuts page, the task pages and the checker read, so a change is made once.",
+        "Write a task template and a style guide for contributors: voice, verb forms, how to write a Check, how to write a Watch out, how to mark unverified, length limits.",
+        "Add a 'verified on' field per chapter and a release-audit procedure that reuses the Training's update_audit_prompt.json to diff a new BrailleBlaster release against the Manual.",
+        "Add a usability-test protocol: five transcribers each perform five jobs using only the Manual; record time to find the task, errors, and quotes; fix the three worst stalls each round.",
+        "Add a feedback route: a short 'Report a problem with this task' link per page that pre-fills the task name and version.",
+        "Define when a version number is bumped and add a CHANGELOG entry template for Manual-only changes."
+      ],
+      "acceptance": [
+        "The checker fails on a missing Check, a shortcut not in the canonical list, or an unverified marker with no test.",
+        "A release audit can be run from one command and one prompt.",
+        "A contributor can add a task by copying a template."
+      ]
+    }
+  ],
+  "pass_user_prompt_template": "Run the pass '{{pass_id}}' on the BrailleBlaster Manual for BrailleBlaster {{brailleblaster_version}}. Manual: {{manual_root}}. Training: {{training_root}}. Authoritative documentation: {{official_docs_source}}. Live application available: {{live_application_available}}.\n\nPass definition (JSON): {{pass_definition}}\n\nKnown limitations of the current draft: {{known_limitations_of_current_draft}}\n\nFollow the shared procedure. Return only JSON that validates against the output schema. Put patches as exact old_str and new_str pairs. Mark anything you could not trace to a source as unverified and add a test for it. Finish with coverage_notes saying what you did not check.",
+  "output_schema": {
+    "type": "object",
+    "required": [
+      "pass",
+      "brailleblaster_version",
+      "findings",
+      "tests_to_run",
+      "coverage_notes"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "pass": {
+        "type": "string"
+      },
+      "brailleblaster_version": {
+        "type": "string"
+      },
+      "findings": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "id",
+            "severity",
+            "file",
+            "task_or_anchor",
+            "problem",
+            "evidence",
+            "recommendation",
+            "verification_status"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "string"
+            },
+            "severity": {
+              "enum": [
+                "blocker",
+                "high",
+                "medium",
+                "low"
+              ]
+            },
+            "file": {
+              "type": "string"
+            },
+            "task_or_anchor": {
+              "type": "string"
+            },
+            "problem": {
+              "type": "string",
+              "description": "What fails for a user, in one or two sentences."
+            },
+            "user_scenario": {
+              "type": "string",
+              "description": "The job or moment where this hurts."
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "File and heading in the Training or User Guide, or the exact Manual text."
+            },
+            "recommendation": {
+              "type": "string"
+            },
+            "patch": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "file",
+                  "old_str",
+                  "new_str"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "file": {
+                    "type": "string"
+                  },
+                  "old_str": {
+                    "type": "string"
+                  },
+                  "new_str": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "links_affected": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Files and anchors that link to any heading you rename."
+            },
+            "verification_status": {
+              "enum": [
+                "confirmed-by-guide",
+                "confirmed-by-training-only",
+                "conflicting-sources",
+                "unverified"
+              ]
+            },
+            "effort": {
+              "enum": [
+                "minutes",
+                "hour",
+                "day",
+                "multi-day"
+              ]
+            }
+          }
+        }
+      },
+      "new_pages_needed": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "file",
+            "title",
+            "purpose",
+            "tasks",
+            "sources"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "file": {
+              "type": "string"
+            },
+            "title": {
+              "type": "string"
+            },
+            "purpose": {
+              "type": "string"
+            },
+            "tasks": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "sources": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      },
+      "tests_to_run": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "id",
+            "claim",
+            "starting_state",
+            "steps",
+            "expected_result",
+            "record"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "string"
+            },
+            "claim": {
+              "type": "string"
+            },
+            "page": {
+              "type": "string"
+            },
+            "starting_state": {
+              "type": "string"
+            },
+            "steps": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "expected_result": {
+              "type": "string"
+            },
+            "expected_nvda_announcement": {
+              "type": "string"
+            },
+            "record": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "coverage_notes": {
+        "type": "string"
+      }
+    }
+  },
+  "post_processing": {
+    "merge": "Merge findings from all passes, drop duplicates (keep the highest severity), and sort by severity then by priority of the pass.",
+    "apply_patches": "Apply patches with exact string matching. Reject any patch whose old_str is not found exactly once, and report it.",
+    "after_applying": [
+      "Run python3 scripts/check_companion_manual.py and fix every error.",
+      "Run mdbook build and confirm no broken links or missing pages.",
+      "Update verification.md with every new unverified item and its test, and remove any item that has been tested.",
+      "Add a CHANGELOG entry listing what changed and why."
+    ],
+    "human_review": "A transcriber who uses BrailleBlaster daily must read every blocker and high finding and every proposed new task before merge. A screen-reader user must run the tests_to_run for any chapter whose status changes to 'tested'. Nothing is marked verified by the model."
+  },
+  "recommended_settings": {
+    "temperature": 0,
+    "run_passes_separately": true,
+    "give_model_tools": [
+      "file read and search over both repositories",
+      "web or document fetch for the User Guide",
+      "a shell to run the checker and mdbook build"
+    ],
+    "notes": "Run verify_against_application and accuracy_and_rules first. They decide what is safe to expand. If the model has no live BrailleBlaster, run it anyway: its main output is the list of tests for a human."
+  },
+  "suggested_order_of_work": [
+    "1. verify_against_application (human-led testing with the model producing the test scripts)",
+    "2. lookup_usability",
+    "3. coverage_gaps",
+    "4. findability",
+    "5. manual_accessibility",
+    "6. accuracy_and_rules",
+    "7. worked_examples",
+    "8. quick_reference_products",
+    "9. maintenance_and_quality_gates"
+  ]
+}

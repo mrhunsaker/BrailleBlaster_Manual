@@ -12,12 +12,12 @@ import sys
 MIN_PAGES = 10
 MIN_TEXT_CHARACTERS = 15000
 REQUIRED_SECTIONS = (
-    "BrailleBlaster Click-by-Click Training Guide",
-    "Accessibility and navigation conventions",
-    "Unit 1",
-    "Unit 5",
-    "Labs and capstone workflows",
-    "Verification register",
+    "BrailleBlaster Manual",
+    "Find a task",
+    "Accessibility and keyboard use",
+    "Open and import a source file",
+    "Troubleshooting",
+    "Verification status",
 )
 
 

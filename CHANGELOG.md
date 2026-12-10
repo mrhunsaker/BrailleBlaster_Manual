@@ -6,6 +6,19 @@ All notable changes to this curriculum are recorded here. The format follows [Ke
 
 ## [Unreleased]
 
+### Changed (restructure)
+- **The Manual is now a task-based lookup guide, not a lesson-by-lesson companion.** The five lesson units and the labs-and-capstone page were replaced by twelve task chapters, each with numbered steps, a check, and watch-out notes. There is no reading order.
+- Rebuilt from the full text of the BrailleBlaster Training course. Procedures now carry the concrete detail the Training documents: menu paths, dialog fields, option names, margins, and shortcuts, in place of the earlier "as named in the installed build" wording.
+- The two parallel pointer and keyboard lists were merged into single procedures with shortcuts inline. A new section on the accessibility page explains how to reach any menu path by keyboard, with the menu Alt-key letters documented in Training Lesson 51.
+- `scripts/check_companion_manual.py` and `scripts/check_pdf_output.py` were rewritten for the new structure.
+
+### Added (restructure)
+- **Find a task** index, **job recipes**, nine **decision guides**, a symptom-based **troubleshooting** page that merges the Training troubleshooting and error-gallery tables, **reference tables** (heading, list and glossary margins, braille standards and profile names, file types), and a **glossary**.
+- Chapters condensed from the Training handbook: source preparation (Word, LibreOffice, Google Docs, Markdown, LaTeX, text cleaning, PDF and OCR, package inspection), job management and privacy, embosser pre-flight and troubleshooting, and the command-line reference.
+
+### Removed (restructure)
+- Lesson IDs 01 to 54, the Unit 5 "reference review" scaffolding, and the nine labs and capstone. The useful workflows became job recipes.
+
 ### Added
 - **Command-Line Reference** (`reference/command-line.md`) for BrailleBlaster 3.3: the `brailleblaster-cli` launcher, `export brf` and `export pef`, braille profiles, exit codes, and batch examples. A command-line section with practice and answer key in Lesson 13, and a batch-safety section in Lesson 49.
 - Six Key Mode in the Table Editor (Lesson 25): a table-entry type chart, a how-to, practice Table E, and answer key.
