@@ -29,7 +29,7 @@ Shortcuts follow Appendix B of the BrailleBlaster 3.x User Guide, plus the line-
 | `Ctrl` plus or minus | Font size up or down |
 | `Shift+F10` | Context menu |
 | `F1` | BrailleBlaster User Guide |
-| ``Ctrl+Shift+` `` | Show or hide the Debug menu |
+| ``Ctrl+Shift+` `` | Show or hide the Debug menu (from the Training, not in the 3.3 guide) |
 
 ## Editing
 
@@ -40,11 +40,11 @@ Shortcuts follow Appendix B of the BrailleBlaster 3.x User Guide, plus the line-
 | `Ctrl+F` | Find and Replace |
 | `F3` / `Shift+F3` | Next / previous search result |
 | `F6` / `Shift+F6` | Next / previous open document |
-| `F7` | Spell check |
 | `Shift+Enter` | Line break |
 | `Ctrl+Enter` | Page break |
 | `Ctrl+5` | Convert selection to a print page number |
 | `Ctrl+Space` | Non-breaking space |
+| `Ctrl+K` | Insert or edit a link |
 | `Ctrl+R` | Repeat last style |
 
 ## Translation and math
@@ -68,6 +68,8 @@ The Contraction Relaxer has no shortcut. It is in **Settings > Translation Setti
 | `Ctrl+Down` / `Ctrl+Up` | Next / previous element |
 | `Page Down` / `Page Up` | Next / previous page |
 | `Alt+End` | Book Tree (NIMAS) |
+| `Ctrl+Shift+K` | Bookmarks |
+| `Ctrl+Click` | Open a link or an image placeholder |
 
 ## Emphasis
 
@@ -76,7 +78,7 @@ The Contraction Relaxer has no shortcut. It is in **Settings > Translation Setti
 | `Ctrl+B` | Bold |
 | `Ctrl+I` | Italic |
 | `Ctrl+U` | Underline |
-| `Alt+Shift+S` | Script |
+| `Shift+Alt+S` | Script |
 | `Shift+Alt+1` to `5` | Transcriber-defined typeforms 1 to 5 |
 | `Ctrl+Shift+R` | Remove Emphasis from Section |
 
@@ -116,23 +118,23 @@ Press `Ctrl+Shift` plus the letter to pick a loadout, then `Alt+1` to `Alt+8` fo
 | Math toolbar | **View > Toolbar > Math** |
 | Style levels | **Styles > Configure > Style Levels** |
 | Style options | **Styles > Options** |
-| Caption and Description styles | **Styles > Caption Styles** |
+| Caption and Description styles | **Styles** menu, caption group |
 | Transcriber's Note style, Page style | **Styles > Miscellaneous** |
-| Glossary and Index styles | **Styles > Glossary Styles**, **Index Styles** |
+| Glossary and Index styles | **Styles** menu, glossary and index groups |
 | Remove emphasis tools | **Emphasis** menu |
-| Find and Replace | **Edit > Find and Replace** |
+| Find and Replace | **Edit > Find...** |
 | Set Cell Position | **Edit > Set Cell Position** |
 | Edit Page Number | **Edit > Edit Page Number** |
-| Paste as Math | **Edit > Paste as Math** |
 | Change Translation | **Tools > Change Translation** |
 | Correct Braille Translation | **Tools > Correct Braille Translation** |
-| Six Key Mode, Spell Check, Line Number Tools | **Tools** |
-| Convert to Print Page Number | **Tools** |
+| Six Key Mode, Line Number Tools, Production Note Manager, Unwrap Element | **Tools** |
 | Nemeth Block / Inline | **Math > Nemeth Block**, **Nemeth Inline** |
 | Numeric Passage, Numeric Series | **Math** menu |
 | ASCII Math Hub | **Math > ASCII Math Hub** |
 | Spatial Math Editor | **Math > Spatial Math Editor** |
-| Running Head, Table, Image Manager | **Insert** menu |
+| Running Head, Table, Image Manager, Insert Link, Note Separation Line | **Insert** menu |
+| Bookmarks, Book Tree | **Navigate** menu |
+| Production Note Manager, Unwrap Element | **Tools** menu |
 | Blank Print Page Indicator | **Insert > Blank Print Page Indicator** |
 | Braille standard, relaxer, math table | **Settings > Translation Settings** |
 | Page size, cells, margins | **Settings > Page Properties** |
@@ -140,7 +142,7 @@ Press `Ctrl+Shift` plus the letter to pick a loadout, then `Alt+1` to `Alt+8` fo
 | Page number placement | **Settings > Page Numbers** |
 | Braille Preview | **File > Braille Preview** |
 | Save BRF/PEF | **File > Export > Save BRF/PEF** |
-| Volume Manager, TOC Builder, T-Page Generator | **Debug** menu |
+| Volume Manager, TOC Builder, T-Page Generator | **Debug** menu, per the Training. Not in the 3.3 guide. |
 | Version, log, update | **Help** menu |
 
 ## Menu keys
@@ -154,4 +156,6 @@ Press `Ctrl+Shift` plus the letter to pick a loadout, then `Alt+1` to `Alt+8` fo
 | View | `Alt+V` | Math | `Alt+M` |
 | Help | `Alt+H` | | |
 
-See [Accessibility](accessibility.md#reach-any-menu-item-by-keyboard) for how to confirm these on your build.
+See [Reach any menu item by keyboard](accessibility.md#reach-any-menu-item-by-keyboard) for how to use them to reach any menu item.
+
+Report a problem with this page: [open a GitHub issue form for this page](https://github.com/mrhunsaker/BrailleBlaster_Manual/issues/new?title=Problem%20on%20page%3A%20Shortcuts%20and%20menus&body=Page%3A%20shortcuts-and-menus.md%0ATask%20or%20section%3A%0ABrailleBlaster%20version%20%28Help%20%3E%20About%29%3A%0AWhat%20I%20expected%3A%0AWhat%20happened%3A%0A%0ADo%20not%20include%20student%20information.). It opens outside this manual. Do not put student information in it.

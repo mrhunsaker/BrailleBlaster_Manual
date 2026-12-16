@@ -43,3 +43,7 @@ mdbook serve
 The PDF workflow has additional TeX and Pandoc dependencies. See
 [CONTRIBUTING.md](CONTRIBUTING.md) and
 [.github/workflows/build-pdf.yml](.github/workflows/build-pdf.yml).
+
+## Maintaining the manual
+
+`python3 scripts/check_companion_manual.py` runs every quality gate, and both workflows run it. After a new BrailleBlaster release, run `python3 scripts/release_audit.py <guide source>`. See [CONTRIBUTING.md](CONTRIBUTING.md) for the rules and `verification/release-audit.md` for the procedure.

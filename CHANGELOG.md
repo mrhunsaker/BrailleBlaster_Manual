@@ -6,10 +6,88 @@ All notable changes to this curriculum are recorded here. The format follows [Ke
 
 ## [Unreleased]
 
+### Added (maintenance and quality gates, pass 9)
+- `data/shortcuts.json` and `data/menus.json` list every shortcut and menu path with its source. The checker fails on any that is not listed.
+- `data/status.json` records what each page was checked against, its live-test status and what is unconfirmed. It builds the "Status by page" section of the verification page, and the checker fails if a "Training only" caveat has no matching entry.
+- `scripts/release_audit.py` audits the manual against a new User Guide in one command, with `data/guide-headings.json` as the last-audit snapshot, and `verification/release-audit.md` describes the procedure.
+- A "Report a problem with this page" link at the end of every page, written by `scripts/add_feedback_links.py` and checked.
+- `verification/usability-test-protocol.md`, a results template, and a task template.
+- Checker rules for email addresses, canonical lists, page status, feedback lines and the quick-reference cards.
+- CONTRIBUTING sections on maintenance, versions and the changelog.
+- `.gitignore` now ignores `__pycache__/`, `*.pyc` and `my-book/docs/`.
+
+### Fixed (maintenance and quality gates, pass 9)
+- The checker's own gate for table cells and link text, and the new shortcut gate, ignored text inside inline code. They now read it.
+
+### Added (quick-reference cards, pass 8)
+- **Quick-reference cards**: first ten minutes, top shortcuts, start and finish a job, and what went wrong. Each is on the new Quick-reference cards page with links to the full steps, as a one-page print file, and as a braille-ready text file that BrailleBlaster can open and save as a BRF.
+- `data/cards.json` is the single source. `scripts/build_cards.py` generates the page and the files, and the checker fails if they are stale.
+- `verification/check_card_fit.py` renders each print card to count pages and translates each braille-ready card with LibLouis to measure cells and lines.
+
+### Added (worked examples, pass 7)
+- A short **Example** under 16 high-risk tasks: headings, nested lists, tables, math (two), volume breaks, TOC, T-pages, the Contraction Relaxer, translation corrections, line numbers, print page numbers, image placeholders, command-line export, Find and Replace, and transcriber's notes. Each has a source, the steps, the result in words, and a pointer to the matching troubleshooting section.
+- The relaxer example shows Braille ASCII made with LibLouis 3.40 and labelled as such.
+- A **Practice files** section in the job recipes that links the Training course's Apache-licensed sample files.
+- A lint rule that requires the 16 examples and limits each to 12 lines, worked-example tests H1 to H16 in `verification/test-plan.md`, and contributor rules for writing examples.
+
+### Changed (accuracy and rules, pass 6)
+- Heading mapping now follows *Braille Formats 2016* §4.2.1: with more than three print levels, Cell 7 is used only for the lowest level and Centered is extended upward. The old text sent the lowest levels to paragraph headings, which the standard does not say.
+- The keep-or-ignore emphasis rules now cover §5.3.1 to §5.3.11, §5.4 and §5.5, including the cases where the change is noted on the Transcriber's Notes page. The decision guide matches.
+- Removed the unsupported "about 40 cells by 25 lines" default, reworded the music braille statement to what the sources say, unified the script shortcut, reworded style group paths that are not literal menu items, and labelled Training-only content.
+- Reference page now lists the current editions: UEB Rules Third Edition (2024), BF2016 with its 2024 errata and updates, and GSTG 2022.
+
+### Added (accuracy and rules, pass 6)
+- `verification/audit_against_guide.py`, which checks menu paths, shortcuts, Appendix B coverage and the margin formula against the guide, and `verification/verified-citations.json`, which the checker uses to fail on any Braille Formats section that was not read.
+
+### Changed (accessibility of the manual, pass 5)
+- Converted 32 tables whose cells were full sentences (Find a task, Troubleshooting, decision rules and others) to lists. The remaining tables are true comparisons with a header row.
+- Rewrote 105 links. All 54 Training links in "Further reading" lines now carry the lesson number and title (38 of them were bare numbers) and the line says they leave the manual. 16 bare URLs became descriptive links, and 35 vague single-word links now use the target's heading.
+- Wording is device-neutral: "select" for "click", and the context menu (`Shift+F10`) for "right-click". Checks that named only a colour now give the non-visual check first. Where the guide describes only a mouse route, the manual says so.
+- Fixed ten lines with doubled bold markers (`****`) that my earlier table conversion introduced.
+
+### Added (accessibility of the manual, pass 5)
+- "Read this manual with a screen reader", "How keys are written" and "Other formats of this manual" on the accessibility page, and a statement that no dialog announcement has been confirmed.
+- `scripts/make_text_edition.py`, which builds a plain-text edition that BrailleBlaster can open and save as a BRF.
+- Checker rules for long table cells, vague link text, bare URLs, doubled bold markers, and Markdown left in the text edition.
+- Keyboard-access tests G1 to G5 in `verification/test-plan.md`.
+
+### Added (findability, pass 4)
+- **Also called** lines on 90 tasks, with the plain words people use (for example "header" for a running head, "double sided embossing" for interpoint, "no contractions for a beginner" for the Contraction Relaxer).
+- **Messages and what they mean**: every on-screen message quoted in the 3.3 guide and its command-line appendix, with the task that fixes it.
+- **Related** links on 99 tasks, in both directions.
+- **Most common jobs** table and a generated **All tasks by chapter** index in `find-a-task.md`. `scripts/build_task_index.py` builds it and the checker fails if it is stale.
+- 28 glossary terms, and links from 51 glossary entries to the task where each matters.
+- `scripts/search_probe.py` and `verification/search-queries.json`, which approximate the book's search for plain-word queries.
+
+### Added (coverage gaps, pass 3)
+- **Install, start, update, and get help** chapter, from APH's Download, System Requirements and FAQ pages and the 3.3 guide's Help section: system requirements, installing, starting BrailleBlaster on Windows, updating, and reporting problems.
+- **What this manual does not cover** page, and a **Convert a file with Pandoc** task.
+- Details from the APH FAQ: double spacing is basic, Six Key Mode is not recommended for general work, a BBZ can be retranslated but a BRF cannot, EPUB3 and `.xht` files open, and a sample NIMAS file is available for testing.
+- Glossary terms: Bookmark, BrailleZephyr, Image placeholder, NIMAC, Production note, Reset BB.
+
+### Changed (coverage gaps, pass 3)
+- The volume, TOC and T-page chapter now says its steps come from the older January 2021 guide, as summarized in the Training, and may be out of date for 3.3.
+
+### Changed (lookup usability, pass 2)
+- Every task now ends with a **Check** (how to see it worked) or, for decision and planning tasks, a **Done when**. Every job recipe has a **Done when**.
+- Added **Watch out** notes where a task has a real failure mode, and stated each caution once.
+- Split the 10-step line-number task into "Add line numbers" and "Edit or remove a line number", and the 11-step formatting search into "Find formatted text" and "Replace formatting".
+- Added `scripts/lint_tasks.py`, which the structural checker now runs: verb-first titles, at most nine steps per procedure, Check or Done when, and Watch out.
+
+### Changed (verification against the 3.3 User Guide)
+- Checked the whole manual against the BrailleBlaster 3.3 User Guide and its command-line appendix (`aphtech/brailleblaster-docs`), and corrected it.
+- Corrected: Unwrap Element is documented in 3.3. ASCII Math Hub tab names. Save BRF/PEF saves one file. Find and Replace menu name, direction, capitalisation, and the rule that Replace does not change table text. Loadout `Alt+number` behaviour and persistence. Emphasis with no selection. `.xht` files open directly. Exception report buttons.
+- Removed claims the guide does not support: the spell check and `F7`, Tools > Convert to Print Page Number, Edit > Paste as Math.
+- Labelled the Volume Manager, TOC Builder, T-Page Generator, Alphabetic Reference tools, and eBraille export as Training-only and untested.
+
+### Added (verification against the 3.3 User Guide)
+- Links and bookmarks, footnotes and the note separation line, math templates and text grids, files from earlier BrailleBlaster versions, NIMAS markup and production notes, image placeholder details, page-number positions, embosser recommended values, Appendix A style names, and command-line details.
+- `verification/test-plan.md` and `verification/pass1-findings.json`.
+
 ### Changed (restructure)
 - **The Manual is now a task-based lookup guide, not a lesson-by-lesson companion.** The five lesson units and the labs-and-capstone page were replaced by twelve task chapters, each with numbered steps, a check, and watch-out notes. There is no reading order.
 - Rebuilt from the full text of the BrailleBlaster Training course. Procedures now carry the concrete detail the Training documents: menu paths, dialog fields, option names, margins, and shortcuts, in place of the earlier "as named in the installed build" wording.
-- The two parallel pointer and keyboard lists were merged into single procedures with shortcuts inline. A new section on the accessibility page explains how to reach any menu path by keyboard, with the menu Alt-key letters documented in Training Lesson 51.
+- The two parallel pointer and keyboard lists were merged into single procedures with shortcuts inline. A new section on the accessibility page explains how to reach any menu path by keyboard, with the menu Alt-key letters, which the maintainer has confirmed are standard in BrailleBlaster.
 - `scripts/check_companion_manual.py` and `scripts/check_pdf_output.py` were rewritten for the new structure.
 
 ### Added (restructure)

@@ -1,0 +1,22 @@
+Top shortcuts
+Keys
+Ctrl+O: open a file
+Ctrl+S: save
+Alt+Home: Braille Preview
+Ctrl+Z: undo
+Ctrl+M: math on or off
+Ctrl+Enter: page break
+Alt+X: Six Key Mode
+Ctrl+G: Go To Page
+Ctrl+Down/Up: next, previous
+Ctrl+F: find and replace
+Shift+F10: context menu
+Ctrl+E: emboss
+Ctrl+T: correct a translation
+F1: the User Guide
+Menus: Alt plus a letter
+F File, E Edit, N Navigate,
+T Tools, V View, H Help,
+S Settings, A Emphasis,
+L Styles, I Insert, M Math
+Alt+1 to Alt+8: style in loadout

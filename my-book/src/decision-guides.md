@@ -16,7 +16,7 @@ Each guide is a numbered list of questions. Answer the first, follow the instruc
 
 1. Is it about what this learner has been taught, for the **whole document**? Yes: [Contraction Relaxer](translation-and-editing.md#relax-contractions-for-a-learner), with an uncontracted standard selected. No: go to 2.
 2. Is it about which **code or grade** the whole document uses? Yes: [Braille Standard](translation-and-editing.md#choose-the-braille-standard). For fully contracted choose **UEB**. No: go to 3.
-3. Is the text **math**? Yes: [`Ctrl+M`](math.md#flag-text-as-math). No: go to 4.
+3. Is the text **math**? Yes: [Flag text as math](math.md#flag-text-as-math). No: go to 4.
 4. Must the passage be **exact**, such as code? Yes: go to 5. No: go to 6.
 5. Do you need the **literal ASCII** translation? Yes: **Direct** (`Ctrl+D`). No: **Uncontracted** (`Ctrl+Shift+T`).
 6. Is a **word or character** translating wrongly? Yes: [Correct Braille Translation](translation-and-editing.md#correct-a-translation) (`Ctrl+T`), saved locally unless sure. No: go to 7.
@@ -55,10 +55,13 @@ See [Decide whether text is math](math.md#decide-whether-text-is-math).
 
 ## Keep or ignore this emphasis
 
-1. Does it carry meaning (defined term, title, foreign word, stressed word)? Yes: **keep it**. No: go to 2.
-2. Is it decoration, or a heading's own bold? Yes: **ignore it**. No: go to 3.
-3. Is it on an alphabetic reference entry word? Yes: **ignore it** unless needed. No: go to 4.
-4. Is it highlighting or colour the teacher refers to? Yes: a **transcriber-defined typeform**, listed on the Special Symbols page. No: decide and record it.
+1. Does it carry meaning (defined term, title mentioned in text, foreign word, stressed word)? Yes: **keep it**. No: go to 2.
+2. Is it decoration, or a heading's own bold, or a whole spelling list, or a complete-heading title? Yes: **ignore it**. No: go to 3.
+3. Is it on a letter standing alone, a prefix or suffix standing alone, or a part-of-speech abbreviation? Yes: **ignore it, and note the change** on the Transcriber's Notes page. No: go to 4.
+4. Is it on an alphabetic reference entry word, a play's stage direction, an exercise number, or text already in quotation marks? Yes: **ignore it** unless it is needed for distinction. No: go to 5.
+5. Is it highlighting or colour the teacher refers to? Yes: a **transcriber-defined typeform**, listed on the Special Symbols page. No: decide, record it, and follow your style sheet.
+
+The full rules, with their sections in *Braille Formats 2016*, are in [Decide whether to keep print emphasis](emphasis-and-styles.md#decide-whether-to-keep-print-emphasis).
 
 ## List, box, or plain text
 
@@ -76,5 +79,7 @@ See [Decide whether text is math](math.md#decide-whether-text-is-math).
 ## Which deliverable
 
 1. Is the reader using embossed paper? Yes: a **BRF** (or **PEF** if the embosser takes it) per volume. No: go to 2.
-2. Is the reader using a refreshable display that reads eBraille? Yes: consider [eBraille](output-and-embossing.md#make-an-ebraille-file), noting the exporter is experimental. Otherwise a BRF.
+2. Is the reader using a refreshable display that reads eBraille? Yes: consider [Make an eBraille file](output-and-embossing.md#make-an-ebraille-file), noting the exporter is experimental. Otherwise a BRF.
 3. In every case, keep the **BBZ**. It is the source for any change.
+
+Report a problem with this page: [open a GitHub issue form for this page](https://github.com/mrhunsaker/BrailleBlaster_Manual/issues/new?title=Problem%20on%20page%3A%20Decision%20guides&body=Page%3A%20decision-guides.md%0ATask%20or%20section%3A%0ABrailleBlaster%20version%20%28Help%20%3E%20About%29%3A%0AWhat%20I%20expected%3A%0AWhat%20happened%3A%0A%0ADo%20not%20include%20student%20information.). It opens outside this manual. Do not put student information in it.

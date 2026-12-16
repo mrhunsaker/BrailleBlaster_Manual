@@ -1,0 +1,168 @@
+{
+  "pass": "accuracy_and_rules",
+  "brailleblaster_version": "3.3",
+  "sources": [
+    "BrailleBlaster 3.3 User Guide (aphtech/brailleblaster-docs)",
+    "Braille Formats 2016, BANA web edition, Sections 4 and 5",
+    "BANA and ICEB publication pages for edition names"
+  ],
+  "findings": [
+    {
+      "id": "P6-001",
+      "severity": "high",
+      "file": "emphasis-and-styles.md",
+      "task_or_anchor": "Apply heading levels",
+      "problem": "The 5 or 6 level row said the lowest levels become paragraph headings. BF §4.2.1 says that with more than three levels, Cell 7 is used only for the lowest level and Centered is extended upward. Paragraph headings (§4.8) are print run-in headings, not deep levels.",
+      "evidence": [
+        "BF2016 §4.2.1, §4.2.2, §4.8"
+      ],
+      "recommendation": "Rewrote the mapping from the rule, kept it as a judgment for the style sheet, and cited the sections.",
+      "verification_status": "confirmed-by-primary-source",
+      "status": "patched"
+    },
+    {
+      "id": "P6-002",
+      "severity": "medium",
+      "file": "emphasis-and-styles.md",
+      "task_or_anchor": "Decide whether to keep print emphasis",
+      "problem": "The keep-or-ignore list left out several §5.3 cases and did not say that §5.3.2 to §5.3.4 require a note on the Transcriber's Notes page.",
+      "evidence": [
+        "BF2016 §5.3.1 to §5.3.11, §5.4.1, §5.5"
+      ],
+      "recommendation": "Rewrote the list with section numbers, added the missing cases, and added an 'Ignore, and say so' group.",
+      "verification_status": "confirmed-by-primary-source",
+      "status": "patched"
+    },
+    {
+      "id": "P6-003",
+      "severity": "medium",
+      "file": "output-and-embossing.md; reference-tables.md",
+      "task_or_anchor": "Page defaults",
+      "problem": "The Manual said the defaults give about 40 cells by 25 lines, labelled as from the guide. The guide gives sizes and margins only. The arithmetic gives 39 cells.",
+      "evidence": [
+        "3.3 guide, Page Properties"
+      ],
+      "recommendation": "Removed the cell and line counts and pointed to the Braille Preview.",
+      "verification_status": "confirmed-by-guide",
+      "status": "patched"
+    },
+    {
+      "id": "P6-004",
+      "severity": "low",
+      "file": "emphasis-and-styles.md",
+      "task_or_anchor": "Apply heading levels",
+      "problem": "'No heading can follow a Cell 7 heading' was loose. §4.6.6 says it cannot be followed directly by a heading. §4.5.5 says a Cell 5 heading cannot be followed by a Centered one.",
+      "evidence": [
+        "BF2016 §4.5.5, §4.6.6"
+      ],
+      "recommendation": "Reworded with the sections.",
+      "verification_status": "confirmed-by-primary-source",
+      "status": "patched"
+    },
+    {
+      "id": "P6-005",
+      "severity": "low",
+      "file": "job-management.md; scope.md",
+      "task_or_anchor": "Music",
+      "problem": "The Manual said BrailleBlaster is not a music braille tool. Neither the 3.3 guide nor the Training establishes that. BF Section 1 does require music to follow the Music Braille Code.",
+      "evidence": [
+        "BF2016 Section 1; 3.3 guide (absence)"
+      ],
+      "recommendation": "Reworded to what the sources support.",
+      "verification_status": "confirmed-by-primary-source",
+      "status": "patched"
+    },
+    {
+      "id": "P6-006",
+      "severity": "low",
+      "file": "shortcuts-and-menus.md",
+      "task_or_anchor": "Emphasis",
+      "problem": "The script shortcut was written Alt+Shift+S in one place and Shift+Alt+S in others. The guide writes Shift+Alt+S.",
+      "evidence": [
+        "3.3 guide, Appendix B"
+      ],
+      "recommendation": "Unified.",
+      "verification_status": "confirmed-by-guide",
+      "status": "patched"
+    },
+    {
+      "id": "P6-007",
+      "severity": "low",
+      "file": "emphasis-and-styles.md; tables-images-notes.md; shortcuts-and-menus.md",
+      "task_or_anchor": "Style group menu paths",
+      "problem": "Caption Styles, Glossary Styles and Index Styles are Appendix A group names. The guide gives no literal menu path with those names.",
+      "evidence": [
+        "3.3 guide, Appendix A"
+      ],
+      "recommendation": "Reworded as menu groups.",
+      "verification_status": "confirmed-by-guide",
+      "status": "patched"
+    },
+    {
+      "id": "P6-008",
+      "severity": "medium",
+      "file": "shortcuts-and-menus.md",
+      "task_or_anchor": "Where tools live",
+      "problem": "A row said the Volume Manager, TOC Builder and T-Page Generator are in the Debug menu, with no qualification. That comes from the Training only.",
+      "evidence": [
+        "3.3 guide (absence)"
+      ],
+      "recommendation": "Qualified the row.",
+      "verification_status": "confirmed-by-guide",
+      "status": "patched"
+    },
+    {
+      "id": "P6-009",
+      "severity": "low",
+      "file": "open-and-import.md",
+      "task_or_anchor": "Know what an import keeps and loses",
+      "problem": "The heading, Title, Quote, strikethrough and image rows come from the Training's reading of the importer, not the guide.",
+      "evidence": [
+        "3.3 guide (absence)"
+      ],
+      "recommendation": "Added a note under the table.",
+      "verification_status": "confirmed-by-guide",
+      "status": "patched"
+    },
+    {
+      "id": "P6-010",
+      "severity": "info",
+      "file": "verification",
+      "task_or_anchor": "Confirmed numbers",
+      "problem": "Confirmed against the guide: page size and margin defaults, all relaxer levels, all embosser values (Appendix C), the margin formula on 25 Appendix A rows, Lines Before and After defaults, Page Side, and the stated limits (10 digits, 10 markers, 20 operands, 9 by 9 matrix, 10 documents, 8 style levels).",
+      "evidence": [
+        "3.3 guide"
+      ],
+      "recommendation": "None needed.",
+      "verification_status": "confirmed-by-guide",
+      "status": "closed"
+    },
+    {
+      "id": "P6-011",
+      "severity": "info",
+      "file": "verification",
+      "task_or_anchor": "BF2016 errata and updates",
+      "problem": "BANA published errata and updates to BF2016 (approved March 2024). They were not compared with the Manual's citations.",
+      "evidence": [
+        "BANA website"
+      ],
+      "recommendation": "Told the reader to check them.",
+      "verification_status": "unverified",
+      "status": "open"
+    },
+    {
+      "id": "P6-012",
+      "severity": "medium",
+      "file": "several",
+      "task_or_anchor": "Rules not checked against Braille Formats",
+      "problem": "Table type choices, transcriber's note rules, list, box, poetry and index rules, volume and TOC advice, and the UEB typeform indicator tiers come from the Training or the guide's style tables. Only BF Sections 4 and 5 were read.",
+      "evidence": [
+        "BF2016 Sections 3, 7, 8, 11, 13, 16, 21; UEB Section 9"
+      ],
+      "recommendation": "Listed on the verification page. The checker fails on any BF section not in the verified list.",
+      "verification_status": "unverified",
+      "status": "open"
+    }
+  ],
+  "coverage_notes": "Mechanical checks (scripts: verification/audit_against_guide.py) covered 90 menu paths, 97 shortcuts, 25 margin rows and every numeric limit listed. Braille Formats Sections 4 and 5 were read in the primary text. Other Braille Formats sections and the UEB rulebook were not."
+}

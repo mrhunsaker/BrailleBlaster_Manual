@@ -1,0 +1,11 @@
+What went wrong
+Math reads as text: select it, Ctrl+M
+Cursor is not on table: put it in the table
+Box covers too much: Tools, Unwrap Element
+Heading at page bottom: Keep With Next
+Word Not Found: check Match Case, Whole Word
+Replace All skipped a table: use Table Editor
+Nothing embosses: check the profile, device
+Lines wrap wrongly: check embosser margins
+Margins look wrong: use a style, not spaces
+Relax Level dimmed: choose an uncontracted code

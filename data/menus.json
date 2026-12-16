@@ -1,0 +1,278 @@
+{
+ "note": "Every Menu > Item path the manual uses, with its source. The checker fails on any path not listed. Review changes before committing.",
+ "paths": {
+  "Actions > Delete Table": {
+   "source": "guide"
+  },
+  "Actions > Reformat Table": {
+   "source": "guide"
+  },
+  "Edit > Edit Page Number": {
+   "source": "guide"
+  },
+  "Edit > Find": {
+   "source": "guide"
+  },
+  "Edit > Line Break": {
+   "source": "guide"
+  },
+  "Edit > Page Break": {
+   "source": "guide"
+  },
+  "Edit > Set Cell Position": {
+   "source": "guide"
+  },
+  "Emphasis > Remove All Emphasis from Headings": {
+   "source": "guide"
+  },
+  "Emphasis > Remove All Emphasis from List Prefixes": {
+   "source": "guide"
+  },
+  "Emphasis > Remove Emphasis from Alphabetic Reference Entry Words": {
+   "source": "guide"
+  },
+  "Emphasis > Remove Emphasis from Section": {
+   "source": "guide"
+  },
+  "Emphasis > Transcriber Note Symbols": {
+   "source": "guide-partial"
+  },
+  "File > Braille Preview": {
+   "source": "guide"
+  },
+  "File > Download": {
+   "source": "guide-partial"
+  },
+  "File > Emboss": {
+   "source": "guide"
+  },
+  "File > Export > Export to eBraille": {
+   "source": "training"
+  },
+  "File > Export > Save BRF/PEF": {
+   "source": "guide"
+  },
+  "File > New": {
+   "source": "guide"
+  },
+  "File > Open": {
+   "source": "guide"
+  },
+  "File > Print": {
+   "source": "guide"
+  },
+  "File > Recent Document": {
+   "source": "guide"
+  },
+  "File > Save": {
+   "source": "guide"
+  },
+  "File > Save As": {
+   "source": "guide"
+  },
+  "Help > About BrailleBlaster": {
+   "source": "guide"
+  },
+  "Help > BrailleBlaster User Guide": {
+   "source": "guide"
+  },
+  "Help > Check For Updates": {
+   "source": "guide-partial"
+  },
+  "Help > Reset BB": {
+   "source": "guide-partial"
+  },
+  "Help > View Log": {
+   "source": "guide-partial"
+  },
+  "Insert > Blank Print Page Indicator": {
+   "source": "guide"
+  },
+  "Insert > Image Manager": {
+   "source": "guide"
+  },
+  "Insert > Insert Link": {
+   "source": "guide"
+  },
+  "Insert > Note Separation Line": {
+   "source": "guide"
+  },
+  "Insert > Running Head": {
+   "source": "guide"
+  },
+  "Insert > Table": {
+   "source": "guide"
+  },
+  "Math > ASCII Math Hub": {
+   "source": "guide"
+  },
+  "Math > Math Help": {
+   "source": "guide"
+  },
+  "Math > Nemeth Block": {
+   "source": "guide"
+  },
+  "Math > Nemeth Inline": {
+   "source": "guide-partial"
+  },
+  "Math > Numeric Passage Block": {
+   "source": "guide"
+  },
+  "Math > Numeric Series": {
+   "source": "guide"
+  },
+  "Math > Spatial Math Editor": {
+   "source": "guide"
+  },
+  "Math > Toggle Math Translation": {
+   "source": "guide"
+  },
+  "Menu > Item": {
+   "source": "guide-partial"
+  },
+  "Navigate > Book Tree": {
+   "source": "guide"
+  },
+  "Navigate > Bookmarks": {
+   "source": "guide"
+  },
+  "Navigate > Go To Page": {
+   "source": "guide"
+  },
+  "Preferences > Settings": {
+   "source": "guide-partial"
+  },
+  "Settings > Embosser Settings": {
+   "source": "guide"
+  },
+  "Settings > Full Screen": {
+   "source": "guide-partial"
+  },
+  "Settings > Page Numbers": {
+   "source": "guide"
+  },
+  "Settings > Page Properties": {
+   "source": "guide"
+  },
+  "Settings > Translation Settings": {
+   "source": "guide"
+  },
+  "Settings > Translation Settings > Braille Standard": {
+   "source": "guide-partial"
+  },
+  "Settings > Translation Settings > Contraction Relaxer": {
+   "source": "guide-partial"
+  },
+  "Styles > Configure > Loadouts": {
+   "source": "guide"
+  },
+  "Styles > Configure > Style Levels": {
+   "source": "guide"
+  },
+  "Styles > Misc > Double Line": {
+   "source": "guide-partial"
+  },
+  "Styles > Miscellaneous": {
+   "source": "guide"
+  },
+  "Styles > Miscellaneous > Page": {
+   "source": "guide"
+  },
+  "Styles > Miscellaneous > Transcriber's Note": {
+   "source": "guide-partial"
+  },
+  "Styles > Options": {
+   "source": "guide"
+  },
+  "Styles > Options > Don't Split": {
+   "source": "guide"
+  },
+  "Styles > Options > Double Spaced": {
+   "source": "guide"
+  },
+  "Styles > Options > Keep With Next": {
+   "source": "guide"
+  },
+  "Styles > Options > Page Side": {
+   "source": "guide"
+  },
+  "Styles > Options > Skip Number Lines": {
+   "source": "guide"
+  },
+  "Styles > Repeat Last Style": {
+   "source": "guide"
+  },
+  "Tools > Change Translation": {
+   "source": "guide"
+  },
+  "Tools > Change Translation > Direct": {
+   "source": "guide-partial"
+  },
+  "Tools > Change Translation > Uncontracted": {
+   "source": "guide-partial"
+  },
+  "Tools > Convert to Print Page Number, Edit > Paste as Math": {
+   "source": "removed-claim"
+  },
+  "Tools > Correct Braille Translation": {
+   "source": "guide"
+  },
+  "Tools > Line Number Tools": {
+   "source": "guide"
+  },
+  "Tools > Production Note Manager": {
+   "source": "guide"
+  },
+  "Tools > Six Key Mode": {
+   "source": "guide"
+  },
+  "Tools > Unwrap Element": {
+   "source": "guide"
+  },
+  "Translation > Direct": {
+   "source": "guide-partial"
+  },
+  "Translation > Math": {
+   "source": "guide-partial"
+  },
+  "Translation > Six Key Mode": {
+   "source": "guide"
+  },
+  "Translation > Uncontracted": {
+   "source": "guide-partial"
+  },
+  "View > 2 Page View": {
+   "source": "guide"
+  },
+  "View > Icon Size": {
+   "source": "guide"
+  },
+  "View > Increase Font Size": {
+   "source": "guide"
+  },
+  "View > Toggle Views": {
+   "source": "guide"
+  },
+  "View > Toggle Views > Breadcrumbs": {
+   "source": "guide"
+  },
+  "View > Toggle Views > Rearrange Views": {
+   "source": "guide"
+  },
+  "View > Toolbar": {
+   "source": "guide"
+  },
+  "View > Toolbar > Math": {
+   "source": "guide"
+  },
+  "View > View Braille": {
+   "source": "guide-partial"
+  },
+  "Volume Manager > Insert": {
+   "source": "guide-partial"
+  },
+  "Window > Next Document": {
+   "source": "guide"
+  }
+ }
+}

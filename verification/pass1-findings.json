@@ -1,0 +1,191 @@
+{
+  "pass": "verify_against_application",
+  "brailleblaster_version": "3.3",
+  "source": "aphtech/brailleblaster-docs, merge of document-3.3.0-review-fixes, 2026-12-04",
+  "findings": [
+    {
+      "id": "F-001",
+      "severity": "high",
+      "file": "emphasis-and-styles.md",
+      "task_or_anchor": "Remove a container style",
+      "problem": "Manual said there is no Unwrap command. The 3.3 guide documents Tools > Unwrap Element, which can be grayed out. The Training says it was removed.",
+      "evidence": [
+        "3.3 guide, Removing a Style and Glossary"
+      ],
+      "recommendation": "Follow the guide, keep the Body Text method as fallback.",
+      "verification_status": "confirmed-by-guide",
+      "status": "patched"
+    },
+    {
+      "id": "F-002",
+      "severity": "high",
+      "file": "math.md",
+      "task_or_anchor": "Build an equation in the ASCII Math Hub",
+      "problem": "Manual listed tab names that are not in the guide.",
+      "evidence": [
+        "3.3 guide, Making Linear Math"
+      ],
+      "recommendation": "Replaced with the guide's tab list, Show Tabs, Full Screen.",
+      "verification_status": "confirmed-by-guide",
+      "status": "patched"
+    },
+    {
+      "id": "F-003",
+      "severity": "medium",
+      "file": "output-and-embossing.md",
+      "task_or_anchor": "Export a BRF or PEF",
+      "problem": "Manual implied a file per volume. The guide says Save BRF/PEF saves the entire document as a single file. The CLI guide says a PEF holds all volumes.",
+      "evidence": [
+        "3.3 guide, Saving Files; Appendix D"
+      ],
+      "recommendation": "Reworded. Test C-B3 left open.",
+      "verification_status": "confirmed-by-guide",
+      "status": "patched"
+    },
+    {
+      "id": "F-004",
+      "severity": "medium",
+      "file": "translation-and-editing.md",
+      "task_or_anchor": "Find and replace text",
+      "problem": "Menu is Edit > Find... Replace and Replace All do not change table text. Direction, capitalisation rule, Not checkbox, undo of Replace All were missing.",
+      "evidence": [
+        "3.3 guide, Finding and Replacing"
+      ],
+      "recommendation": "Rewrote both sections.",
+      "verification_status": "confirmed-by-guide",
+      "status": "patched"
+    },
+    {
+      "id": "F-005",
+      "severity": "medium",
+      "file": "proofreading.md",
+      "task_or_anchor": "Proofread a document",
+      "problem": "Spell check and F7 are not in the guide.",
+      "evidence": [
+        "3.3 guide, Appendix B"
+      ],
+      "recommendation": "Removed.",
+      "verification_status": "confirmed-by-guide",
+      "status": "patched"
+    },
+    {
+      "id": "F-006",
+      "severity": "low",
+      "file": "page-control.md; math.md",
+      "task_or_anchor": "Several",
+      "problem": "Tools > Convert to Print Page Number and Edit > Paste as Math are not in the guide.",
+      "evidence": [
+        "3.3 guide"
+      ],
+      "recommendation": "Removed.",
+      "verification_status": "confirmed-by-guide",
+      "status": "patched"
+    },
+    {
+      "id": "F-007",
+      "severity": "low",
+      "file": "proofreading.md",
+      "task_or_anchor": "Report a program error",
+      "problem": "Exception pop-up buttons are Send Report and Don't Send Report.",
+      "evidence": [
+        "3.3 guide, Reporting BrailleBlaster Issues"
+      ],
+      "recommendation": "Fixed.",
+      "verification_status": "confirmed-by-guide",
+      "status": "patched"
+    },
+    {
+      "id": "F-008",
+      "severity": "low",
+      "file": "open-and-import.md",
+      "task_or_anchor": "Convert to HTML first",
+      "problem": "The .xht extension opens directly. Renaming is not needed.",
+      "evidence": [
+        "3.3 guide, Making Math"
+      ],
+      "recommendation": "Fixed.",
+      "verification_status": "confirmed-by-guide",
+      "status": "patched"
+    },
+    {
+      "id": "F-009",
+      "severity": "medium",
+      "file": "emphasis-and-styles.md",
+      "task_or_anchor": "Use a style loadout",
+      "problem": "Alt+1 to Alt+8 apply styles in menu order. Loadout persists. Miscellaneous is Ctrl+Shift+0. Added the nesting prompt.",
+      "evidence": [
+        "3.3 guide, Configuring Style Loadouts; Appendix B"
+      ],
+      "recommendation": "Rewrote.",
+      "verification_status": "confirmed-by-guide",
+      "status": "patched"
+    },
+    {
+      "id": "F-010",
+      "severity": "low",
+      "file": "emphasis-and-styles.md",
+      "task_or_anchor": "Apply bold, italic, underline, or script",
+      "problem": "With no selection, emphasis applies to the word at the cursor.",
+      "evidence": [
+        "3.3 guide, Adding Emphasis"
+      ],
+      "recommendation": "Rewrote.",
+      "verification_status": "confirmed-by-guide",
+      "status": "patched"
+    },
+    {
+      "id": "F-011",
+      "severity": "medium",
+      "file": "several",
+      "task_or_anchor": "Coverage",
+      "problem": "Added from the guide: links and bookmarks, footnotes and the note separation line, math templates and text grids, NIMAS markup and production notes, files from earlier versions, image placeholder details, page number positions, embosser recommended values, Appendix A style names, Word import details, multiple-document details, CLI details.",
+      "evidence": [
+        "3.3 guide"
+      ],
+      "recommendation": "Added.",
+      "verification_status": "confirmed-by-guide",
+      "status": "patched"
+    },
+    {
+      "id": "F-012",
+      "severity": "medium",
+      "file": "volumes-toc-tpages.md; output-and-embossing.md",
+      "task_or_anchor": "Training-only content",
+      "problem": "The Volume Manager, TOC Builder, T-Page Generator, Alphabetic Reference tools, Debug menu and eBraille export are not in the 3.3 guide.",
+      "evidence": [
+        "3.3 guide (absence)"
+      ],
+      "recommendation": "Labelled as not in the guide. Tests A5 and B4.",
+      "verification_status": "unverified",
+      "status": "open"
+    },
+    {
+      "id": "F-013",
+      "severity": "low",
+      "file": "accessibility.md; shortcuts-and-menus.md",
+      "task_or_anchor": "Menu Alt-key letters",
+      "problem": "The guide does not list the menu access keys (Alt+F, Alt+E and so on).",
+      "evidence": [
+        "3.3 guide, Appendix B"
+      ],
+      "recommendation": "Kept. The maintainer has confirmed they are standard and built in.",
+      "verification_status": "confirmed-by-maintainer",
+      "status": "closed"
+    },
+    {
+      "id": "F-014",
+      "severity": "low",
+      "file": "process",
+      "task_or_anchor": "Source used",
+      "problem": "An earlier pass used a January 2021 copy of the guide, which was out of date. That pass was discarded.",
+      "evidence": [
+        "aphtech/brailleblaster-docs history"
+      ],
+      "recommendation": "Superseded by this pass.",
+      "verification_status": "confirmed-by-guide",
+      "status": "closed"
+    }
+  ],
+  "tests_to_run_file": "verification/test-plan.md",
+  "coverage_notes": "The full 3.3 User Guide and Appendix D were read and compared with the Manual. Training lessons 33 to 54 (source preparation, job management and similar) are practice advice and have no counterpart in the guide. No live application or NVDA was available."
+}

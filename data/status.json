@@ -1,0 +1,158 @@
+{
+  "note": "Status of each page. checked_against says what the page was compared with. live_test is null until someone runs it in BrailleBlaster with NVDA, then it holds the date, version and tester setup. unverified lists what is still not confirmed. The page text 'Status by page' in verification.md is built from this file by scripts/build_status.py.",
+  "checked_on": "2026-12",
+  "pages": [
+    {
+      "file": "install-and-help.md",
+      "title": "Install, start, update, and get help",
+      "checked_against": "APH website Download, System Requirements and FAQ pages; 3.3 guide Help section",
+      "live_test": null,
+      "unverified": [
+        "The Windows shortcut target and Start menu steps, taken from the APH FAQ",
+        "What Help > Check For Updates does after it finds an update"
+      ]
+    },
+    {
+      "file": "interface-and-files.md",
+      "title": "Interface, navigation, and files",
+      "checked_against": "3.3 guide",
+      "live_test": null,
+      "unverified": [
+        "The Debug menu and its tools, which come from the Training and are not in the 3.3 guide",
+        "A keyboard route for Ctrl+Click on a link"
+      ]
+    },
+    {
+      "file": "open-and-import.md",
+      "title": "Open and import a source file",
+      "checked_against": "3.3 guide for opening files, Word lists, NIMAS and earlier versions",
+      "live_test": null,
+      "unverified": [
+        "The import table rows for headings, Title, Quote, strikethrough, images and metadata, which come from the Training"
+      ]
+    },
+    {
+      "file": "source-prep.md",
+      "title": "Prepare and inspect a source file",
+      "checked_against": "Not applicable. Practice advice and the documentation of other programs",
+      "live_test": null,
+      "unverified": [
+        "The command-line recipes for Word, PDF and text files have not been run for this manual"
+      ]
+    },
+    {
+      "file": "emphasis-and-styles.md",
+      "title": "Emphasis, styles, headings, and lists",
+      "checked_against": "3.3 guide including Appendix A; Braille Formats 2016 Sections 4 and 5",
+      "live_test": null,
+      "unverified": [
+        "A keyboard route to the Breadcrumbs CONTAINER button",
+        "Whether Tools > Unwrap Element exists in 3.3, because the Training says it was removed",
+        "Braille Formats rules outside Sections 4 and 5"
+      ]
+    },
+    {
+      "file": "page-control.md",
+      "title": "Page control, page numbers, and line numbers",
+      "checked_against": "3.3 guide",
+      "live_test": null,
+      "unverified": []
+    },
+    {
+      "file": "math.md",
+      "title": "Math",
+      "checked_against": "3.3 guide",
+      "live_test": null,
+      "unverified": []
+    },
+    {
+      "file": "translation-and-editing.md",
+      "title": "Translation, corrections, and editing tools",
+      "checked_against": "3.3 guide",
+      "live_test": null,
+      "unverified": [
+        "Whether a command-line export applies a Contraction Relaxer level"
+      ]
+    },
+    {
+      "file": "tables-images-notes.md",
+      "title": "Tables, images, and transcriber's notes",
+      "checked_against": "3.3 guide",
+      "live_test": null,
+      "unverified": [
+        "A keyboard route in the Image Manager and for viewing an image",
+        "Braille Formats rules for tables and notes, which were not read"
+      ]
+    },
+    {
+      "file": "volumes-toc-tpages.md",
+      "title": "Volumes, table of contents, and T-pages",
+      "checked_against": "Not in the 3.3 guide. Steps come from the January 2021 guide, as summarized in the Training",
+      "live_test": null,
+      "unverified": [
+        "The whole chapter: where the tools are, their dialogs, and their steps"
+      ]
+    },
+    {
+      "file": "output-and-embossing.md",
+      "title": "Page setup, output, and embossing",
+      "checked_against": "3.3 guide including Appendix C and the command-line appendix",
+      "live_test": null,
+      "unverified": [
+        "The eBraille export and the ebraille command, which come from the Training",
+        "What Save BRF/PEF produces for a document with volumes"
+      ]
+    },
+    {
+      "file": "proofreading.md",
+      "title": "Proofreading and quality checks",
+      "checked_against": "3.3 guide for the Braille Preview and error reports; the rest is practice advice",
+      "live_test": null,
+      "unverified": []
+    },
+    {
+      "file": "job-management.md",
+      "title": "Managing a job",
+      "checked_against": "Practice advice. Save Translation Globally checked against the 3.3 guide",
+      "live_test": null,
+      "unverified": [
+        "Braille Formats rules for transcriber's notes and tables, which were not read"
+      ]
+    },
+    {
+      "file": "accessibility.md",
+      "title": "Accessibility and keyboard use",
+      "checked_against": "3.3 guide; the maintainer confirmed the menu keys",
+      "live_test": null,
+      "unverified": [
+        "What NVDA announces for any dialog",
+        "The NVDA browse-mode keys on this site"
+      ]
+    },
+    {
+      "file": "shortcuts-and-menus.md",
+      "title": "Shortcuts and menus",
+      "checked_against": "3.3 guide Appendix B, checked by script",
+      "live_test": null,
+      "unverified": [
+        "The Debug menu row and the Volume Manager, TOC Builder and T-Page Generator row, which come from the Training and are not in the 3.3 guide"
+      ]
+    },
+    {
+      "file": "reference-tables.md",
+      "title": "Reference tables",
+      "checked_against": "3.3 guide Appendix A; Braille Formats 2016 Sections 4 and 5",
+      "live_test": null,
+      "unverified": []
+    },
+    {
+      "file": "quick-cards.md",
+      "title": "Quick-reference cards",
+      "checked_against": "The tasks they link to; fit measured with LibLouis and WeasyPrint",
+      "live_test": null,
+      "unverified": [
+        "Fit on a real embosser page in BrailleBlaster"
+      ]
+    }
+  ]
+}

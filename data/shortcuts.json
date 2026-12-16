@@ -1,0 +1,305 @@
+{
+ "note": "Every shortcut the manual uses, with its source. The checker fails on any shortcut not listed. Review changes before committing.",
+ "shortcuts": {
+  "alt+1": {
+   "source": "guide"
+  },
+  "alt+2": {
+   "source": "guide"
+  },
+  "alt+3": {
+   "source": "guide"
+  },
+  "alt+8": {
+   "source": "guide"
+  },
+  "alt+a": {
+   "source": "maintainer"
+  },
+  "alt+ctrl+shift+s": {
+   "source": "external"
+  },
+  "alt+e": {
+   "source": "maintainer"
+  },
+  "alt+end": {
+   "source": "guide"
+  },
+  "alt+f": {
+   "source": "maintainer"
+  },
+  "alt+f4": {
+   "source": "guide"
+  },
+  "alt+h": {
+   "source": "maintainer"
+  },
+  "alt+home": {
+   "source": "guide"
+  },
+  "alt+i": {
+   "source": "maintainer"
+  },
+  "alt+l": {
+   "source": "maintainer"
+  },
+  "alt+m": {
+   "source": "maintainer"
+  },
+  "alt+n": {
+   "source": "maintainer"
+  },
+  "alt+p": {
+   "source": "guide"
+  },
+  "alt+s": {
+   "source": "maintainer"
+  },
+  "alt+t": {
+   "source": "maintainer"
+  },
+  "alt+v": {
+   "source": "maintainer"
+  },
+  "alt+x": {
+   "source": "guide"
+  },
+  "ctrl+1": {
+   "source": "external"
+  },
+  "ctrl+2": {
+   "source": "external"
+  },
+  "ctrl+3": {
+   "source": "external"
+  },
+  "ctrl+5": {
+   "source": "guide"
+  },
+  "ctrl+alt": {
+   "source": "external"
+  },
+  "ctrl+alt+1": {
+   "source": "external"
+  },
+  "ctrl+alt+2": {
+   "source": "external"
+  },
+  "ctrl+alt+3": {
+   "source": "external"
+  },
+  "ctrl+alt+6": {
+   "source": "external"
+  },
+  "ctrl+alt+f": {
+   "source": "external"
+  },
+  "ctrl+b": {
+   "source": "guide"
+  },
+  "ctrl+c": {
+   "source": "guide"
+  },
+  "ctrl+click": {
+   "source": "guide"
+  },
+  "ctrl+d": {
+   "source": "guide"
+  },
+  "ctrl+down": {
+   "source": "guide"
+  },
+  "ctrl+e": {
+   "source": "guide"
+  },
+  "ctrl+end": {
+   "source": "guide"
+  },
+  "ctrl+enter": {
+   "source": "guide"
+  },
+  "ctrl+f": {
+   "source": "guide"
+  },
+  "ctrl+f2": {
+   "source": "guide"
+  },
+  "ctrl+g": {
+   "source": "guide"
+  },
+  "ctrl+home": {
+   "source": "guide"
+  },
+  "ctrl+i": {
+   "source": "guide"
+  },
+  "ctrl+k": {
+   "source": "guide"
+  },
+  "ctrl+m": {
+   "source": "guide"
+  },
+  "ctrl+n": {
+   "source": "guide"
+  },
+  "ctrl+o": {
+   "source": "guide"
+  },
+  "ctrl+p": {
+   "source": "guide"
+  },
+  "ctrl+r": {
+   "source": "guide"
+  },
+  "ctrl+s": {
+   "source": "guide"
+  },
+  "ctrl+shift": {
+   "source": "guide"
+  },
+  "ctrl+shift+0": {
+   "source": "guide"
+  },
+  "ctrl+shift+7": {
+   "source": "external"
+  },
+  "ctrl+shift+8": {
+   "source": "external"
+  },
+  "ctrl+shift+a": {
+   "source": "guide"
+  },
+  "ctrl+shift+b": {
+   "source": "guide"
+  },
+  "ctrl+shift+c": {
+   "source": "guide"
+  },
+  "ctrl+shift+e": {
+   "source": "guide"
+  },
+  "ctrl+shift+f2": {
+   "source": "guide"
+  },
+  "ctrl+shift+g": {
+   "source": "guide"
+  },
+  "ctrl+shift+h": {
+   "source": "guide"
+  },
+  "ctrl+shift+i": {
+   "source": "guide"
+  },
+  "ctrl+shift+k": {
+   "source": "guide"
+  },
+  "ctrl+shift+l": {
+   "source": "guide"
+  },
+  "ctrl+shift+n": {
+   "source": "guide"
+  },
+  "ctrl+shift+p": {
+   "source": "guide"
+  },
+  "ctrl+shift+r": {
+   "source": "guide"
+  },
+  "ctrl+shift+s": {
+   "source": "guide"
+  },
+  "ctrl+shift+t": {
+   "source": "guide"
+  },
+  "ctrl+shift+u": {
+   "source": "guide"
+  },
+  "ctrl+space": {
+   "source": "guide"
+  },
+  "ctrl+t": {
+   "source": "guide"
+  },
+  "ctrl+u": {
+   "source": "guide"
+  },
+  "ctrl+up": {
+   "source": "guide"
+  },
+  "ctrl+v": {
+   "source": "guide"
+  },
+  "ctrl+w": {
+   "source": "guide"
+  },
+  "ctrl+x": {
+   "source": "guide"
+  },
+  "ctrl+y": {
+   "source": "guide"
+  },
+  "ctrl+z": {
+   "source": "guide"
+  },
+  "f1": {
+   "source": "guide"
+  },
+  "f11": {
+   "source": "external"
+  },
+  "f2": {
+   "source": "guide"
+  },
+  "f3": {
+   "source": "guide"
+  },
+  "f4": {
+   "source": "guide"
+  },
+  "f5": {
+   "source": "external"
+  },
+  "f6": {
+   "source": "guide"
+  },
+  "f7": {
+   "source": "removed-claim"
+  },
+  "nvda+f7": {
+   "source": "external"
+  },
+  "nvda+n": {
+   "source": "external"
+  },
+  "shift+alt+1": {
+   "source": "guide"
+  },
+  "shift+alt+5": {
+   "source": "guide"
+  },
+  "shift+alt+s": {
+   "source": "guide"
+  },
+  "shift+enter": {
+   "source": "guide"
+  },
+  "shift+f1": {
+   "source": "external"
+  },
+  "shift+f10": {
+   "source": "guide"
+  },
+  "shift+f3": {
+   "source": "guide"
+  },
+  "shift+f6": {
+   "source": "guide"
+  },
+  "shift+h": {
+   "source": "external"
+  },
+  "shift+tab": {
+   "source": "external"
+  }
+ }
+}

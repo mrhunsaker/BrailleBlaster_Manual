@@ -7,6 +7,7 @@
 
 # Tasks
 
+- [Install, start, update, and get help](install-and-help.md)
 - [Interface, navigation, and files](interface-and-files.md)
 - [Open and import a source file](open-and-import.md)
 - [Prepare and inspect a source file](source-prep.md)
@@ -22,8 +23,10 @@
 
 # Quick help
 
+- [Quick-reference cards](quick-cards.md)
 - [Job recipes](job-recipes.md)
 - [Decision guides](decision-guides.md)
+- [Messages and what they mean](messages.md)
 - [Troubleshooting](troubleshooting.md)
 
 # Reference
@@ -31,4 +34,5 @@
 - [Shortcuts and menus](shortcuts-and-menus.md)
 - [Reference tables](reference-tables.md)
 - [Glossary](glossary.md)
+- [What this manual does not cover](scope.md)
 - [Verification status](verification.md)

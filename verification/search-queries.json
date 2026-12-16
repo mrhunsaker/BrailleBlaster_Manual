@@ -1,0 +1,14 @@
+[
+  {"query": "make a table of contents", "expect": ["volumes-toc-tpages.html#build-a-toc"]},
+  {"query": "header at top of every page", "expect": ["page-control.html#add-a-running-head"]},
+  {"query": "no contractions for a beginner", "expect": ["translation-and-editing.html#relax-contractions-for-a-learner"]},
+  {"query": "double sided embossing", "expect": ["output-and-embossing.html#set-the-page-size-and-cells"]},
+  {"query": "cursor is not on table", "expect": ["tables-images-notes.html#edit-reformat-or-delete-a-table"]},
+  {"query": "start a new page", "expect": ["page-control.html#insert-a-page-break"]},
+  {"query": "print braille on my embosser", "expect": ["output-and-embossing.html#emboss-a-document"]},
+  {"query": "take a box off my text", "expect": ["emphasis-and-styles.html#remove-a-container-style"]},
+  {"query": "numbered lines in a poem", "expect": ["page-control.html#add-line-numbers"]},
+  {"query": "type a fraction", "expect": ["math.html#build-an-equation-in-the-ascii-math-hub"]},
+  {"query": "save a braille file", "expect": ["output-and-embossing.html#export-a-brf-or-pef"]},
+  {"query": "add a hyperlink", "expect": ["interface-and-files.html#insert-edit-and-follow-links"]}
+]

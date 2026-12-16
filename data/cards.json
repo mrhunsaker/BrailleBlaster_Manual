@@ -1,0 +1,106 @@
+{
+  "note": "Source for the quick-reference cards. Run python3 scripts/build_cards.py to rebuild the page and the print and braille-ready files. Keep every text short: the braille-ready edition must fit one embossed page.",
+  "limits": {"max_cells_per_line": 36, "max_lines": 22},
+  "cards": [
+    {
+      "id": "first-ten-minutes",
+      "title": "First ten minutes",
+      "intro": "The path from a source file to a tested braille page.",
+      "ordered": true,
+      "groups": [
+        {"heading": "", "items": [
+          {"text": "Help > About: note the version", "link": "interface-and-files.md#check-your-version", "label": "Check your version"},
+          {"text": "Page Properties: size, margins", "link": "output-and-embossing.md#set-the-page-size-and-cells", "label": "Set the page size and cells"},
+          {"text": "Translation Settings: the code", "link": "translation-and-editing.md#choose-the-braille-standard", "label": "Choose the braille standard"},
+          {"text": "Ctrl+O: open the file", "link": "open-and-import.md#open-a-file", "label": "Open a file"},
+          {"text": "Check styles in the Style View", "link": "emphasis-and-styles.md#apply-a-style", "label": "Apply a style"},
+          {"text": "Alt+Home: read the preview", "link": "interface-and-files.md#open-the-braille-preview", "label": "Open the Braille Preview"},
+          {"text": "Ctrl+S: save as a BBZ", "link": "interface-and-files.md#create-open-save-and-close-files", "label": "Create, open, save, and close files"},
+          {"text": "Export the BRF or PEF", "link": "output-and-embossing.md#export-a-brf-or-pef", "label": "Export a BRF or PEF"},
+          {"text": "Open the BRF and read it", "link": "proofreading.md#proofread-the-saved-brf", "label": "Proofread the saved BRF"},
+          {"text": "Ctrl+E: emboss one test page", "link": "output-and-embossing.md#emboss-a-document", "label": "Emboss a document"}
+        ]}
+      ]
+    },
+    {
+      "id": "shortcuts",
+      "title": "Top shortcuts",
+      "intro": "The shortcuts that the most tasks in this manual use, plus the ones every job needs. They were chosen by use in this manual, not by measuring real users. Every key is in Appendix B of the 3.3 User Guide, except the menu keys, which the manual's maintainer has confirmed.",
+      "ordered": false,
+      "groups": [
+        {"heading": "Keys", "items": [
+          {"text": "Ctrl+O: open a file"},
+          {"text": "Ctrl+S: save"},
+          {"text": "Alt+Home: Braille Preview"},
+          {"text": "Ctrl+Z: undo"},
+          {"text": "Ctrl+M: math on or off"},
+          {"text": "Ctrl+Enter: page break"},
+          {"text": "Alt+X: Six Key Mode"},
+          {"text": "Ctrl+G: Go To Page"},
+          {"text": "Ctrl+Down/Up: next, previous"},
+          {"text": "Ctrl+F: find and replace"},
+          {"text": "Shift+F10: context menu"},
+          {"text": "Ctrl+E: emboss"},
+          {"text": "Ctrl+T: correct a translation"},
+          {"text": "F1: the User Guide"}
+        ]},
+        {"heading": "Menus: Alt plus a letter", "items": [
+          {"text": "F File, E Edit, N Navigate,"},
+          {"text": "T Tools, V View, H Help,"},
+          {"text": "S Settings, A Emphasis,"},
+          {"text": "L Styles, I Insert, M Math"}
+        ]},
+        {"heading": "", "items": [
+          {"text": "Alt+1 to Alt+8: style in loadout"}
+        ]}
+      ]
+    },
+    {
+      "id": "start-and-finish",
+      "title": "Start and finish a job",
+      "intro": "Check these when you take a job and before you deliver it.",
+      "ordered": false,
+      "groups": [
+        {"heading": "Start", "items": [
+          {"text": "Work on a copy of the source", "link": "job-management.md#set-up-a-job-folder", "label": "Set up a job folder"},
+          {"text": "Confirm the code and format", "link": "job-management.md#take-in-a-job", "label": "Take in a job"},
+          {"text": "Set Page Properties", "link": "output-and-embossing.md#set-the-page-size-and-cells", "label": "Set the page size and cells"},
+          {"text": "Set Translation Settings", "link": "translation-and-editing.md#choose-the-braille-standard", "label": "Choose the braille standard"},
+          {"text": "Open it and check structure", "link": "open-and-import.md#review-any-import", "label": "Review any import"},
+          {"text": "Measure five pages for size", "link": "output-and-embossing.md#estimate-size-and-volumes", "label": "Estimate size and volumes"},
+          {"text": "Record choices on the style sheet", "link": "job-management.md#start-a-style-sheet", "label": "Start a style sheet"}
+        ]},
+        {"heading": "Finish", "items": [
+          {"text": "Proofread in six passes", "link": "proofreading.md#use-the-six-passes", "label": "Use the six passes"},
+          {"text": "Check page numbers", "link": "page-control.md#review-page-number-changes", "label": "Review page-number changes"},
+          {"text": "Ctrl+S: save the BBZ", "link": "interface-and-files.md#create-open-save-and-close-files", "label": "Create, open, save, and close files"},
+          {"text": "Export the BRF or PEF", "link": "output-and-embossing.md#export-a-brf-or-pef", "label": "Export a BRF or PEF"},
+          {"text": "Open the BRF and read it", "link": "proofreading.md#proofread-the-saved-brf", "label": "Proofread the saved BRF"},
+          {"text": "Emboss one test page", "link": "output-and-embossing.md#run-a-pre-flight-check", "label": "Run a pre-flight check"},
+          {"text": "No student names in files", "link": "job-management.md#protect-student-privacy", "label": "Protect student privacy"},
+          {"text": "Record where the files are", "link": "job-management.md#close-a-job", "label": "Close a job"}
+        ]}
+      ]
+    },
+    {
+      "id": "what-went-wrong",
+      "title": "What went wrong",
+      "intro": "The ten problems in this manual that its sources document, with the first thing to check.",
+      "ordered": true,
+      "groups": [
+        {"heading": "", "items": [
+          {"text": "Math reads as text: select it, Ctrl+M", "link": "math.md#flag-text-as-math", "label": "Flag text as math"},
+          {"text": "Cursor is not on table: put it in the table", "link": "tables-images-notes.md#edit-reformat-or-delete-a-table", "label": "Edit, reformat, or delete a table"},
+          {"text": "Box covers too much: Tools, Unwrap Element", "link": "emphasis-and-styles.md#remove-a-container-style", "label": "Remove a container style"},
+          {"text": "Heading at page bottom: Keep With Next", "link": "page-control.md#keep-elements-together", "label": "Keep elements together"},
+          {"text": "Word Not Found: check Match Case, Whole Word", "link": "translation-and-editing.md#find-and-replace-text", "label": "Find and replace text"},
+          {"text": "Replace All skipped a table: use Table Editor", "link": "translation-and-editing.md#find-and-replace-text", "label": "Find and replace text"},
+          {"text": "Nothing embosses: check the profile, device", "link": "output-and-embossing.md#fix-bad-embosser-output", "label": "Fix bad embosser output"},
+          {"text": "Lines wrap wrongly: check embosser margins", "link": "output-and-embossing.md#fix-bad-embosser-output", "label": "Fix bad embosser output"},
+          {"text": "Margins look wrong: use a style, not spaces", "link": "emphasis-and-styles.md#apply-a-style", "label": "Apply a style"},
+          {"text": "Relax Level dimmed: choose an uncontracted code", "link": "translation-and-editing.md#relax-contractions-for-a-learner", "label": "Relax contractions for a learner"}
+        ]}
+      ]
+    }
+  ]
+}

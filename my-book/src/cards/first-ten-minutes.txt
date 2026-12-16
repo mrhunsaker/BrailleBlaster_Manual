@@ -1,0 +1,11 @@
+First ten minutes
+Help > About: note the version
+Page Properties: size, margins
+Translation Settings: the code
+Ctrl+O: open the file
+Check styles in the Style View
+Alt+Home: read the preview
+Ctrl+S: save as a BBZ
+Export the BRF or PEF
+Open the BRF and read it
+Ctrl+E: emboss one test page
